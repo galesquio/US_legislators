@@ -68,8 +68,7 @@ body {
 }
 .controls input { flex: 1; min-width: 220px; }
 
-.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--border); margin-bottom: 16px; }
-.tab {
+.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--border); margin-bottom: 16px; }.tab {
   padding: 9px 16px; border: none; background: none; cursor: pointer; font-size: 0.9rem;
   color: var(--muted); border-bottom: 2px solid transparent;
 }
@@ -106,3 +105,11 @@ a:hover { text-decoration: underline; }
 .site-footer p { color: var(--muted); font-size: 0.8rem; margin: 0; }
 
 .count-note { color: var(--muted); font-size: 0.8rem; margin: 4px 0 14px; }
+
+/* CSV export */
+.export-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0 2px; }
+.export-label { color: var(--muted); font-size: 0.85rem; font-weight: 600; margin-right: 2px; }
+.export-btn { padding: 5px 11px; font-size: 0.8rem; }
+.card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.card-head h4 { margin: 0 0 4px; }
+.card-export { padding: 2px 8px; font-size: 0.7rem; flex-shrink: 0; margin-top: 1px; }

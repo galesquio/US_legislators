@@ -72,6 +72,68 @@ function formatDate(iso) {
   return isNaN(d) ? iso : d.toLocaleString();
 }
 
+// --- CSV export ------------------------------------------------------------
+
+function escapeCSV(value) {
+  if (value === null || value === undefined) return "";
+  const s = String(value);
+  return /[",\n\r]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+}
+
+function toCSV(rows) {
+  return rows.map((r) => r.map(escapeCSV).join(",")).join("\r\n");
+}
+
+function downloadCSV(filename, csv) {
+  const blob = new Blob(["\ufeff" + csv], { type: "text/csv;charset=utf-8;" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+
+const MEMBER_HEADER = ["name", "party", "district", "chamber", "role", "email", "phone", "profile_url", "committees"];
+const COMMITTEE_HEADER = ["name", "chamber", "chair", "vice_chair", "member_count", "members"];
+
+function memberRow(m) {
+  return [
+    m.name, m.party, m.district, m.chamber, m.role,
+    m.email, m.phone, m.profile_url, (m.committees || []).join("; "),
+  ];
+}
+
+function membersCSV(members) {
+  return toCSV([MEMBER_HEADER, ...members.map(memberRow)]);
+}
+
+function memberCSV(member) {
+  return toCSV([MEMBER_HEADER, memberRow(member)]);
+}
+
+function committeeRow(c) {
+  return [c.name, c.chamber, c.chair, c.vice_chair, (c.members || []).length, (c.members || []).join("; ")];
+}
+
+function committeesCSV(committees) {
+  return toCSV([COMMITTEE_HEADER, ...committees.map(committeeRow)]);
+}
+
+function committeeCSV(c) {
+  return toCSV([COMMITTEE_HEADER, committeeRow(c)]);
+}
+
+function exportButton(label, onClick) {
+  return el("button", { class: "btn export-btn", text: label, onclick: onClick });
+}
+
+function fileSlug(s) {
+  return (s || "export").replace(/[^a-z0-9]+/gi, "-").replace(/^-+|-+$/g, "").toLowerCase() || "export";
+}
+
 // --- Dashboard -------------------------------------------------------------
 
 function renderDashboard() {
@@ -118,7 +180,15 @@ function renderMemberCard(m) {
   const committees = (m.committees || [])
     .map((c) => el("span", { class: "chip", text: c }));
   return el("div", { class: "member-card" }, [
-    el("h4", {}, [m.name, " ", partyBadge(m.party)]),
+    el("div", { class: "card-head" }, [
+      el("h4", {}, [m.name, " ", partyBadge(m.party)]),
+      el("button", {
+        class: "btn export-btn card-export",
+        text: "CSV",
+        title: "Export this member as CSV",
+        onclick: () => downloadCSV(`${currentAbbr}-${fileSlug(m.name)}.csv`, memberCSV(m)),
+      }),
+    ]),
     el("div", { class: "line", text: `District ${m.district || "—"}` + (m.role && m.role !== "Member" ? ` · ${m.role}` : "") }),
     m.email ? el("div", { class: "line" }, [extLink(`mailto:${m.email}`, m.email)]) : null,
     m.phone ? el("div", { class: "line", text: `📞 ${m.phone}` }) : null,
@@ -130,7 +200,15 @@ function renderMemberCard(m) {
 function renderCommitteeCard(c) {
   const members = (c.members || []);
   return el("div", { class: "committee-card" }, [
-    el("h4", { text: c.name }),
+    el("div", { class: "card-head" }, [
+      el("h4", { text: c.name }),
+      el("button", {
+        class: "btn export-btn card-export",
+        text: "CSV",
+        title: "Export this committee as CSV",
+        onclick: () => downloadCSV(`${currentAbbr}-${fileSlug(c.name)}.csv`, committeeCSV(c)),
+      }),
+    ]),
     el("div", { class: "chair" }, [
       c.chair ? `Chair: ${c.chair}` : null,
       c.chair && c.vice_chair ? " · " : null,
@@ -188,6 +266,19 @@ function renderDetail() {
   [["Senate", upperSrc], ["House", lowerSrc], ["Committees", cmteSrc]].forEach(([label, url]) => {
     if (url) links.appendChild(extLink(url, `${label} source`));
   });
+
+  // CSV export bar
+  const exportBar = document.getElementById("export-bar");
+  exportBar.textContent = "";
+  const upper = doc.chambers.upper?.members || [];
+  const lower = doc.chambers.lower?.members || [];
+  const committees = doc.committees || [];
+  const allMembers = [...upper, ...lower];
+  exportBar.appendChild(el("span", { class: "export-label", text: "Export CSV:" }));
+  exportBar.appendChild(exportButton("Senate", () => downloadCSV(`${doc.state}-senate.csv`, membersCSV(upper))));
+  exportBar.appendChild(exportButton("House", () => downloadCSV(`${doc.state}-house.csv`, membersCSV(lower))));
+  exportBar.appendChild(exportButton("All members", () => downloadCSV(`${doc.state}-members.csv`, membersCSV(allMembers))));
+  exportBar.appendChild(exportButton("Committees", () => downloadCSV(`${doc.state}-committees.csv`, committeesCSV(committees))));
 
   renderChamber("upper");
   renderChamber("lower");
