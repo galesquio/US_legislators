@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-17T14:30:56Z",
+  "generated_at": "2026-12-17T15:06:17Z",
   "states": [
+    {
+      "state": "AR",
+      "state_name": "Arkansas",
+      "upper_count": 40,
+      "lower_count": 124,
+      "committee_count": 47,
+      "last_scraped": "2026-12-17T15:06:17Z",
+      "source_urls": {
+        "upper": "https://www.arkleg.state.ar.us/Legislators/List",
+        "lower": "https://www.arkleg.state.ar.us/Legislators/List",
+        "committees": "https://www.arkleg.state.ar.us/Committees/Detail?code=470&ddBienniumSession=2027%2F2027R"
+      }
+    },
     {
       "state": "MD",
       "state_name": "Maryland",

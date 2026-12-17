@@ -138,6 +138,29 @@ Known nuances:
 - A minority of House members are not on any standing committee (they serve on
   county delegations instead).
 
+## Arkansas data notes
+
+Arkansas's data comes from official pages on `www.arkleg.state.ar.us`:
+
+| Data | Source |
+|------|--------|
+| Members (Senate + House) | `Legislators/List` (HTML, one combined list) |
+| Party / detail | per-member `Legislators/Detail?member=…` pages |
+| Committees (Senate/House/Joint) | `Committees/List?type=…` + per-committee detail pages |
+
+Known nuances:
+
+- Party is only published on each member's detail page, so the scraper fetches
+  one detail page per member.
+- **Post-election transition** (96th General Assembly, session convenes Jan 11,
+  2027): the roster includes members-elect alongside seated members. Elects are
+  marked with `role: "Member-Elect"`. Members moving House → Senate are kept in
+  the Senate and dropped from the House; resigned members are excluded.
+- A few members-elect have `district: "0"` (post-redistricting, not yet
+  assigned).
+- Only top-level (standing) committees are collected; subcommittees are
+  excluded. Some committees have no members yet (assignments pending).
+
 ## Automation
 
 `scrape.yml` runs weekly on Sundays (06:00 UTC) and daily during the
