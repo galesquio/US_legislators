@@ -1,0 +1,3016 @@
+{
+  "state": "MD",
+  "state_name": "Maryland",
+  "last_scraped": "2026-12-17T14:30:01Z",
+  "session": "2027 Regular Session",
+  "chambers": {
+    "upper": {
+      "name": "Senate",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Index/senate",
+      "expected_count": 47,
+      "members": [
+        {
+          "id": "md-upper-district-46",
+          "name": "Bill Ferguson",
+          "party": "Democrat",
+          "district": "46",
+          "chamber": "upper",
+          "role": "President of the Senate",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ferguson",
+          "committees": [
+            "Executive Nominations Committee",
+            "Rules Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-47",
+          "name": "Malcolm Augustine",
+          "party": "Democrat",
+          "district": "47",
+          "chamber": "upper",
+          "role": "President Pro Tem",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/augustine01",
+          "committees": [
+            "Budget and Taxation Committee",
+            "Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-39",
+          "name": "Nancy J. King",
+          "party": "Democrat",
+          "district": "39",
+          "chamber": "upper",
+          "role": "Majority Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/king",
+          "committees": [
+            "Budget and Taxation Committee",
+            "Executive Nominations Committee",
+            "Rules Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-24",
+          "name": "Joanne C. Benson",
+          "party": "Democrat",
+          "district": "24",
+          "chamber": "upper",
+          "role": "Majority Whip",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/benson",
+          "committees": [
+            "Budget and Taxation Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-36",
+          "name": "Stephen S. Hershey Jr.",
+          "party": "Republican",
+          "district": "36",
+          "chamber": "upper",
+          "role": "Minority Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hershey",
+          "committees": [
+            "Executive Nominations Committee",
+            "Finance Committee",
+            "Rules Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-5",
+          "name": "Justin Ready",
+          "party": "Republican",
+          "district": "5",
+          "chamber": "upper",
+          "role": "Minority Whip",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ready01",
+          "committees": [
+            "Executive Nominations Committee",
+            "Finance Committee",
+            "Rules Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-41",
+          "name": "Dalya Attar",
+          "party": "Democrat",
+          "district": "41",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/attar02",
+          "committees": [
+            "Education, Energy, and the Environment Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-29",
+          "name": "Jack Bailey",
+          "party": "Republican",
+          "district": "29",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/bailey01",
+          "committees": [
+            "Budget and Taxation Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-32",
+          "name": "Pamela Beidle",
+          "party": "Democrat",
+          "district": "32",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/beidle01",
+          "committees": [
+            "Executive Nominations Committee",
+            "Finance Committee",
+            "Rules Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-10",
+          "name": "Benjamin Brooks",
+          "party": "Democrat",
+          "district": "10",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/brooks02",
+          "committees": [
+            "Education, Energy, and the Environment Committee",
+            "Executive Nominations Committee",
+            "Rules Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-38",
+          "name": "Mary Beth Carozza",
+          "party": "Republican",
+          "district": "38",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/carozza02",
+          "committees": [
+            "Education, Energy, and the Environment Committee",
+            "Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-25",
+          "name": "Nick Charles",
+          "party": "Democrat",
+          "district": "25",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/charles02",
+          "committees": [
+            "Judicial Proceedings Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-2",
+          "name": "Paul D. Corderman",
+          "party": "Republican",
+          "district": "2",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/corderman02",
+          "committees": [
+            "Budget and Taxation Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-28",
+          "name": "Arthur Ellis",
+          "party": "Democrat",
+          "district": "28",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ellis01",
+          "committees": [
+            "Finance Committee",
+            "Rules Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-15",
+          "name": "Brian J. Feldman",
+          "party": "Democrat",
+          "district": "15",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/feldman",
+          "committees": [
+            "Education, Energy, and the Environment Committee",
+            "Executive Nominations Committee",
+            "Rules Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-4",
+          "name": "William G. Folden",
+          "party": "Republican",
+          "district": "4",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/folden02",
+          "committees": [
+            "Judicial Proceedings Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-35",
+          "name": "Jason C. Gallion",
+          "party": "Republican",
+          "district": "35",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/gallion01",
+          "committees": [
+            "Education, Energy, and the Environment Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-33",
+          "name": "Dawn Gile",
+          "party": "Democrat",
+          "district": "33",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/gile01",
+          "committees": [
+            "Finance Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-13",
+          "name": "Guy Guzzone",
+          "party": "Democrat",
+          "district": "13",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/guzzone",
+          "committees": [
+            "Budget and Taxation Committee",
+            "Executive Nominations Committee",
+            "Rules Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-27",
+          "name": "Kevin M. Harris",
+          "party": "Democrat",
+          "district": "27",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/harris03",
+          "committees": [
+            "Education, Energy, and the Environment Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-40",
+          "name": "Antonio Hayes",
+          "party": "Democrat",
+          "district": "40",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hayes02",
+          "committees": [
+            "Executive Nominations Committee",
+            "Finance Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-30",
+          "name": "Shaneka Henson",
+          "party": "Democrat",
+          "district": "30",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/henson02",
+          "committees": [
+            "Judicial Proceedings Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-9",
+          "name": "Katie Fry Hester",
+          "party": "Democrat",
+          "district": "9",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hester01",
+          "committees": [
+            "Education, Energy, and the Environment Committee",
+            "Rules Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-11",
+          "name": "Shelly Hettleman",
+          "party": "Democrat",
+          "district": "11",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hettleman02",
+          "committees": [
+            "Budget and Taxation Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-8",
+          "name": "Carl Jackson",
+          "party": "Democrat",
+          "district": "8",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/jackson04",
+          "committees": [
+            "Finance Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-34",
+          "name": "Mary-Dulany James",
+          "party": "Democrat",
+          "district": "34",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/james01",
+          "committees": [
+            "Executive Nominations Committee",
+            "Judicial Proceedings Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-7",
+          "name": "J.B. Jennings",
+          "party": "Republican",
+          "district": "7",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/jennings",
+          "committees": [
+            "Budget and Taxation Committee",
+            "Rules Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-17",
+          "name": "Cheryl C. Kagan",
+          "party": "Democrat",
+          "district": "17",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/kagan01",
+          "committees": [
+            "Education, Energy, and the Environment Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-19",
+          "name": "Benjamin F. Kramer",
+          "party": "Democrat",
+          "district": "19",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/kramer02",
+          "committees": [
+            "Finance Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-12",
+          "name": "Clarence K. Lam",
+          "party": "Democrat",
+          "district": "12",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/lam02",
+          "committees": [
+            "Finance Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-3",
+          "name": "Karen Lewis Young",
+          "party": "Democrat",
+          "district": "3",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/young04",
+          "committees": [
+            "Budget and Taxation Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-16",
+          "name": "Sara Love",
+          "party": "Democrat",
+          "district": "16",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/love02",
+          "committees": [
+            "Judicial Proceedings Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-37",
+          "name": "Johnny Mautz",
+          "party": "Republican",
+          "district": "37",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mautz02",
+          "committees": [
+            "Finance Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-45",
+          "name": "Cory V. McCray",
+          "party": "Democrat",
+          "district": "45",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mccray02",
+          "committees": [
+            "Budget and Taxation Committee",
+            "Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-1",
+          "name": "Mike McKay",
+          "party": "Republican",
+          "district": "1",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mckay02",
+          "committees": [
+            "Executive Nominations Committee",
+            "Judicial Proceedings Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-26",
+          "name": "C. Anthony Muse",
+          "party": "Democrat",
+          "district": "26",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/muse01",
+          "committees": [
+            "Executive Nominations Committee",
+            "Judicial Proceedings Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-21",
+          "name": "Jim Rosapepe",
+          "party": "Democrat",
+          "district": "21",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/rosapepe",
+          "committees": [
+            "Budget and Taxation Committee",
+            "Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-6",
+          "name": "Johnny Ray Salling",
+          "party": "Republican",
+          "district": "6",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/salling01",
+          "committees": [
+            "Budget and Taxation Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-31",
+          "name": "Bryan W. Simonaire",
+          "party": "Republican",
+          "district": "31",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/simonaire",
+          "committees": [
+            "Education, Energy, and the Environment Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-20",
+          "name": "William C. Smith Jr.",
+          "party": "Democrat",
+          "district": "20",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/smith02",
+          "committees": [
+            "Executive Nominations Committee",
+            "Judicial Proceedings Committee",
+            "Rules Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-44",
+          "name": "Charles E. Sydnor III",
+          "party": "Democrat",
+          "district": "44",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/sydnor02",
+          "committees": [
+            "Executive Nominations Committee",
+            "Judicial Proceedings Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-18",
+          "name": "Jeff Waldstreicher",
+          "party": "Democrat",
+          "district": "18",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/waldstreicher1",
+          "committees": [
+            "Judicial Proceedings Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-22",
+          "name": "Alonzo T. Washington",
+          "party": "Democrat",
+          "district": "22",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/washington02",
+          "committees": [
+            "Finance Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-43",
+          "name": "Mary Washington",
+          "party": "Democrat",
+          "district": "43",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/washington01",
+          "committees": [
+            "Education, Energy, and the Environment Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-23",
+          "name": "Ron Watson",
+          "party": "Democrat",
+          "district": "23",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/watson04",
+          "committees": [
+            "Education, Energy, and the Environment Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-42",
+          "name": "Chris West",
+          "party": "Republican",
+          "district": "42",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/west02",
+          "committees": [
+            "Judicial Proceedings Committee"
+          ]
+        },
+        {
+          "id": "md-upper-district-14",
+          "name": "Craig J. Zucker",
+          "party": "Democrat",
+          "district": "14",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/zucker01",
+          "committees": [
+            "Budget and Taxation Committee",
+            "Executive Nominations Committee"
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "name": "House of Delegates",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Index/house",
+      "expected_count": 141,
+      "members": [
+        {
+          "id": "md-lower-district-21",
+          "name": "Joseline A. Peña-Melnyk",
+          "party": "Democrat",
+          "district": "21",
+          "chamber": "lower",
+          "role": "Speaker of the House",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/pena",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-46",
+          "name": "Luke Clippinger",
+          "party": "Democrat",
+          "district": "46",
+          "chamber": "lower",
+          "role": "Speaker Pro Tem",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/clippinger",
+          "committees": [
+            "Government, Labor, and Elections Committee",
+            "Rules and Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-20",
+          "name": "David Moon",
+          "party": "Democrat",
+          "district": "20",
+          "chamber": "lower",
+          "role": "Majority Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/moon01",
+          "committees": [
+            "Rules and Executive Nominations Committee",
+            "Judiciary Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-22",
+          "name": "Ashanti Martinez",
+          "party": "Democrat",
+          "district": "22",
+          "chamber": "lower",
+          "role": "Majority Whip",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/martinez01",
+          "committees": [
+            "Health Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-1b",
+          "name": "Jason C. Buckel",
+          "party": "Republican",
+          "district": "1B",
+          "chamber": "lower",
+          "role": "Minority Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/buckel01",
+          "committees": [
+            "Environment and Transportation Committee",
+            "Rules and Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-4",
+          "name": "Jesse T. Pippy",
+          "party": "Republican",
+          "district": "4",
+          "chamber": "lower",
+          "role": "Minority Whip",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/pippy01",
+          "committees": [
+            "Economic Matters Committee",
+            "Rules and Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-39",
+          "name": "Gabriel Acevero",
+          "party": "Democrat",
+          "district": "39",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/acevero01",
+          "committees": [
+            "Appropriations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-37b",
+          "name": "Christopher T. Adams",
+          "party": "Republican",
+          "district": "37B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/adams01",
+          "committees": [
+            "Economic Matters Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-45",
+          "name": "Jackie Addison",
+          "party": "Democrat",
+          "district": "45",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/addison01",
+          "committees": [
+            "Ways and Means Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-8",
+          "name": "Nick Allen",
+          "party": "Democrat",
+          "district": "8",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/allen01",
+          "committees": [
+            "Ways and Means Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-24",
+          "name": "Tiffany T. Alston",
+          "party": "Democrat",
+          "district": "24",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/alston01",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-40",
+          "name": "Marlon Amprey",
+          "party": "Democrat",
+          "district": "40",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/amprey01",
+          "committees": [
+            "Economic Matters Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-38a",
+          "name": "H. Kevin Anderson",
+          "party": "Republican",
+          "district": "38A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/anderson01",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-36",
+          "name": "Steven J. Arentz",
+          "party": "Republican",
+          "district": "36",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/arentz01",
+          "committees": [
+            "Economic Matters Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-7b",
+          "name": "Lauren Arikan",
+          "party": "Republican",
+          "district": "7B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/arikan01",
+          "committees": [
+            "Judiciary Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-33c",
+          "name": "Heather Bagnall",
+          "party": "Democrat",
+          "district": "33C",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/bagnall01",
+          "committees": [
+            "Health Committee",
+            "Rules and Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-1c",
+          "name": "Terry L. Baker",
+          "party": "Republican",
+          "district": "1C",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/baker04",
+          "committees": [
+            "Appropriations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-21",
+          "name": "Ben Barnes",
+          "party": "Democrat",
+          "district": "21",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/barnes",
+          "committees": [
+            "Appropriations Committee",
+            "Rules and Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-32",
+          "name": "J. Sandy Bartlett",
+          "party": "Democrat",
+          "district": "32",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/bartlett02",
+          "committees": [
+            "Rules and Executive Nominations Committee",
+            "Judiciary Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-38b",
+          "name": "Barry Beauchamp",
+          "party": "Republican",
+          "district": "38B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/beauchamp01",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-30a",
+          "name": "Dylan Behler",
+          "party": "Democrat",
+          "district": "30A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/behler01",
+          "committees": [
+            "Environment and Transportation Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-8",
+          "name": "Harry Bhandari",
+          "party": "Democrat",
+          "district": "8",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/bhandari01",
+          "committees": [
+            "Economic Matters Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-23",
+          "name": "Adrian Boafo",
+          "party": "Democrat",
+          "district": "23",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/boafo01",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-5",
+          "name": "Christopher Eric Bouchat",
+          "party": "Republican",
+          "district": "5",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/bouchat01",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-43a",
+          "name": "Regina T. Boyce",
+          "party": "Democrat",
+          "district": "43A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/boyce01",
+          "committees": [
+            "Appropriations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-11b",
+          "name": "Jon S. Cardin",
+          "party": "Democrat",
+          "district": "11B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/cardin01",
+          "committees": [
+            "Judiciary Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-32",
+          "name": "Mark S. Chang",
+          "party": "Democrat",
+          "district": "32",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/chang01",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-20",
+          "name": "Lorig Charkoudian",
+          "party": "Democrat",
+          "district": "20",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/charkoudian01",
+          "committees": [
+            "Economic Matters Committee",
+            "Rules and Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-31",
+          "name": "Brian Chisholm",
+          "party": "Republican",
+          "district": "31",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/chisholm01",
+          "committees": [
+            "Ways and Means Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-4",
+          "name": "Barrie S. Ciliberti",
+          "party": "Republican",
+          "district": "4",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ciliberti01",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-24",
+          "name": "Derrick Coley",
+          "party": "Democrat",
+          "district": "24",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/coley01",
+          "committees": [
+            "Ways and Means Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-40",
+          "name": "Frank M. Conaway Jr.",
+          "party": "Democrat",
+          "district": "40",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/conaway",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-29b",
+          "name": "Brian M. Crosby",
+          "party": "Democrat",
+          "district": "29B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/crosby01",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-19",
+          "name": "Charlotte Crutchfield",
+          "party": "Democrat",
+          "district": "19",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/crutchfield01",
+          "committees": [
+            "Government, Labor, and Elections Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-19",
+          "name": "Bonnie Cullison",
+          "party": "Democrat",
+          "district": "19",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/cullison",
+          "committees": [
+            "Rules and Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-28",
+          "name": "Debra Davis",
+          "party": "Democrat",
+          "district": "28",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/davis02",
+          "committees": [
+            "Rules and Executive Nominations Committee",
+            "Judiciary Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-44a",
+          "name": "Eric Ebersole",
+          "party": "Democrat",
+          "district": "44A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ebersole01",
+          "committees": [
+            "Ways and Means Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-46",
+          "name": "Mark Edelson",
+          "party": "Democrat",
+          "district": "46",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/edelson01",
+          "committees": [
+            "Appropriations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-43a",
+          "name": "Elizabeth Embry",
+          "party": "Democrat",
+          "district": "43A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/embry01",
+          "committees": [
+            "Judiciary Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-3",
+          "name": "Kris Fair",
+          "party": "Democrat",
+          "district": "3",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/fair01",
+          "committees": [
+            "Government, Labor, and Elections Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-12a",
+          "name": "Jessica Feldmark",
+          "party": "Democrat",
+          "district": "12A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/feldmark01",
+          "committees": [
+            "Rules and Executive Nominations Committee",
+            "Ways and Means Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-47a",
+          "name": "Diana M. Fennell",
+          "party": "Democrat",
+          "district": "47A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/fennell01",
+          "committees": [
+            "Economic Matters Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-27c",
+          "name": "Mark N. Fisher",
+          "party": "Republican",
+          "district": "27C",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/fisher",
+          "committees": [
+            "Judiciary Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-15",
+          "name": "Linda Foley",
+          "party": "Democrat",
+          "district": "15",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/foley01",
+          "committees": [
+            "Environment and Transportation Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-43b",
+          "name": "Catherine M. Forbes",
+          "party": "Democrat",
+          "district": "43B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/forbes01",
+          "committees": [
+            "Appropriations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-15",
+          "name": "David Fraser-Hidalgo",
+          "party": "Democrat",
+          "district": "15",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/fraser01",
+          "committees": [
+            "Environment and Transportation Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-36",
+          "name": "Jefferson L. Ghrist",
+          "party": "Republican",
+          "district": "36",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ghrist01",
+          "committees": [
+            "Appropriations Committee",
+            "Rules and Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-6",
+          "name": "Robin L. Grammer Jr.",
+          "party": "Republican",
+          "district": "6",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/grammer01",
+          "committees": [
+            "Government, Labor, and Elections Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-35a",
+          "name": "Mike Griffith",
+          "party": "Republican",
+          "district": "35A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/griffith02",
+          "committees": [
+            "Ways and Means Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-42b",
+          "name": "Michele Guyton",
+          "party": "Democrat",
+          "district": "42B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/guyton01",
+          "committees": [
+            "Environment and Transportation Committee",
+            "Rules and Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-13",
+          "name": "Pam Lanman Guzzone",
+          "party": "Democrat",
+          "district": "13",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/guzzone01",
+          "committees": [
+            "Health Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-42a",
+          "name": "Alexander M. Harlan",
+          "party": "Republican",
+          "district": "42A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/harlan01",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-24",
+          "name": "Andrea Fletcher Harrison",
+          "party": "Democrat",
+          "district": "24",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/harrison01",
+          "committees": [
+            "Appropriations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-38c",
+          "name": "Wayne A. Hartman",
+          "party": "Republican",
+          "district": "38C",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hartman01",
+          "committees": [
+            "Ways and Means Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-22",
+          "name": "Anne Healey",
+          "party": "Democrat",
+          "district": "22",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/healey",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-12a",
+          "name": "Terri L. Hill",
+          "party": "Democrat",
+          "district": "12A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hill02",
+          "committees": [
+            "Health Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-1a",
+          "name": "Jim Hinebaugh Jr.",
+          "party": "Republican",
+          "district": "1A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hinebaugh01",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-23",
+          "name": "Marvin E. Holmes Jr.",
+          "party": "Democrat",
+          "district": "23",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/holmes",
+          "committees": [
+            "Environment and Transportation Committee",
+            "Rules and Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-35b",
+          "name": "Kevin B. Hornberger",
+          "party": "Republican",
+          "district": "35B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hornberger01",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-30b",
+          "name": "Seth A. Howard",
+          "party": "Republican",
+          "district": "30B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/howard01",
+          "committees": [
+            "Government, Labor, and Elections Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-37b",
+          "name": "Thomas S. Hutchinson",
+          "party": "Republican",
+          "district": "37B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hutchinson01",
+          "committees": [
+            "Health Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-47a",
+          "name": "Julian Ivey",
+          "party": "Democrat",
+          "district": "47A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ivey01",
+          "committees": [
+            "Appropriations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-36",
+          "name": "Jay A. Jacobs",
+          "party": "Republican",
+          "district": "36",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/jacobs%20j",
+          "committees": [
+            "Environment and Transportation Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-34a",
+          "name": "Andre V. Johnson Jr.",
+          "party": "Democrat",
+          "district": "34A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/johnson02",
+          "committees": [
+            "Economic Matters Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-34a",
+          "name": "Steve Johnson",
+          "party": "Democrat",
+          "district": "34A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/johnson01",
+          "committees": [
+            "Health Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-10",
+          "name": "Adrienne A. Jones",
+          "party": "Democrat",
+          "district": "10",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/jones",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-30a",
+          "name": "Dana Jones",
+          "party": "Democrat",
+          "district": "30A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/jones01",
+          "committees": [
+            "Appropriations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-14",
+          "name": "Anne R. Kaiser",
+          "party": "Democrat",
+          "district": "14",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/kaiser",
+          "committees": [
+            "Appropriations Committee",
+            "Rules and Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-18",
+          "name": "Aaron M. Kaufman",
+          "party": "Democrat",
+          "district": "18",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/kaufman01",
+          "committees": [
+            "Health Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-3",
+          "name": "Kenneth Kerr",
+          "party": "Democrat",
+          "district": "3",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/kerr01",
+          "committees": [
+            "Government, Labor, and Elections Committee",
+            "Rules and Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-31",
+          "name": "Nicholaus R. Kipke",
+          "party": "Republican",
+          "district": "31",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/kipke",
+          "committees": [
+            "Rules and Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-16",
+          "name": "Marc Korman",
+          "party": "Democrat",
+          "district": "16",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/korman01",
+          "committees": [
+            "Environment and Transportation Committee",
+            "Rules and Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-21",
+          "name": "Mary A. Lehman",
+          "party": "Democrat",
+          "district": "21",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/lehman01",
+          "committees": [
+            "Government, Labor, and Elections Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-46",
+          "name": "Robbyn Lewis",
+          "party": "Democrat",
+          "district": "46",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/lewis01",
+          "committees": [
+            "Environment and Transportation Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-27b",
+          "name": "Jeffrie E. Long Jr.",
+          "party": "Democrat",
+          "district": "27B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/long02",
+          "committees": [
+            "Environment and Transportation Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-6",
+          "name": "Robert B. Long",
+          "party": "Republican",
+          "district": "6",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/long01",
+          "committees": [
+            "Ways and Means Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-39",
+          "name": "Lesley J. Lopez",
+          "party": "Democrat",
+          "district": "39",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/lopez01",
+          "committees": [
+            "Health Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-44b",
+          "name": "Aletheia McCaskill",
+          "party": "Democrat",
+          "district": "44B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mccaskill01",
+          "committees": [
+            "Appropriations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-34b",
+          "name": "Susan K. McComas",
+          "party": "Republican",
+          "district": "34B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mccomas",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-6",
+          "name": "Ric Metzgar",
+          "party": "Republican",
+          "district": "6",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/metzgar01",
+          "committees": [
+            "Appropriations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-4",
+          "name": "April Miller",
+          "party": "Republican",
+          "district": "4",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/miller03",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-14",
+          "name": "Bernice Mireku-North",
+          "party": "Democrat",
+          "district": "14",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mireku01",
+          "committees": [
+            "Ways and Means Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-13",
+          "name": "Gabriel M. Moreno",
+          "party": "Democrat",
+          "district": "13",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/moreno01",
+          "committees": [
+            "Judiciary Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-29a",
+          "name": "Matthew Morgan",
+          "party": "Republican",
+          "district": "29A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/morgan02",
+          "committees": [
+            "Ways and Means Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-29c",
+          "name": "Todd B. Morgan",
+          "party": "Republican",
+          "district": "29C",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/morgan03",
+          "committees": [
+            "Environment and Transportation Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-7a",
+          "name": "Ryan Nawrocki",
+          "party": "Republican",
+          "district": "7A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/nawrocki01",
+          "committees": [
+            "Environment and Transportation Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-31",
+          "name": "LaToya Nkongolo",
+          "party": "Republican",
+          "district": "31",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/nkongolo01",
+          "committees": [
+            "Judiciary Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-27a",
+          "name": "Darrell Odom",
+          "party": "Democrat",
+          "district": "27A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/odom01",
+          "committees": [
+            "Judiciary Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-17",
+          "name": "Julie Palakovich Carr",
+          "party": "Democrat",
+          "district": "17",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/palakovich01",
+          "committees": [
+            "Ways and Means Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-11a",
+          "name": "Cheryl E. Pasteur",
+          "party": "Democrat",
+          "district": "11A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/pasteur01",
+          "committees": [
+            "Ways and Means Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-28",
+          "name": "Edith J. Patterson",
+          "party": "Democrat",
+          "district": "28",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/patterson02",
+          "committees": [
+            "Ways and Means Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-10",
+          "name": "N. Scott Phillips",
+          "party": "Democrat",
+          "district": "10",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/phillips02",
+          "committees": [
+            "Judiciary Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-33a",
+          "name": "Andrew C. Pruski",
+          "party": "Democrat",
+          "district": "33A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/pruski01",
+          "committees": [
+            "Appropriations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-15",
+          "name": "Lily Qi",
+          "party": "Democrat",
+          "district": "15",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/qi01",
+          "committees": [
+            "Economic Matters Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-14",
+          "name": "Pam Queen",
+          "party": "Democrat",
+          "district": "14",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/queen01",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-35a",
+          "name": "Teresa E. Reilly",
+          "party": "Republican",
+          "district": "35A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/reilly01",
+          "committees": [
+            "Health Committee",
+            "Rules and Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-25",
+          "name": "Kent Roberson",
+          "party": "Democrat",
+          "district": "25",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/roberson01",
+          "committees": [
+            "Environment and Transportation Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-25",
+          "name": "Denise Roberts",
+          "party": "Democrat",
+          "district": "25",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/roberts01",
+          "committees": [
+            "Economic Matters Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-32",
+          "name": "Mike Rogers",
+          "party": "Democrat",
+          "district": "32",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/rogers01",
+          "committees": [
+            "Economic Matters Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-5",
+          "name": "April Rose",
+          "party": "Republican",
+          "district": "5",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/rose01",
+          "committees": [
+            "Economic Matters Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-41",
+          "name": "Samuel I. Rosenberg",
+          "party": "Democrat",
+          "district": "41",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/rosenberg",
+          "committees": [
+            "Appropriations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-8",
+          "name": "Kim Ross",
+          "party": "Democrat",
+          "district": "8",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ross01",
+          "committees": [
+            "Health Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-41",
+          "name": "Malcolm P. Ruff",
+          "party": "Democrat",
+          "district": "41",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ruff01",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-44b",
+          "name": "Sheila Ruth",
+          "party": "Democrat",
+          "district": "44B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ruth01",
+          "committees": [
+            "Government, Labor, and Elections Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-37a",
+          "name": "Sheree Sample-Hughes",
+          "party": "Democrat",
+          "district": "37A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/sample01",
+          "committees": [
+            "Government, Labor, and Elections Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-2b",
+          "name": "Matthew J. Schindler",
+          "party": "Democrat",
+          "district": "2B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/schindler01",
+          "committees": [
+            "Government, Labor, and Elections Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-33b",
+          "name": "Stuart Michael Schmidt Jr.",
+          "party": "Republican",
+          "district": "33B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/schmidt01",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-18",
+          "name": "Emily Shetty",
+          "party": "Democrat",
+          "district": "18",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/shetty01",
+          "committees": [
+            "Appropriations Committee",
+            "Rules and Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-12b",
+          "name": "Gary Simmons",
+          "party": "Democrat",
+          "district": "12B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/simmons01",
+          "committees": [
+            "Judiciary Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-3",
+          "name": "Karen Simpson",
+          "party": "Democrat",
+          "district": "3",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/simpson01",
+          "committees": [
+            "Judiciary Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-45",
+          "name": "Stephanie Smith",
+          "party": "Democrat",
+          "district": "45",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/smith03",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-18",
+          "name": "Jared Solomon",
+          "party": "Democrat",
+          "district": "18",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/solomon01",
+          "committees": [
+            "Government, Labor, and Elections Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-17",
+          "name": "Ryan Spiegel",
+          "party": "Democrat",
+          "district": "17",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/spiegel01",
+          "committees": [
+            "Appropriations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-11b",
+          "name": "Dana Stein",
+          "party": "Democrat",
+          "district": "11B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/stein",
+          "committees": [
+            "Environment and Transportation Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-19",
+          "name": "Vaughn Stewart",
+          "party": "Democrat",
+          "district": "19",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/stewart01",
+          "committees": [
+            "Economic Matters Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-41",
+          "name": "Sean A. Stinnett",
+          "party": "Democrat",
+          "district": "41",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/stinnett01",
+          "committees": [
+            "Government, Labor, and Elections Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-42c",
+          "name": "Joshua J. Stonko",
+          "party": "Republican",
+          "district": "42C",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/stonko01",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-7a",
+          "name": "Kathy Szeliga",
+          "party": "Republican",
+          "district": "7A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/szeliga",
+          "committees": [
+            "Health Committee",
+            "Rules and Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-47b",
+          "name": "Deni Taveras",
+          "party": "Democrat",
+          "district": "47B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/taveras01",
+          "committees": [
+            "Health Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-23",
+          "name": "Kym Taylor",
+          "party": "Democrat",
+          "district": "23",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/taylor03",
+          "committees": [
+            "Judiciary Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-13",
+          "name": "Jen Terrasa",
+          "party": "Democrat",
+          "district": "13",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/terrasa01",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-25",
+          "name": "Karen Toles",
+          "party": "Democrat",
+          "district": "25",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/toles01",
+          "committees": [
+            "Appropriations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-5",
+          "name": "Chris Tomlinson",
+          "party": "Republican",
+          "district": "5",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/tomlinson01",
+          "committees": [
+            "Government, Labor, and Elections Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-26",
+          "name": "Veronica Turner",
+          "party": "Democrat",
+          "district": "26",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/turner01",
+          "committees": [
+            "Health Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-26",
+          "name": "Kriselda Valderrama",
+          "party": "Democrat",
+          "district": "26",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/valderrama",
+          "committees": [
+            "Economic Matters Committee",
+            "Rules and Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-2a",
+          "name": "William Valentine",
+          "party": "Republican",
+          "district": "2A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/valentine01",
+          "committees": [
+            "Judiciary Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-17",
+          "name": "Joe Vogel",
+          "party": "Democrat",
+          "district": "17",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/vogel01",
+          "committees": [
+            "Ways and Means Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-9b",
+          "name": "Courtney Watson",
+          "party": "Democrat",
+          "district": "9B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/watson02",
+          "committees": [
+            "Appropriations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-40",
+          "name": "Melissa Wells",
+          "party": "Democrat",
+          "district": "40",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wells02",
+          "committees": [
+            "Government, Labor, and Elections Committee",
+            "Rules and Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-10",
+          "name": "Jennifer White Holland",
+          "party": "Democrat",
+          "district": "10",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/white01",
+          "committees": [
+            "Health Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-20",
+          "name": "Jheanelle K. Wilkins",
+          "party": "Democrat",
+          "district": "20",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wilkins01",
+          "committees": [
+            "Rules and Executive Nominations Committee",
+            "Ways and Means Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-22",
+          "name": "Nicole A. Williams",
+          "party": "Democrat",
+          "district": "22",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/williams01",
+          "committees": []
+        },
+        {
+          "id": "md-lower-district-28",
+          "name": "C. T. Wilson",
+          "party": "Democrat",
+          "district": "28",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wilson",
+          "committees": [
+            "Rules and Executive Nominations Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-39",
+          "name": "Greg Wims",
+          "party": "Democrat",
+          "district": "39",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wims01",
+          "committees": [
+            "Ways and Means Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-2a",
+          "name": "William J. Wivell",
+          "party": "Republican",
+          "district": "2A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wivell01",
+          "committees": [
+            "Economic Matters Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-16",
+          "name": "Sarah Wolek",
+          "party": "Democrat",
+          "district": "16",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wolek01",
+          "committees": [
+            "Economic Matters Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-26",
+          "name": "Jamila J. Woods",
+          "party": "Democrat",
+          "district": "26",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/woods01",
+          "committees": [
+            "Judiciary Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-16",
+          "name": "Teresa Woorman",
+          "party": "Democrat",
+          "district": "16",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/woorman01",
+          "committees": [
+            "Health Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-9a",
+          "name": "Chao Wu",
+          "party": "Democrat",
+          "district": "9A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wu01",
+          "committees": [
+            "Government, Labor, and Elections Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-45",
+          "name": "Caylin Young",
+          "party": "Democrat",
+          "district": "45",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/young05",
+          "committees": [
+            "Ways and Means Committee"
+          ]
+        },
+        {
+          "id": "md-lower-district-9a",
+          "name": "Natalie Ziegler",
+          "party": "Democrat",
+          "district": "9A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ziegler01",
+          "committees": [
+            "Environment and Transportation Committee"
+          ]
+        }
+      ]
+    }
+  },
+  "committees": [
+    {
+      "id": "md-upper-b-t",
+      "name": "Budget and Taxation Committee",
+      "chamber": "upper",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=b%26t",
+      "chair": "Guy Guzzone",
+      "vice_chair": "Jim Rosapepe",
+      "members": [
+        "Guy Guzzone",
+        "Jim Rosapepe",
+        "Malcolm Augustine",
+        "Jack Bailey",
+        "Joanne C. Benson",
+        "Paul D. Corderman",
+        "Shelly Hettleman",
+        "J.B. Jennings",
+        "Nancy J. King",
+        "Karen Lewis Young",
+        "Cory V. McCray",
+        "Johnny Ray Salling",
+        "Craig J. Zucker"
+      ]
+    },
+    {
+      "id": "md-upper-eee",
+      "name": "Education, Energy, and the Environment Committee",
+      "chamber": "upper",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=eee",
+      "chair": "Brian J. Feldman",
+      "vice_chair": "Cheryl C. Kagan",
+      "members": [
+        "Brian J. Feldman",
+        "Cheryl C. Kagan",
+        "Dalya Attar",
+        "Benjamin Brooks",
+        "Mary Beth Carozza",
+        "Jason C. Gallion",
+        "Kevin M. Harris",
+        "Katie Fry Hester",
+        "Bryan W. Simonaire",
+        "Mary Washington",
+        "Ron Watson"
+      ]
+    },
+    {
+      "id": "md-upper-exn",
+      "name": "Executive Nominations Committee",
+      "chamber": "upper",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=exn",
+      "chair": "Benjamin Brooks",
+      "vice_chair": "C. Anthony Muse",
+      "members": [
+        "Benjamin Brooks",
+        "C. Anthony Muse",
+        "Malcolm Augustine",
+        "Pamela Beidle",
+        "Mary Beth Carozza",
+        "Brian J. Feldman",
+        "Bill Ferguson",
+        "Guy Guzzone",
+        "Antonio Hayes",
+        "Stephen S. Hershey Jr.",
+        "Mary-Dulany James",
+        "Nancy J. King",
+        "Cory V. McCray",
+        "Mike McKay",
+        "Justin Ready",
+        "Jim Rosapepe",
+        "William C. Smith Jr.",
+        "Charles E. Sydnor III",
+        "Craig J. Zucker"
+      ]
+    },
+    {
+      "id": "md-upper-fin",
+      "name": "Finance Committee",
+      "chamber": "upper",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=fin",
+      "chair": "Pamela Beidle",
+      "vice_chair": "Antonio Hayes",
+      "members": [
+        "Pamela Beidle",
+        "Antonio Hayes",
+        "Arthur Ellis",
+        "Dawn Gile",
+        "Stephen S. Hershey Jr.",
+        "Carl Jackson",
+        "Benjamin F. Kramer",
+        "Clarence K. Lam",
+        "Johnny Mautz",
+        "Justin Ready",
+        "Alonzo T. Washington"
+      ]
+    },
+    {
+      "id": "md-upper-jpr",
+      "name": "Judicial Proceedings Committee",
+      "chamber": "upper",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=jpr",
+      "chair": "William C. Smith Jr.",
+      "vice_chair": "Jeff Waldstreicher",
+      "members": [
+        "William C. Smith Jr.",
+        "Jeff Waldstreicher",
+        "Nick Charles",
+        "William G. Folden",
+        "Shaneka Henson",
+        "Mary-Dulany James",
+        "Sara Love",
+        "Mike McKay",
+        "C. Anthony Muse",
+        "Charles E. Sydnor III",
+        "Chris West"
+      ]
+    },
+    {
+      "id": "md-upper-sru",
+      "name": "Rules Committee",
+      "chamber": "upper",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=sru",
+      "chair": "Katie Fry Hester",
+      "vice_chair": "Arthur Ellis",
+      "members": [
+        "Katie Fry Hester",
+        "Arthur Ellis",
+        "Pamela Beidle",
+        "Benjamin Brooks",
+        "Brian J. Feldman",
+        "Bill Ferguson",
+        "Guy Guzzone",
+        "Stephen S. Hershey Jr.",
+        "J.B. Jennings",
+        "Nancy J. King",
+        "Justin Ready",
+        "William C. Smith Jr."
+      ]
+    },
+    {
+      "id": "md-lower-app",
+      "name": "Appropriations Committee",
+      "chamber": "lower",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=app",
+      "chair": "Ben Barnes",
+      "vice_chair": "Anne R. Kaiser",
+      "members": [
+        "Ben Barnes",
+        "Anne R. Kaiser",
+        "Gabriel Acevero",
+        "Terry L. Baker",
+        "Regina T. Boyce",
+        "Mark Edelson",
+        "Catherine M. Forbes",
+        "Jefferson L. Ghrist",
+        "Andrea Fletcher Harrison",
+        "Julian Ivey",
+        "Dana Jones",
+        "Aletheia McCaskill",
+        "Ric Metzgar",
+        "Andrew C. Pruski",
+        "Samuel I. Rosenberg",
+        "Emily Shetty",
+        "Ryan Spiegel",
+        "Karen Toles",
+        "Courtney Watson"
+      ]
+    },
+    {
+      "id": "md-lower-ecm",
+      "name": "Economic Matters Committee",
+      "chamber": "lower",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=ecm",
+      "chair": "Kriselda Valderrama",
+      "vice_chair": "Lorig Charkoudian",
+      "members": [
+        "Kriselda Valderrama",
+        "Lorig Charkoudian",
+        "Christopher T. Adams",
+        "Marlon Amprey",
+        "Steven J. Arentz",
+        "Harry Bhandari",
+        "Diana M. Fennell",
+        "Andre V. Johnson Jr.",
+        "Jesse T. Pippy",
+        "Lily Qi",
+        "Denise Roberts",
+        "Mike Rogers",
+        "April Rose",
+        "Vaughn Stewart",
+        "William J. Wivell",
+        "Sarah Wolek"
+      ]
+    },
+    {
+      "id": "md-lower-ent",
+      "name": "Environment and Transportation Committee",
+      "chamber": "lower",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=ent",
+      "chair": "Marc Korman",
+      "vice_chair": "Michele Guyton",
+      "members": [
+        "Marc Korman",
+        "Michele Guyton",
+        "Dylan Behler",
+        "Jason C. Buckel",
+        "Linda Foley",
+        "David Fraser-Hidalgo",
+        "Marvin E. Holmes Jr.",
+        "Jay A. Jacobs",
+        "Robbyn Lewis",
+        "Jeffrie E. Long Jr.",
+        "Todd B. Morgan",
+        "Ryan Nawrocki",
+        "Kent Roberson",
+        "Dana Stein",
+        "Natalie Ziegler"
+      ]
+    },
+    {
+      "id": "md-lower-gle",
+      "name": "Government, Labor, and Elections Committee",
+      "chamber": "lower",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=gle",
+      "chair": "Melissa Wells",
+      "vice_chair": "Kenneth Kerr",
+      "members": [
+        "Melissa Wells",
+        "Kenneth Kerr",
+        "Luke Clippinger",
+        "Charlotte Crutchfield",
+        "Kris Fair",
+        "Robin L. Grammer Jr.",
+        "Seth A. Howard",
+        "Mary A. Lehman",
+        "Sheila Ruth",
+        "Sheree Sample-Hughes",
+        "Matthew J. Schindler",
+        "Jared Solomon",
+        "Sean A. Stinnett",
+        "Chris Tomlinson",
+        "Chao Wu"
+      ]
+    },
+    {
+      "id": "md-lower-hlt",
+      "name": "Health Committee",
+      "chamber": "lower",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=hlt",
+      "chair": "Heather Bagnall",
+      "vice_chair": "Terri L. Hill",
+      "members": [
+        "Heather Bagnall",
+        "Terri L. Hill",
+        "Pam Lanman Guzzone",
+        "Thomas S. Hutchinson",
+        "Steve Johnson",
+        "Aaron M. Kaufman",
+        "Lesley J. Lopez",
+        "Ashanti Martinez",
+        "Teresa E. Reilly",
+        "Kim Ross",
+        "Kathy Szeliga",
+        "Deni Taveras",
+        "Veronica Turner",
+        "Jennifer White Holland",
+        "Teresa Woorman"
+      ]
+    },
+    {
+      "id": "md-lower-hru",
+      "name": "Rules and Executive Nominations Committee",
+      "chamber": "lower",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=hru",
+      "chair": "Marvin E. Holmes Jr.",
+      "vice_chair": "Emily Shetty",
+      "members": [
+        "Marvin E. Holmes Jr.",
+        "Emily Shetty",
+        "Heather Bagnall",
+        "Ben Barnes",
+        "J. Sandy Bartlett",
+        "Jason C. Buckel",
+        "Lorig Charkoudian",
+        "Luke Clippinger",
+        "Bonnie Cullison",
+        "Debra Davis",
+        "Jessica Feldmark",
+        "Jefferson L. Ghrist",
+        "Michele Guyton",
+        "Anne R. Kaiser",
+        "Kenneth Kerr",
+        "Nicholaus R. Kipke",
+        "Marc Korman",
+        "David Moon",
+        "Jesse T. Pippy",
+        "Teresa E. Reilly",
+        "Kathy Szeliga",
+        "Kriselda Valderrama",
+        "Melissa Wells",
+        "Jheanelle K. Wilkins",
+        "C. T. Wilson"
+      ]
+    },
+    {
+      "id": "md-lower-jud",
+      "name": "Judiciary Committee",
+      "chamber": "lower",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=jud",
+      "chair": "J. Sandy Bartlett",
+      "vice_chair": "Debra Davis",
+      "members": [
+        "J. Sandy Bartlett",
+        "Debra Davis",
+        "Lauren Arikan",
+        "Jon S. Cardin",
+        "Elizabeth Embry",
+        "Mark N. Fisher",
+        "David Moon",
+        "Gabriel M. Moreno",
+        "LaToya Nkongolo",
+        "Darrell Odom",
+        "N. Scott Phillips",
+        "Gary Simmons",
+        "Karen Simpson",
+        "Kym Taylor",
+        "William Valentine",
+        "Jamila J. Woods"
+      ]
+    },
+    {
+      "id": "md-lower-w-m",
+      "name": "Ways and Means Committee",
+      "chamber": "lower",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=w%26m",
+      "chair": "Jheanelle K. Wilkins",
+      "vice_chair": "Jessica Feldmark",
+      "members": [
+        "Jheanelle K. Wilkins",
+        "Jessica Feldmark",
+        "Jackie Addison",
+        "Nick Allen",
+        "Brian Chisholm",
+        "Derrick Coley",
+        "Eric Ebersole",
+        "Mike Griffith",
+        "Wayne A. Hartman",
+        "Robert B. Long",
+        "Bernice Mireku-North",
+        "Matthew Morgan",
+        "Julie Palakovich Carr",
+        "Cheryl E. Pasteur",
+        "Edith J. Patterson",
+        "Joe Vogel",
+        "Greg Wims",
+        "Caylin Young"
+      ]
+    }
+  ]
+}

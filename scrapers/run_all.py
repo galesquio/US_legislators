@@ -78,13 +78,13 @@ def write_state(abbr: str, doc: Dict[str, Any]) -> Path:
     return path
 
 
-def build_index(available: List[str]) -> Dict[str, Any]:
-    """Build/refresh ``data/index.json`` from the state files on disk."""
+def build_index() -> Dict[str, Any]:
+    """Build/refresh ``data/index.json`` from all state files on disk."""
     states: List[Dict[str, Any]] = []
-    for abbr in available:
-        path = STATES_DIR / f"{abbr}.json"
-        if not path.exists():
+    for path in sorted(STATES_DIR.glob("*.json")):
+        if path.name == "index.json":
             continue
+        abbr = path.stem
         try:
             doc = json.loads(path.read_text(encoding="utf-8"))
         except (json.JSONDecodeError, OSError):
@@ -190,7 +190,7 @@ def main(argv: Optional[List[str]] = None) -> int:
 
     if not args.no_write and ok:
         DATA_DIR.mkdir(parents=True, exist_ok=True)
-        index = build_index(selected)
+        index = build_index()
         (DATA_DIR / "index.json").write_text(
             json.dumps(index, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
         )

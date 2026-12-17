@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-17T13:59:59Z",
+  "generated_at": "2026-12-17T14:30:56Z",
   "states": [
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "upper_count": 47,
+      "lower_count": 141,
+      "committee_count": 14,
+      "last_scraped": "2026-12-17T14:30:01Z",
+      "source_urls": {
+        "upper": "https://mgaleg.maryland.gov/mgawebsite/Members/Index/senate",
+        "lower": "https://mgaleg.maryland.gov/mgawebsite/Members/Index/house",
+        "committees": "https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=b%26t"
+      }
+    },
     {
       "state": "ME",
       "state_name": "Maine",

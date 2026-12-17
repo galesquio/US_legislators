@@ -117,6 +117,27 @@ Known nuances:
 - Tribal (non-voting) House representatives have no numeric district; they are
   recorded with party "Other" and a descriptive district when present.
 
+## Maryland data notes
+
+Maryland's data comes from official pages on `mgaleg.maryland.gov`:
+
+| Data | Source |
+|------|--------|
+| Senate (47) | `mgawebsite/Members/Index/senate` (HTML) |
+| House of Delegates (141) | `mgawebsite/Members/Index/house` (HTML) |
+| Committees (14 standing) | `mgawebsite/Committees/Index/{senate,house}` + per-committee detail pages |
+
+Known nuances:
+
+- Maryland has **separate** Senate and House standing committees (no joint
+  committees). Only the 6 Senate + 8 House standing committees are collected;
+  the "Select", "Special", and county "Delegation" committees are
+  administrative and excluded.
+- Full committee membership is fetched from each committee's detail page.
+- Member email/phone are not on the index pages and are left empty.
+- A minority of House members are not on any standing committee (they serve on
+  county delegations instead).
+
 ## Automation
 
 `scrape.yml` runs weekly on Sundays (06:00 UTC) and daily during the
