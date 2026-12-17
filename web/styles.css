@@ -1,0 +1,108 @@
+:root {
+  --bg: #f5f6f8;
+  --surface: #ffffff;
+  --text: #1f2328;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --primary: #1d4ed8;
+  --primary-soft: #eff4ff;
+  --rep: #b91c1c;
+  --dem: #1d4ed8;
+  --ind: #7c3aed;
+  --other: #64748b;
+}
+
+* { box-sizing: border-box; }
+
+/* Ensure the `hidden` attribute always wins over any display rule. */
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.5;
+}
+
+.container { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+
+/* Header */
+.site-header { background: var(--surface); border-bottom: 1px solid var(--border); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 16px; flex-wrap: wrap; }
+.site-title { margin: 0; font-size: 1.5rem; }
+.site-subtitle { margin: 4px 0 0; color: var(--muted); font-size: 0.9rem; }
+.site-subtitle code { background: var(--bg); padding: 1px 5px; border-radius: 4px; }
+
+/* Buttons */
+.btn {
+  display: inline-block; padding: 8px 14px; border: 1px solid var(--border);
+  border-radius: 8px; background: var(--surface); color: var(--text);
+  cursor: pointer; font-size: 0.9rem; text-decoration: none;
+}
+.btn:hover { border-color: var(--primary); color: var(--primary); }
+
+/* Dashboard */
+.dashboard-meta { color: var(--muted); font-size: 0.85rem; margin: 16px 0 12px; }
+.state-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; margin: 12px 0 24px; }
+.state-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+  padding: 16px; cursor: pointer; transition: box-shadow 0.15s, transform 0.15s;
+}
+.state-card:hover { box-shadow: 0 4px 14px rgba(0,0,0,0.08); transform: translateY(-1px); }
+.state-card h3 { margin: 0 0 6px; font-size: 1.1rem; }
+.state-card .counts { display: flex; gap: 14px; color: var(--muted); font-size: 0.85rem; }
+.state-card .verified { margin-top: 10px; font-size: 0.8rem; color: var(--muted); }
+.counts b { color: var(--text); }
+
+/* Detail */
+#detail { margin: 20px 0 32px; }
+.detail-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+.detail-head h2 { margin: 0; font-size: 1.4rem; }
+.muted { color: var(--muted); font-size: 0.85rem; margin: 4px 0 0; }
+.detail-links { display: flex; flex-direction: column; gap: 6px; align-items: flex-end; }
+
+.controls { display: flex; gap: 10px; margin: 18px 0 14px; flex-wrap: wrap; }
+.controls input, .controls select {
+  padding: 8px 12px; border: 1px solid var(--border); border-radius: 8px; font-size: 0.9rem;
+}
+.controls input { flex: 1; min-width: 220px; }
+
+.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--border); margin-bottom: 16px; }
+.tab {
+  padding: 9px 16px; border: none; background: none; cursor: pointer; font-size: 0.9rem;
+  color: var(--muted); border-bottom: 2px solid transparent;
+}
+.tab.active { color: var(--primary); border-bottom-color: var(--primary); font-weight: 600; }
+
+/* Cards */
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.member-card, .committee-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px;
+}
+.member-card h4, .committee-card h4 { margin: 0 0 4px; font-size: 1rem; }
+.member-card .line { font-size: 0.85rem; color: var(--muted); }
+.member-card .committees { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 4px; }
+.chip {
+  background: var(--primary-soft); color: var(--primary); border-radius: 999px;
+  padding: 2px 9px; font-size: 0.75rem;
+}
+a { color: var(--primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Party badges */
+.party { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 0.72rem; font-weight: 600; color: #fff; }
+.party.Democrat { background: var(--dem); }
+.party.Republican { background: var(--rep); }
+.party.Independent { background: var(--ind); }
+.party.Other { background: var(--other); }
+
+.committee-card .chair { font-size: 0.85rem; color: var(--muted); margin: 2px 0 6px; }
+.committee-card .members-list { font-size: 0.82rem; color: var(--text); }
+
+.empty { color: var(--muted); text-align: center; padding: 32px 0; }
+
+.site-footer { border-top: 1px solid var(--border); padding: 18px 0; margin-top: 24px; background: var(--surface); }
+.site-footer p { color: var(--muted); font-size: 0.8rem; margin: 0; }
+
+.count-note { color: var(--muted); font-size: 0.8rem; margin: 4px 0 14px; }

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>State Legislature Rosters</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <h1 class="site-title">State Legislature Rosters</h1>
+        <p class="site-subtitle">Upper house, lower house, and committees — sourced from official <code>.gov</code> sites.</p>
+      </div>
+      <button class="btn" id="back-btn" hidden>← All states</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Dashboard -->
+    <section id="dashboard">
+      <div class="dashboard-meta" id="dashboard-meta"></div>
+      <div id="state-list" class="state-list"></div>
+      <p class="empty" id="empty-state" hidden>No data found. Run the scraper first, then reload.</p>
+    </section>
+
+    <!-- State detail -->
+    <section id="detail" hidden>
+      <div class="detail-head">
+        <div>
+          <h2 id="detail-title"></h2>
+          <p class="muted" id="detail-meta"></p>
+        </div>
+        <div class="detail-links" id="detail-links"></div>
+      </div>
+
+      <div class="controls">
+        <input type="search" id="search" placeholder="Search by name, district, or committee…" />
+        <select id="party-filter">
+          <option value="">All parties</option>
+          <option value="Democrat">Democrat</option>
+          <option value="Republican">Republican</option>
+          <option value="Independent">Independent</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+
+      <div class="tabs" id="tabs">
+        <button class="tab active" data-tab="upper">Upper House</button>
+        <button class="tab" data-tab="lower">Lower House</button>
+        <button class="tab" data-tab="committees">Committees</button>
+      </div>
+
+      <div id="tab-upper" class="tab-panel"></div>
+      <div id="tab-lower" class="tab-panel" hidden></div>
+      <div id="tab-committees" class="tab-panel" hidden></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Data is collected from official state legislature websites and reflects what those sites publish at scrape time.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

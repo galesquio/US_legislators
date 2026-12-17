@@ -1,0 +1,3166 @@
+{
+  "state": "ME",
+  "state_name": "Maine",
+  "last_scraped": "2026-12-17T13:59:59Z",
+  "session": "133rd Legislature (First Regular Session)",
+  "chambers": {
+    "upper": {
+      "name": "Senate",
+      "source_url": "https://legislature.maine.gov/senate/district-listing/9526",
+      "expected_count": 35,
+      "members": [
+        {
+          "id": "me-upper-district-1",
+          "name": "Lucien Daigle",
+          "party": "Republican",
+          "district": "1",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District1",
+          "committees": [
+            "Appropriations and Financial Affairs"
+          ]
+        },
+        {
+          "id": "me-upper-district-2",
+          "name": "Harold \"Trey\" L. Stewart, III",
+          "party": "Republican",
+          "district": "2",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District2",
+          "committees": [
+            "Joint Select Committee on Joint Rules"
+          ]
+        },
+        {
+          "id": "me-upper-district-3",
+          "name": "Joel R. Stetkis",
+          "party": "Republican",
+          "district": "3",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District3",
+          "committees": [
+            "Health and Human Services",
+            "Energy, Utilities and Technology"
+          ]
+        },
+        {
+          "id": "me-upper-district-4",
+          "name": "Chad R. Perkins",
+          "party": "Republican",
+          "district": "4",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District4",
+          "committees": [
+            "Judiciary",
+            "Government Oversight Committee",
+            "Veterans and Business Affairs"
+          ]
+        },
+        {
+          "id": "me-upper-district-5",
+          "name": "Elizabeth M. Caruso",
+          "party": "Republican",
+          "district": "5",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District5",
+          "committees": [
+            "Governance and Elections",
+            "Agriculture, Conservation and Forestry"
+          ]
+        },
+        {
+          "id": "me-upper-district-6",
+          "name": "Billy Bob Faulkingham",
+          "party": "Republican",
+          "district": "6",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District6",
+          "committees": [
+            "Taxation",
+            "Marine Resources"
+          ]
+        },
+        {
+          "id": "me-upper-district-7",
+          "name": "Nicole C. Grohoski",
+          "party": "Democrat",
+          "district": "7",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District7",
+          "committees": [
+            "Taxation",
+            "Government Oversight Committee"
+          ]
+        },
+        {
+          "id": "me-upper-district-8",
+          "name": "Michael Tipping",
+          "party": "Democrat",
+          "district": "8",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District8",
+          "committees": [
+            "Taxation",
+            "Health Coverage, Insurance and Financial Services"
+          ]
+        },
+        {
+          "id": "me-upper-district-9",
+          "name": "Amy J. Roeder",
+          "party": "Democrat",
+          "district": "9",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/district9",
+          "committees": [
+            "Labor"
+          ]
+        },
+        {
+          "id": "me-upper-district-10",
+          "name": "David G. Haggan",
+          "party": "Republican",
+          "district": "10",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District10",
+          "committees": [
+            "Joint Select Committee on Joint Rules",
+            "Education and Cultural Affairs"
+          ]
+        },
+        {
+          "id": "me-upper-district-11",
+          "name": "Glenn \"Chip\" Curry",
+          "party": "Democrat",
+          "district": "11",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District11",
+          "committees": [
+            "Governance and Elections",
+            "Housing and Community Planning"
+          ]
+        },
+        {
+          "id": "me-upper-district-12",
+          "name": "Ann H. Matlack",
+          "party": "Democrat",
+          "district": "12",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District12",
+          "committees": [
+            "Marine Resources",
+            "Health and Human Services"
+          ]
+        },
+        {
+          "id": "me-upper-district-13",
+          "name": "Cameron D. Reny",
+          "party": "Democrat",
+          "district": "13",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District13",
+          "committees": [
+            "Appropriations and Financial Affairs"
+          ]
+        },
+        {
+          "id": "me-upper-district-14",
+          "name": "Craig V. Hickman",
+          "party": "Democrat",
+          "district": "14",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District14",
+          "committees": [
+            "Government Oversight Committee",
+            "Veterans and Business Affairs"
+          ]
+        },
+        {
+          "id": "me-upper-district-15",
+          "name": "Amanda A. Heath",
+          "party": "Democrat",
+          "district": "15",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District15",
+          "committees": [
+            "Agriculture, Conservation and Forestry"
+          ]
+        },
+        {
+          "id": "me-upper-district-16",
+          "name": "Patric A. Moore",
+          "party": "Democrat",
+          "district": "16",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District16",
+          "committees": [
+            "Housing and Community Planning",
+            "Veterans and Business Affairs"
+          ]
+        },
+        {
+          "id": "me-upper-district-17",
+          "name": "Rick G.Mason",
+          "party": "Republican",
+          "district": "17",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District17",
+          "committees": [
+            "Housing and Community Planning",
+            "Government Oversight Committee",
+            "Inland Fisheries and Wildlife"
+          ]
+        },
+        {
+          "id": "me-upper-district-18",
+          "name": "Elizabeth D. Bosworth",
+          "party": "Democrat",
+          "district": "18",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District18",
+          "committees": [
+            "Education and Cultural Affairs"
+          ]
+        },
+        {
+          "id": "me-upper-district-19",
+          "name": "Joseph E. Martin",
+          "party": "Republican",
+          "district": "19",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District19",
+          "committees": [
+            "Labor",
+            "Environment and Natural Resources"
+          ]
+        },
+        {
+          "id": "me-upper-district-20",
+          "name": "Michael R. Scott",
+          "party": "Democrat",
+          "district": "20",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District20",
+          "committees": [
+            "Labor",
+            "Inland Fisheries and Wildlife"
+          ]
+        },
+        {
+          "id": "me-upper-district-21",
+          "name": "Shanna Cox",
+          "party": "Democrat",
+          "district": "21",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District21",
+          "committees": [
+            "Governance and Elections",
+            "Appropriations and Financial Affairs"
+          ]
+        },
+        {
+          "id": "me-upper-district-22",
+          "name": "Kimberly Pomerleau",
+          "party": "Republican",
+          "district": "22",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District22",
+          "committees": [
+            "Transportation",
+            "Health Coverage, Insurance and Financial Services"
+          ]
+        },
+        {
+          "id": "me-upper-district-23",
+          "name": "Matthea E.L. Daughtry",
+          "party": "Democrat",
+          "district": "23",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District23",
+          "committees": [
+            "Joint Select Committee on Joint Rules"
+          ]
+        },
+        {
+          "id": "me-upper-district-24",
+          "name": "Denise Tepler",
+          "party": "Democrat",
+          "district": "24",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District24",
+          "committees": [
+            "Marine Resources",
+            "Environment and Natural Resources"
+          ]
+        },
+        {
+          "id": "me-upper-district-25",
+          "name": "Teresa S. Pierce",
+          "party": "Democrat",
+          "district": "25",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District25",
+          "committees": [
+            "Joint Select Committee on Joint Rules"
+          ]
+        },
+        {
+          "id": "me-upper-district-26",
+          "name": "Timothy E. Nangle",
+          "party": "Democrat",
+          "district": "26",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District26",
+          "committees": [
+            "Transportation",
+            "Inland Fisheries and Wildlife"
+          ]
+        },
+        {
+          "id": "me-upper-district-27",
+          "name": "Jill C. Duson",
+          "party": "Democrat",
+          "district": "27",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District27",
+          "committees": [
+            "Joint Select Committee on Joint Rules",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "me-upper-district-28",
+          "name": "Rachel Talbot Ross",
+          "party": "Democrat",
+          "district": "28",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District28",
+          "committees": [
+            "Judiciary",
+            "Criminal Justice and Public Safety"
+          ]
+        },
+        {
+          "id": "me-upper-district-29",
+          "name": "Vacant",
+          "party": "Other",
+          "district": "29",
+          "chamber": "upper",
+          "role": "Vacant",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District29",
+          "committees": []
+        },
+        {
+          "id": "me-upper-district-30",
+          "name": "Sophia B. Warren",
+          "party": "Democrat",
+          "district": "30",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District30",
+          "committees": [
+            "Energy, Utilities and Technology",
+            "Environment and Natural Resources"
+          ]
+        },
+        {
+          "id": "me-upper-district-31",
+          "name": "Donna Bailey",
+          "party": "Democrat",
+          "district": "31",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District31",
+          "committees": [
+            "Judiciary",
+            "Health Coverage, Insurance and Financial Services"
+          ]
+        },
+        {
+          "id": "me-upper-district-32",
+          "name": "Henry L. Ingwersen",
+          "party": "Democrat",
+          "district": "32",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District32",
+          "committees": [
+            "Agriculture, Conservation and Forestry",
+            "Education and Cultural Affairs"
+          ]
+        },
+        {
+          "id": "me-upper-district-33",
+          "name": "Matthew A. Harrington",
+          "party": "Republican",
+          "district": "33",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District33",
+          "committees": [
+            "Government Oversight Committee",
+            "Criminal Justice and Public Safety"
+          ]
+        },
+        {
+          "id": "me-upper-district-34",
+          "name": "Daniel R. Sayre",
+          "party": "Democrat",
+          "district": "34",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District34",
+          "committees": [
+            "Energy, Utilities and Technology",
+            "Criminal Justice and Public Safety"
+          ]
+        },
+        {
+          "id": "me-upper-district-35",
+          "name": "Michele Meyer",
+          "party": "Democrat",
+          "district": "35",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/District35",
+          "committees": [
+            "Government Oversight Committee",
+            "Health and Human Services"
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "name": "House of Representatives",
+      "source_url": "https://legislature.maine.gov/house/Home/ExportActiveMembers?format=csv",
+      "expected_count": 151,
+      "members": [
+        {
+          "id": "me-lower-district-86",
+          "name": "Abigail N. Geer",
+          "party": "Democrat",
+          "district": "86",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "abigail.geer@legislature.maine.gov",
+          "phone": "2074945252",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3164",
+          "committees": [
+            "Agriculture, Conservation and Forestry"
+          ]
+        },
+        {
+          "id": "me-lower-district-89",
+          "name": "Adam R. Lee",
+          "party": "Democrat",
+          "district": "89",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Adam.Lee@legislature.maine.gov",
+          "phone": "2073124057",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1491",
+          "committees": [
+            "Ethics",
+            "Appropriations and Financial Affairs",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "me-lower-district-85",
+          "name": "Adrienne Volpe",
+          "party": "Republican",
+          "district": "85",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "adrienne.volpe@legislature.maine.gov",
+          "phone": "2076366160",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3163",
+          "committees": [
+            "Governance and Elections"
+          ]
+        },
+        {
+          "id": "me-lower-district-150",
+          "name": "Alexandros Orestis",
+          "party": "Democrat",
+          "district": "150",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "alexandros.orestis@legislature.maine.gov",
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3192",
+          "committees": [
+            "Governance and Elections",
+            "Veterans and Business Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-61",
+          "name": "Alicia Collins",
+          "party": "Republican",
+          "district": "61",
+          "chamber": "lower",
+          "role": "Assistant Minority Leader",
+          "email": "Alicia.Collins@legislature.maine.gov",
+          "phone": "2077514736",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3119",
+          "committees": [
+            "Joint Select Committee on Joint Rules",
+            "Leaves of Absence",
+            "Rules and Business of the House",
+            "Ethics",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "me-lower-district-68",
+          "name": "Amanda N. Collamore",
+          "party": "Republican",
+          "district": "68",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Amanda.Collamore@legislature.maine.gov",
+          "phone": "2076797305",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1432",
+          "committees": [
+            "Housing and Community Planning"
+          ]
+        },
+        {
+          "id": "me-lower-district-21",
+          "name": "Ambureen Rana",
+          "party": "Democrat",
+          "district": "21",
+          "chamber": "lower",
+          "role": "Assistant Majority Leader",
+          "email": "ambureen.rana@legislature.maine.gov",
+          "phone": "2073505081",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1464",
+          "committees": [
+            "Elections"
+          ]
+        },
+        {
+          "id": "me-lower-district-111",
+          "name": "Amy D. Kuhn",
+          "party": "Democrat",
+          "district": "111",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Amy.Kuhn@legislature.maine.gov",
+          "phone": "2079396903",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1474",
+          "committees": [
+            "Judiciary",
+            "Ethics"
+          ]
+        },
+        {
+          "id": "me-lower-district-115",
+          "name": "Andrew J. Zarro",
+          "party": "Democrat",
+          "district": "115",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "andrew.zarro@legislature.maine.gov",
+          "phone": "2072721575",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3177",
+          "committees": [
+            "Criminal Justice and Public Safety"
+          ]
+        },
+        {
+          "id": "me-lower-district-31",
+          "name": "Andrew R. Torbett",
+          "party": "Republican",
+          "district": "31",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "andrew.torbett@legislature.maine.gov",
+          "phone": "2076592368",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3147",
+          "committees": [
+            "Inland Fisheries and Wildlife"
+          ]
+        },
+        {
+          "id": "me-lower-district-105",
+          "name": "Anne P. Graham",
+          "party": "Democrat",
+          "district": "105",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "anne.graham@legislature.maine.gov",
+          "phone": "2073704414",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/259",
+          "committees": [
+            "Engrossed Bills",
+            "Government Oversight Committee",
+            "Health and Human Services"
+          ]
+        },
+        {
+          "id": "me-lower-district-114",
+          "name": "April D. Fournier",
+          "party": "Democrat",
+          "district": "114",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "april.fournier@legislature.maine.gov",
+          "phone": "2073326764",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3176",
+          "committees": [
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "me-lower-district-9",
+          "name": "Arthur K. Mingo",
+          "party": "Republican",
+          "district": "9",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Arthur.Mingo@legislature.maine.gov",
+          "phone": "2072148537",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3107",
+          "committees": [
+            "Energy, Utilities and Technology"
+          ]
+        },
+        {
+          "id": "me-lower-district-1",
+          "name": "Austin L. Theriault",
+          "party": "Republican",
+          "district": "1",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "austin.theriault@legislature.maine.gov",
+          "phone": "2073167299",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1453",
+          "committees": [
+            "Transportation"
+          ]
+        },
+        {
+          "id": "me-lower-district-142",
+          "name": "Ayn M. Hanselmann",
+          "party": "Democrat",
+          "district": "142",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "ayn.hanselmann@legislature.maine.gov",
+          "phone": "2072062294",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3187",
+          "committees": [
+            "Appropriations and Financial Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-38",
+          "name": "Benjamin C. Hymes",
+          "party": "Republican",
+          "district": "38",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Benjamin.Hymes@legislature.maine.gov",
+          "phone": "2078083413",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1497",
+          "committees": [
+            "Veterans and Business Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-106",
+          "name": "Bradley M. Youngs",
+          "party": "Democrat",
+          "district": "106",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "bradley.youngs@legislature.maine.gov",
+          "phone": "2072549027",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3172",
+          "committees": [
+            "Energy, Utilities and Technology",
+            "Engrossed Bills"
+          ]
+        },
+        {
+          "id": "me-lower-district-65",
+          "name": "Cassie Julia",
+          "party": "Democrat",
+          "district": "65",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "cassie.julia@legislature.maine.gov",
+          "phone": "2076495110",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3122",
+          "committees": [
+            "Veterans and Business Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-137",
+          "name": "Charles E. Tilburg",
+          "party": "Democrat",
+          "district": "137",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "charles.tilburg@legislature.maine.gov",
+          "phone": "2077107501",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3184",
+          "committees": [
+            "Environment and Natural Resources"
+          ]
+        },
+        {
+          "id": "me-lower-district-48",
+          "name": "Charlotte Nutt",
+          "party": "Democrat",
+          "district": "48",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "charlotte.nutt@legislature.maine.gov",
+          "phone": "2077511326",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3154",
+          "committees": [
+            "Housing and Community Planning"
+          ]
+        },
+        {
+          "id": "me-lower-district-99",
+          "name": "Cheryl A. Golek",
+          "party": "Democrat",
+          "district": "99",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Cheryl.Golek@legislature.maine.gov",
+          "phone": "2075359857",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1494",
+          "committees": [
+            "Housing and Community Planning",
+            "Marine Resources"
+          ]
+        },
+        {
+          "id": "me-lower-district-110",
+          "name": "Christina R.C. Mitchell",
+          "party": "Democrat",
+          "district": "110",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Christina.Mitchell@legislature.maine.gov",
+          "phone": "2078296307",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3135",
+          "committees": [
+            "Education and Cultural Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-81",
+          "name": "Christopher A. Easton",
+          "party": "Democrat",
+          "district": "81",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "christopher.easton@legislature.maine.gov",
+          "phone": "2073297854",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3160",
+          "committees": [
+            "Education and Cultural Affairs",
+            "Inland Fisheries and Wildlife"
+          ]
+        },
+        {
+          "id": "me-lower-district-82",
+          "name": "Christopher A. Lewey",
+          "party": "Democrat",
+          "district": "82",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "christopher.lewey@legislature.maine.gov",
+          "phone": "2078904264",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3161",
+          "committees": [
+            "Agriculture, Conservation and Forestry"
+          ]
+        },
+        {
+          "id": "me-lower-district-45",
+          "name": "Clinton E. Collamore Sr.",
+          "party": "Independent",
+          "district": "45",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Clinton.Collamore@legislature.maine.gov",
+          "phone": "2077903114",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1498",
+          "committees": [
+            "Inland Fisheries and Wildlife",
+            "Marine Resources"
+          ]
+        },
+        {
+          "id": "me-lower-district-97",
+          "name": "Dale J. Crafts",
+          "party": "Republican",
+          "district": "97",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "dale.crafts@legislature.maine.gov",
+          "phone": "2075764748",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/199",
+          "committees": [
+            "Inland Fisheries and Wildlife"
+          ]
+        },
+        {
+          "id": "me-lower-district-88",
+          "name": "Dana N. Staples",
+          "party": "Democrat",
+          "district": "88",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "dana.staples@legislature.maine.gov",
+          "phone": "2072401671",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3165",
+          "committees": [
+            "Housing and Community Planning"
+          ]
+        },
+        {
+          "id": "me-lower-district-20",
+          "name": "Dani L. O'Halloran",
+          "party": "Democrat",
+          "district": "20",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Dani.OHalloran@legislature.maine.gov",
+          "phone": "2077454499",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3112",
+          "committees": [
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "me-lower-district-100",
+          "name": "Daniel J. Ankeles",
+          "party": "Democrat",
+          "district": "100",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Daniel.Ankeles@legislature.maine.gov",
+          "phone": "2077563793",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1495",
+          "committees": [
+            "Environment and Natural Resources"
+          ]
+        },
+        {
+          "id": "me-lower-district-50",
+          "name": "David A. Sinclair",
+          "party": "Democrat",
+          "district": "50",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "david.sinclair@legislature.maine.gov",
+          "phone": "2078071610",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1508",
+          "committees": [
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "me-lower-district-27",
+          "name": "David Giles",
+          "party": "Republican",
+          "district": "27",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "david.giles@legislature.maine.gov",
+          "phone": "2073609051",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3146",
+          "committees": [
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "me-lower-district-87",
+          "name": "David W. Boyer Jr.",
+          "party": "Republican",
+          "district": "87",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "David.Boyer@legislature.maine.gov",
+          "phone": "2072744633",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1489",
+          "committees": [
+            "Governance and Elections"
+          ]
+        },
+        {
+          "id": "me-lower-district-69",
+          "name": "Dean A. Cray",
+          "party": "Republican",
+          "district": "69",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "dean.cray@legislature.maine.gov",
+          "phone": "2074788279",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/249",
+          "committees": [
+            "Bills in the Second Reading",
+            "Agriculture, Conservation and Forestry"
+          ]
+        },
+        {
+          "id": "me-lower-district-6",
+          "name": "Donald J. Ardell",
+          "party": "Republican",
+          "district": "6",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Donald.Ardell@legislature.maine.gov",
+          "phone": "2075211130",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1457",
+          "committees": [
+            "Engrossed Bills",
+            "Government Oversight Committee",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "me-lower-district-72",
+          "name": "Doug A. Thomas",
+          "party": "Republican",
+          "district": "72",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "thomas.douglas@legislature.maine.gov",
+          "phone": "2072773017",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/404",
+          "committees": [
+            "Governance and Elections"
+          ]
+        },
+        {
+          "id": "me-lower-district-5",
+          "name": "Douglas C. Carlisle Jr.",
+          "party": "Republican",
+          "district": "5",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "douglas.carlisle@legislature.maine.gov",
+          "phone": "2077680523",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3143",
+          "committees": [
+            "Energy, Utilities and Technology"
+          ]
+        },
+        {
+          "id": "me-lower-district-126",
+          "name": "Drew Gattine",
+          "party": "Democrat",
+          "district": "126",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "andrew.gattine@legislature.maine.gov",
+          "phone": "2074093477",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/68",
+          "committees": [
+            "Appropriations and Financial Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-124",
+          "name": "Eric J. Nathanson",
+          "party": "Democrat",
+          "district": "124",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "eric.nathanson@legislature.maine.gov",
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3181",
+          "committees": [
+            "Governance and Elections"
+          ]
+        },
+        {
+          "id": "me-lower-district-80",
+          "name": "Ernest M. Fitts IV",
+          "party": "Republican",
+          "district": "80",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "ernest.fitts@legislature.maine.gov",
+          "phone": "2078904437",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3159",
+          "committees": [
+            "Inland Fisheries and Wildlife"
+          ]
+        },
+        {
+          "id": "me-lower-district-64",
+          "name": "Flavia M. DeBrito",
+          "party": "Democrat",
+          "district": "64",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Flavia.DeBrito@legislature.maine.gov",
+          "phone": "2076607212",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3121",
+          "committees": [
+            "Health and Human Services"
+          ]
+        },
+        {
+          "id": "me-lower-district-14",
+          "name": "Gary Friedmann",
+          "party": "Democrat",
+          "district": "14",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "gary.friedmann@legislature.maine.gov",
+          "phone": "2074607362",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3109",
+          "committees": [
+            "Taxation"
+          ]
+        },
+        {
+          "id": "me-lower-district-113",
+          "name": "Grayson B. Lookner",
+          "party": "Democrat",
+          "district": "113",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "grayson.lookner@legislature.maine.gov",
+          "phone": "2072003860",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1416",
+          "committees": [
+            "Criminal Justice and Public Safety",
+            "Housing and Community Planning"
+          ]
+        },
+        {
+          "id": "me-lower-district-75",
+          "name": "H. S. Landry Jr.",
+          "party": "Democrat",
+          "district": "75",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "scott.landry@legislature.maine.gov",
+          "phone": "2074919041",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1374",
+          "committees": [
+            "Bills in the Second Reading",
+            "Agriculture, Conservation and Forestry",
+            "Inland Fisheries and Wildlife"
+          ]
+        },
+        {
+          "id": "me-lower-district-15",
+          "name": "Holly R. Eaton",
+          "party": "Democrat",
+          "district": "15",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "holly.eaton@legislature.maine.gov",
+          "phone": "2076109281",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1461",
+          "committees": [
+            "Marine Resources",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "me-lower-district-147",
+          "name": "Holly T. Sargent",
+          "party": "Democrat",
+          "district": "147",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Holly.Sargent@legislature.maine.gov",
+          "phone": "6172301045",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1471",
+          "committees": [
+            "Education and Cultural Affairs",
+            "Joint Select Committee on Joint Rules"
+          ]
+        },
+        {
+          "id": "me-lower-district-28",
+          "name": "Irene A. Gifford",
+          "party": "Republican",
+          "district": "28",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Irene.Gifford@legislature.maine.gov",
+          "phone": "2072905087",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1465",
+          "committees": [
+            "Engrossed Bills",
+            "Marine Resources"
+          ]
+        },
+        {
+          "id": "me-lower-district-71",
+          "name": "Jack Ducharme",
+          "party": "Republican",
+          "district": "71",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "jack.ducharme@legislature.maine.gov",
+          "phone": "2074310775",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1434",
+          "committees": [
+            "Taxation"
+          ]
+        },
+        {
+          "id": "me-lower-district-35",
+          "name": "James E. Thorne",
+          "party": "Republican",
+          "district": "35",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Jim.Thorne@legislature.maine.gov",
+          "phone": "2077355827",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1431",
+          "committees": [
+            "Inland Fisheries and Wildlife",
+            "Veterans and Business Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-26",
+          "name": "James F. Dill",
+          "party": "Democrat",
+          "district": "26",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "James.Dill@legislature.maine.gov",
+          "phone": "2078273498",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/253",
+          "committees": [
+            "Inland Fisheries and Wildlife",
+            "Agriculture, Conservation and Forestry",
+            "Bills in the Second Reading"
+          ]
+        },
+        {
+          "id": "me-lower-district-30",
+          "name": "James L. White",
+          "party": "Republican",
+          "district": "30",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "james.white@legislature.maine.gov",
+          "phone": "2075647308",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1466",
+          "committees": [
+            "Criminal Justice and Public Safety",
+            "Veterans and Business Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-139",
+          "name": "Jamie K. Newton",
+          "party": "Republican",
+          "district": "139",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "jamie.newton@legislature.maine.gov",
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3185",
+          "committees": [
+            "Education and Cultural Affairs",
+            "Leaves of Absence"
+          ]
+        },
+        {
+          "id": "me-lower-district-7",
+          "name": "Jantzen S. Craine",
+          "party": "Republican",
+          "district": "7",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "jantzen.craine@legislature.maine.gov",
+          "phone": "2075381900",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3144",
+          "committees": [
+            "Veterans and Business Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-120",
+          "name": "Jason J. Shedlock",
+          "party": "Democrat",
+          "district": "120",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "jason.shedlock@legislature.maine.gov",
+          "phone": "2073171447",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3179",
+          "committees": [
+            "Transportation"
+          ]
+        },
+        {
+          "id": "me-lower-district-91",
+          "name": "Jeffrey L. Timberlake",
+          "party": "Republican",
+          "district": "91",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "jeffrey.timberlake@legislature.maine.gov",
+          "phone": "2072256000",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/52",
+          "committees": [
+            "Appropriations and Financial Affairs",
+            "Government Oversight Committee"
+          ]
+        },
+        {
+          "id": "me-lower-district-46",
+          "name": "Jennifer F. Mayher",
+          "party": "Democrat",
+          "district": "46",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "jennifer.mayher@legislature.maine.gov",
+          "phone": "2073805529",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3153",
+          "committees": [
+            "Elections",
+            "Health Coverage, Insurance and Financial Services"
+          ]
+        },
+        {
+          "id": "me-lower-district-70",
+          "name": "Jennifer L. Poirier",
+          "party": "Republican",
+          "district": "70",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Jennifer.Poirier@legislature.maine.gov",
+          "phone": "2073999784",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1433",
+          "committees": [
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "me-lower-district-136",
+          "name": "John M. Eder",
+          "party": "Republican",
+          "district": "136",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "John.Eder@legislature.maine.gov",
+          "phone": "2072835729",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/490",
+          "committees": [
+            "Government Oversight Committee",
+            "Housing and Community Planning"
+          ]
+        },
+        {
+          "id": "me-lower-district-143",
+          "name": "John R. Henkelman",
+          "party": "Democrat",
+          "district": "143",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "john.henkelman@legislature.maine.gov",
+          "phone": "2076089249",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3188",
+          "committees": [
+            "Environment and Natural Resources"
+          ]
+        },
+        {
+          "id": "me-lower-district-138",
+          "name": "Jonathan L. Kinney",
+          "party": "Republican",
+          "district": "138",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "jonathan.kinney@legislature.maine.gov",
+          "phone": "2072056666",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/95",
+          "committees": [
+            "Appropriations and Financial Affairs",
+            "Bills in the Second Reading"
+          ]
+        },
+        {
+          "id": "me-lower-district-107",
+          "name": "Joseph A. Campbell",
+          "party": "Democrat",
+          "district": "107",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "joseph.campbell@legislature.maine.gov",
+          "phone": "2073583673",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3173",
+          "committees": [
+            "Education and Cultural Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-41",
+          "name": "Joshua D. Gerritsen",
+          "party": "Democrat",
+          "district": "41",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "joshua.gerritsen@legislature.maine.gov",
+          "phone": "2072309042",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3150",
+          "committees": [
+            "Energy, Utilities and Technology"
+          ]
+        },
+        {
+          "id": "me-lower-district-93",
+          "name": "Julia A.G. McCabe",
+          "party": "Democrat",
+          "district": "93",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Julia.McCabe@legislature.maine.gov",
+          "phone": "2404989332",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3130",
+          "committees": [
+            "Appropriations and Financial Affairs",
+            "Leaves of Absence"
+          ]
+        },
+        {
+          "id": "me-lower-district-144",
+          "name": "Karen A. Gerrish",
+          "party": "Republican",
+          "district": "144",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "karen.gerrish@legislature.maine.gov",
+          "phone": "2072871440",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/69",
+          "committees": [
+            "Health and Human Services"
+          ]
+        },
+        {
+          "id": "me-lower-district-54",
+          "name": "Karen L. Montell",
+          "party": "Democrat",
+          "district": "54",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "karen.montell@legislature.maine.gov",
+          "phone": "2075130102",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1502",
+          "committees": [
+            "Transportation"
+          ]
+        },
+        {
+          "id": "me-lower-district-103",
+          "name": "Karin Orenstein",
+          "party": "Democrat",
+          "district": "103",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "karin.orenstein@legislature.maine.gov",
+          "phone": "2073838393",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3170",
+          "committees": [
+            "Criminal Justice and Public Safety"
+          ]
+        },
+        {
+          "id": "me-lower-district-62",
+          "name": "Katrina J. Smith",
+          "party": "Republican",
+          "district": "62",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "katrina.smith@legislature.maine.gov",
+          "phone": "2072309583",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1505",
+          "committees": [
+            "Bills in the Second Reading",
+            "Health Coverage, Insurance and Financial Services"
+          ]
+        },
+        {
+          "id": "me-lower-district-59",
+          "name": "Katrina Ray-Saulis",
+          "party": "Democrat",
+          "district": "59",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "katrina.ray-saulis@legislature.maine.gov",
+          "phone": "2073575599",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3157",
+          "committees": [
+            "Bills in the Second Reading",
+            "Labor"
+          ]
+        },
+        {
+          "id": "me-lower-district-125",
+          "name": "Kelly N. Murphy",
+          "party": "Democrat",
+          "district": "125",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "kelly.murphy@legislature.maine.gov",
+          "phone": "2073183215",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1477",
+          "committees": [
+            "Education and Cultural Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-33",
+          "name": "Kenneth W. Fredette",
+          "party": "Republican",
+          "district": "33",
+          "chamber": "lower",
+          "role": "Minority Leader",
+          "email": "kenneth.fredette@legislature.maine.gov",
+          "phone": "2072871440",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/65",
+          "committees": [
+            "Ethics"
+          ]
+        },
+        {
+          "id": "me-lower-district-96",
+          "name": "Kerryl L. Clement",
+          "party": "Republican",
+          "district": "96",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "kerryl.clement@legislature.maine.gov",
+          "phone": "2078443803",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3168",
+          "committees": [
+            "Criminal Justice and Public Safety"
+          ]
+        },
+        {
+          "id": "me-lower-district-95",
+          "name": "Kiernan I. Majerus-Collins",
+          "party": "Democrat",
+          "district": "95",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "kiernan.majerus-collins@legislature.maine.gov",
+          "phone": "2075132885",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3167",
+          "committees": [
+            "Taxation"
+          ]
+        },
+        {
+          "id": "me-lower-district-98",
+          "name": "Kilton M. Webb",
+          "party": "Democrat",
+          "district": "98",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "kilton.webb@legislature.maine.gov",
+          "phone": "2074580172",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3131",
+          "committees": [
+            "Energy, Utilities and Technology"
+          ]
+        },
+        {
+          "id": "me-lower-district-36",
+          "name": "Kimberly M. Haggan",
+          "party": "Republican",
+          "district": "36",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Kimberly.Haggan@legislature.maine.gov",
+          "phone": "2077357333",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3113",
+          "committees": [
+            "Bills in the Second Reading",
+            "Education and Cultural Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-151",
+          "name": "Kristi M. Mathieson",
+          "party": "Democrat",
+          "district": "151",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "kristi.mathieson@legislature.maine.gov",
+          "phone": "6039697496",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1406",
+          "committees": [
+            "Health Coverage, Insurance and Financial Services"
+          ]
+        },
+        {
+          "id": "me-lower-district-145",
+          "name": "Kristin T. Davis",
+          "party": "Democrat",
+          "district": "145",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "kristin.davis@legislature.maine.gov",
+          "phone": "2072007278",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3189",
+          "committees": [
+            "Housing and Community Planning"
+          ]
+        },
+        {
+          "id": "me-lower-district-22",
+          "name": "Laura D. Supica",
+          "party": "Democrat",
+          "district": "22",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "laura.supica@legislature.maine.gov",
+          "phone": "2077175702",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1438",
+          "committees": [
+            "Veterans and Business Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-25",
+          "name": "Laurie Osher",
+          "party": "Democrat",
+          "district": "25",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Laurie.Osher@legislature.maine.gov",
+          "phone": "2079446743",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1436",
+          "committees": [
+            "Energy, Utilities and Technology",
+            "Environment and Natural Resources"
+          ]
+        },
+        {
+          "id": "me-lower-district-135",
+          "name": "Lisa J. Pratt",
+          "party": "Democrat",
+          "district": "135",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "lisa.pratt@legislature.maine.gov",
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3183",
+          "committees": [
+            "Environment and Natural Resources"
+          ]
+        },
+        {
+          "id": "me-lower-district-121",
+          "name": "Lucy L. Perkins",
+          "party": "Democrat",
+          "district": "121",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "lucy.perkins@legislature.maine.gov",
+          "phone": "2072108017",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3180",
+          "committees": [
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "me-lower-district-130",
+          "name": "Lynn H. Copeland",
+          "party": "Democrat",
+          "district": "130",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "lynn.copeland@legislature.maine.gov",
+          "phone": "2077126776",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1410",
+          "committees": [
+            "Labor"
+          ]
+        },
+        {
+          "id": "me-lower-district-39",
+          "name": "Madison C. Cook",
+          "party": "Democrat",
+          "district": "39",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "madison.cook@legislature.maine.gov",
+          "phone": "2075051506",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3149",
+          "committees": [
+            "Engrossed Bills",
+            "Environment and Natural Resources"
+          ]
+        },
+        {
+          "id": "me-lower-district-149",
+          "name": "Mallory A. Cook",
+          "party": "Democrat",
+          "district": "149",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "mallory.cook@legislature.maine.gov",
+          "phone": "2077086586",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3191",
+          "committees": [
+            "Engrossed Bills",
+            "Governance and Elections",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "me-lower-district-141",
+          "name": "Marc A. Boisse",
+          "party": "Republican",
+          "district": "141",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "marc.boisse@legislature.maine.gov",
+          "phone": "2074594642",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3186",
+          "committees": [
+            "Health Coverage, Insurance and Financial Services"
+          ]
+        },
+        {
+          "id": "me-lower-district-133",
+          "name": "Marc G. Malon II",
+          "party": "Democrat",
+          "district": "133",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Marc.Malon@legislature.maine.gov",
+          "phone": "2072006376",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1478",
+          "committees": [
+            "Housing and Community Planning"
+          ]
+        },
+        {
+          "id": "me-lower-district-148",
+          "name": "Marissa L. Tasker",
+          "party": "Democrat",
+          "district": "148",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "marissa.tasker@legislature.maine.gov",
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3190",
+          "committees": [
+            "Veterans and Business Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-84",
+          "name": "Mark Walker",
+          "party": "Republican",
+          "district": "84",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "mark.walker@legislature.maine.gov",
+          "phone": "2072722728",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1487",
+          "committees": [
+            "Health Coverage, Insurance and Financial Services"
+          ]
+        },
+        {
+          "id": "me-lower-district-129",
+          "name": "Marshall F. Archer",
+          "party": "Democrat",
+          "district": "129",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "marshall.archer@legislature.maine.gov",
+          "phone": "2076532173",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3139",
+          "committees": [
+            "Labor"
+          ]
+        },
+        {
+          "id": "me-lower-district-18",
+          "name": "Mathew D. McIntyre",
+          "party": "Republican",
+          "district": "18",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Mathew.McIntyre@legislature.maine.gov",
+          "phone": "2076800678",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3111",
+          "committees": [
+            "Criminal Justice and Public Safety",
+            "Elections"
+          ]
+        },
+        {
+          "id": "me-lower-district-117",
+          "name": "Matt Moonen",
+          "party": "Democrat",
+          "district": "117",
+          "chamber": "lower",
+          "role": "Majority Leader",
+          "email": "Matt.Moonen@legislature.maine.gov",
+          "phone": "2072871430",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/118",
+          "committees": [
+            "Joint Select Committee on Joint Rules",
+            "Rules and Business of the House"
+          ]
+        },
+        {
+          "id": "me-lower-district-122",
+          "name": "Matthew D. Beck",
+          "party": "Democrat",
+          "district": "122",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Matthew.Beck@legislature.maine.gov",
+          "phone": "2077994025",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1509",
+          "committees": [
+            "Labor"
+          ]
+        },
+        {
+          "id": "me-lower-district-102",
+          "name": "Maura H. Pillsbury",
+          "party": "Democrat",
+          "district": "102",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "maura.pillsbury@legislature.maine.gov",
+          "phone": "2072007015",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3169",
+          "committees": [
+            "Elections",
+            "Health and Human Services"
+          ]
+        },
+        {
+          "id": "me-lower-district-55",
+          "name": "Maureen AuCoin",
+          "party": "Democrat",
+          "district": "55",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "maureen.aucoin@legislature.maine.gov",
+          "phone": "2074463479",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3156",
+          "committees": [
+            "Bills in the Second Reading",
+            "Housing and Community Planning"
+          ]
+        },
+        {
+          "id": "me-lower-district-66",
+          "name": "Michael D. Perkins",
+          "party": "Republican",
+          "district": "66",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "mike.perkins@legislature.maine.gov",
+          "phone": "2074654835",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/125",
+          "committees": [
+            "Criminal Justice and Public Safety"
+          ]
+        },
+        {
+          "id": "me-lower-district-53",
+          "name": "Michael H. Lemelin",
+          "party": "Republican",
+          "district": "53",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Michael.Lemelin@legislature.maine.gov",
+          "phone": "2077989399",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1428",
+          "committees": [
+            "Health and Human Services"
+          ]
+        },
+        {
+          "id": "me-lower-district-79",
+          "name": "Michael J. Lance",
+          "party": "Republican",
+          "district": "79",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Michael.Lance@legislature.maine.gov",
+          "phone": "2075771022",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3125",
+          "committees": [
+            "Education and Cultural Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-119",
+          "name": "Michael P. Dixon",
+          "party": "Democrat",
+          "district": "119",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "michael.dixon@legislature.maine.gov",
+          "phone": "2076539854",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3178",
+          "committees": [
+            "Ethics",
+            "Health and Human Services"
+          ]
+        },
+        {
+          "id": "me-lower-district-40",
+          "name": "Michael Ray",
+          "party": "Democrat",
+          "district": "40",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "michael.ray@legislature.maine.gov",
+          "phone": "2079300371",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3114",
+          "committees": [
+            "Elections",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "me-lower-district-73",
+          "name": "Michael Soboleski",
+          "party": "Republican",
+          "district": "73",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "michael.soboleski@legislature.maine.gov",
+          "phone": "2074007233",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1482",
+          "committees": [
+            "Elections",
+            "Environment and Natural Resources"
+          ]
+        },
+        {
+          "id": "me-lower-district-123",
+          "name": "Michelle N. Boyer",
+          "party": "Democrat",
+          "district": "123",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "michelle.boyer@legislature.maine.gov",
+          "phone": "2072396318",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3138",
+          "committees": [
+            "Health and Human Services"
+          ]
+        },
+        {
+          "id": "me-lower-district-127",
+          "name": "Morgan J. Rielly",
+          "party": "Democrat",
+          "district": "127",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "morgan.rielly@legislature.maine.gov",
+          "phone": "2072285767",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1414",
+          "committees": [
+            "Marine Resources",
+            "Veterans and Business Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-29",
+          "name": "Nancy J. Theriault",
+          "party": "Republican",
+          "district": "29",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "nancy.theriault@legislature.maine.gov",
+          "phone": "2077319901",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3142",
+          "committees": [
+            "Agriculture, Conservation and Forestry"
+          ]
+        },
+        {
+          "id": "me-lower-district-16",
+          "name": "Nina A. Milliken",
+          "party": "Democrat",
+          "district": "16",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "nina.milliken@legislature.maine.gov",
+          "phone": "2074128828",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1462",
+          "committees": [
+            "Criminal Justice and Public Safety"
+          ]
+        },
+        {
+          "id": "me-lower-district-90",
+          "name": "Pamela B. Hart",
+          "party": "Democrat",
+          "district": "90",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "pamela.hart@legislature.maine.gov",
+          "phone": "2073468638",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3166",
+          "committees": [
+            "Health and Human Services"
+          ]
+        },
+        {
+          "id": "me-lower-district-108",
+          "name": "Parnell W. Terry",
+          "party": "Democrat",
+          "district": "108",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "parnell.terry@legislature.maine.gov",
+          "phone": "2073181740",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3133",
+          "committees": [
+            "Governance and Elections",
+            "Government Oversight Committee"
+          ]
+        },
+        {
+          "id": "me-lower-district-63",
+          "name": "Paul R. Flynn",
+          "party": "Republican",
+          "district": "63",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Paul.Flynn@legislature.maine.gov",
+          "phone": "2073145525",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3120",
+          "committees": [
+            "Health Coverage, Insurance and Financial Services",
+            "Ethics"
+          ]
+        },
+        {
+          "id": "me-lower-district-101",
+          "name": "Poppy Arford",
+          "party": "Democrat",
+          "district": "101",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Poppy.Arford@legislature.maine.gov",
+          "phone": "2075221997",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1421",
+          "committees": [
+            "Health Coverage, Insurance and Financial Services"
+          ]
+        },
+        {
+          "id": "me-lower-district-104",
+          "name": "R. M. Winslow",
+          "party": "Republican",
+          "district": "104",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "r.winslow@legislature.maine.gov",
+          "phone": "2073305474",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3171",
+          "committees": [
+            "Health and Human Services"
+          ]
+        },
+        {
+          "id": "me-lower-district-78",
+          "name": "Rachel A. Henderson",
+          "party": "Republican",
+          "district": "78",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "rachel.henderson@legislature.maine.gov",
+          "phone": "2073814237",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1484",
+          "committees": [
+            "Elections",
+            "Labor"
+          ]
+        },
+        {
+          "id": "me-lower-district-51",
+          "name": "Rafael L. Macias",
+          "party": "Democrat",
+          "district": "51",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Rafael.Macias@legislature.maine.gov",
+          "phone": "2078911084",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3116",
+          "committees": [
+            "Labor"
+          ]
+        },
+        {
+          "id": "me-lower-district-56",
+          "name": "Randall A. Greenwood",
+          "party": "Republican",
+          "district": "56",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Randall.Greenwood@legislature.maine.gov",
+          "phone": "2077546604",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/208",
+          "committees": [
+            "Governance and Elections",
+            "Joint Select Committee on Joint Rules",
+            "Rules and Business of the House"
+          ]
+        },
+        {
+          "id": "me-lower-district-37",
+          "name": "Reagan L. Paul",
+          "party": "Republican",
+          "district": "37",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "reagan.paul@legislature.maine.gov",
+          "phone": "2079448033",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1496",
+          "committees": [
+            "Energy, Utilities and Technology"
+          ]
+        },
+        {
+          "id": "me-lower-district-43",
+          "name": "Rhiannon C. Hampson",
+          "party": "Democrat",
+          "district": "43",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "rhiannon.hampson@legislature.maine.gov",
+          "phone": "2076914185",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3151",
+          "committees": [
+            "Agriculture, Conservation and Forestry",
+            "Health and Human Services"
+          ]
+        },
+        {
+          "id": "me-lower-district-19",
+          "name": "Richard H. Campbell",
+          "party": "Republican",
+          "district": "19",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Richard.Campbell@legislature.maine.gov",
+          "phone": "2077457748",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/21",
+          "committees": [
+            "Environment and Natural Resources",
+            "Elections"
+          ]
+        },
+        {
+          "id": "me-lower-district-131",
+          "name": "Robert J. Kelly",
+          "party": "Democrat",
+          "district": "131",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "robert.kelly@legislature.maine.gov",
+          "phone": "2072295107",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3182",
+          "committees": [
+            "Health Coverage, Insurance and Financial Services"
+          ]
+        },
+        {
+          "id": "me-lower-district-2",
+          "name": "Roger C. Albert",
+          "party": "Republican",
+          "district": "2",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Roger.Albert@legislature.maine.gov",
+          "phone": "2074369156",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1454",
+          "committees": [
+            "Transportation"
+          ]
+        },
+        {
+          "id": "me-lower-district-74",
+          "name": "Russell J. Black",
+          "party": "Republican",
+          "district": "74",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "russell.black@legislature.maine.gov",
+          "phone": "2074914667",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/22",
+          "committees": [
+            "Agriculture, Conservation and Forestry",
+            "Ethics"
+          ]
+        },
+        {
+          "id": "me-lower-district-13",
+          "name": "Russell P. White",
+          "party": "Republican",
+          "district": "13",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Russell.White@legislature.maine.gov",
+          "phone": "2074606359",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3108",
+          "committees": [
+            "Engrossed Bills",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "me-lower-district-132",
+          "name": "Ryan D. Fecteau",
+          "party": "Democrat",
+          "district": "132",
+          "chamber": "lower",
+          "role": "Ex Officio",
+          "email": "ryan.fecteau@legislature.maine.gov",
+          "phone": "2072871300",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/63",
+          "committees": [
+            "Rules and Business of the House",
+            "Joint Select Committee on Joint Rules"
+          ]
+        },
+        {
+          "id": "me-lower-district-52",
+          "name": "Sally J. Cluchey",
+          "party": "Democrat",
+          "district": "52",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "sally.cluchey@legislature.maine.gov",
+          "phone": "2078148879",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1501",
+          "committees": [
+            "Governance and Elections",
+            "Health Coverage, Insurance and Financial Services"
+          ]
+        },
+        {
+          "id": "me-lower-district-116",
+          "name": "Samuel L. Zager",
+          "party": "Democrat",
+          "district": "116",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "sam.zager@legislature.maine.gov",
+          "phone": "2074006846",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1418",
+          "committees": [
+            "Appropriations and Financial Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-94",
+          "name": "Scott Harriman",
+          "party": "Democrat",
+          "district": "94",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "scott.harriman@legislature.maine.gov",
+          "phone": "2076136785",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3141",
+          "committees": [
+            "Taxation"
+          ]
+        },
+        {
+          "id": "me-lower-district-24",
+          "name": "Sean Faircloth",
+          "party": "Democrat",
+          "district": "24",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Sean.Faircloth@legislature.maine.gov",
+          "phone": "2073079868",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/430",
+          "committees": [
+            "Taxation"
+          ]
+        },
+        {
+          "id": "me-lower-district-112",
+          "name": "Sean M. Mahoney",
+          "party": "Democrat",
+          "district": "112",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "sean.mahoney@legislature.maine.gov",
+          "phone": "2077818475",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3175",
+          "committees": [
+            "Government Oversight Committee",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "me-lower-district-109",
+          "name": "Seven R. Siegel",
+          "party": "Democrat",
+          "district": "109",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "seven.siegel@legislature.maine.gov",
+          "phone": "2072007344",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3174",
+          "committees": [
+            "Energy, Utilities and Technology"
+          ]
+        },
+        {
+          "id": "me-lower-district-58",
+          "name": "Sharon C. Frost",
+          "party": "Independent",
+          "district": "58",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Sharon.Frost@legislature.maine.gov",
+          "phone": "2072426079",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3117",
+          "committees": [
+            "Agriculture, Conservation and Forestry",
+            "Inland Fisheries and Wildlife"
+          ]
+        },
+        {
+          "id": "me-lower-district-32",
+          "name": "Shawn L. Lancaster",
+          "party": "Republican",
+          "district": "32",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "shawn.lancaster@legislature.maine.gov",
+          "phone": "2079245423",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3148",
+          "committees": [
+            "Appropriations and Financial Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-67",
+          "name": "Shawn M. Dixon",
+          "party": "Republican",
+          "district": "67",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "shawn.dixon@legislature.maine.gov",
+          "phone": "2073144648",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3158",
+          "committees": [
+            "Housing and Community Planning",
+            "Leaves of Absence"
+          ]
+        },
+        {
+          "id": "me-lower-district-44",
+          "name": "Shawn Saindon",
+          "party": "Independent",
+          "district": "44",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "shawn.saindon@legislature.maine.gov",
+          "phone": "2072785521",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3152",
+          "committees": [
+            "Health Coverage, Insurance and Financial Services"
+          ]
+        },
+        {
+          "id": "me-lower-district-76",
+          "name": "Sheila A. Lyman",
+          "party": "Republican",
+          "district": "76",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "sheila.lyman@legislature.maine.gov",
+          "phone": "2073200588",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1424",
+          "committees": [
+            "Education and Cultural Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-34",
+          "name": "Stacey K. Guerin",
+          "party": "Republican",
+          "district": "34",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "stacey.guerin@legislature.maine.gov",
+          "phone": "2079459463",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/76",
+          "committees": [
+            "Environment and Natural Resources"
+          ]
+        },
+        {
+          "id": "me-lower-district-92",
+          "name": "Stephen J. Wood",
+          "party": "Republican",
+          "district": "92",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "stephen.wood@legislature.maine.gov",
+          "phone": "2077403723",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/40",
+          "committees": [
+            "Engrossed Bills",
+            "Inland Fisheries and Wildlife"
+          ]
+        },
+        {
+          "id": "me-lower-district-17",
+          "name": "Steven M. Bishop",
+          "party": "Republican",
+          "district": "17",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Steven.Bishop@legislature.maine.gov",
+          "phone": "2079917909",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3110",
+          "committees": [
+            "Transportation"
+          ]
+        },
+        {
+          "id": "me-lower-district-3",
+          "name": "Sue Bernard",
+          "party": "Republican",
+          "district": "3",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "sue.bernard@legislature.maine.gov",
+          "phone": "2072100518",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1445",
+          "committees": [
+            "Appropriations and Financial Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-128",
+          "name": "Suzanne M. Salisbury",
+          "party": "Democrat",
+          "district": "128",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "suzanne.salisbury@legislature.maine.gov",
+          "phone": "2078996863",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1415",
+          "committees": [
+            "Governance and Elections"
+          ]
+        },
+        {
+          "id": "me-lower-district-77",
+          "name": "Tammy L. Schmersal-Burgess",
+          "party": "Republican",
+          "district": "77",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "tammy.schmersal-burgess@legislature.maine.gov",
+          "phone": "2073577179",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1483",
+          "committees": [
+            "Environment and Natural Resources"
+          ]
+        },
+        {
+          "id": "me-lower-district-57",
+          "name": "Tavis R. Hasenfus",
+          "party": "Democrat",
+          "district": "57",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Tavis.Hasenfus@legislature.maine.gov",
+          "phone": "2074460016",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1427",
+          "committees": [
+            "Criminal Justice and Public Safety",
+            "Ethics"
+          ]
+        },
+        {
+          "id": "me-lower-district-12",
+          "name": "Thomas A. Hart Jr.",
+          "party": "Republican",
+          "district": "12",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "thomas.hart@legislature.maine.gov",
+          "phone": null,
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3145",
+          "committees": [
+            "Labor",
+            "Marine Resources"
+          ]
+        },
+        {
+          "id": "me-lower-district-11",
+          "name": "Tiffany Strout",
+          "party": "Republican",
+          "district": "11",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "tiffany.strout@legislature.maine.gov",
+          "phone": "2075987043",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1459",
+          "committees": [
+            "Marine Resources"
+          ]
+        },
+        {
+          "id": "me-lower-district-4",
+          "name": "Timothy C. Guerrette",
+          "party": "Republican",
+          "district": "4",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Timothy.Guerrette@legislature.maine.gov",
+          "phone": "2072273577",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1456",
+          "committees": [
+            "Agriculture, Conservation and Forestry"
+          ]
+        },
+        {
+          "id": "me-lower-district-83",
+          "name": "Timothy J. Becker",
+          "party": "Democrat",
+          "district": "83",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "timothy.becker@legislature.maine.gov",
+          "phone": "2072564423",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3162",
+          "committees": [
+            "Leaves of Absence",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "me-lower-district-134",
+          "name": "Traci Gere",
+          "party": "Democrat",
+          "district": "134",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Traci.Gere@legislature.maine.gov",
+          "phone": "2077103557",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1408",
+          "committees": [
+            "Appropriations and Financial Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-8",
+          "name": "Tracy L. Quint",
+          "party": "Republican",
+          "district": "8",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Tracy.Quint@legislature.maine.gov",
+          "phone": "2072174493",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1443",
+          "committees": [
+            "Labor",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "me-lower-district-49",
+          "name": "Trent E. Vellella",
+          "party": "Democrat",
+          "district": "49",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "trent.vellella@legislature.maine.gov",
+          "phone": "2075082643",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3155",
+          "committees": [
+            "Criminal Justice and Public Safety",
+            "Marine Resources"
+          ]
+        },
+        {
+          "id": "me-lower-district-42",
+          "name": "Valli D. Geiger",
+          "party": "Democrat",
+          "district": "42",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "valli.geiger@legislature.maine.gov",
+          "phone": "2079561565",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1430",
+          "committees": [
+            "Energy, Utilities and Technology",
+            "Labor"
+          ]
+        },
+        {
+          "id": "me-lower-district-23",
+          "name": "Victoria P. Kornfield",
+          "party": "Democrat",
+          "district": "23",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "victoria.kornfield@legislature.maine.gov",
+          "phone": "2079079491",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/97",
+          "committees": [
+            "Leaves of Absence",
+            "Education and Cultural Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-146",
+          "name": "Walter G. Runte Jr.",
+          "party": "Democrat",
+          "district": "146",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "gerry.runte@legislature.maine.gov",
+          "phone": "2073617143",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1470",
+          "committees": [
+            "Energy, Utilities and Technology",
+            "Leaves of Absence"
+          ]
+        },
+        {
+          "id": "me-lower-district-47",
+          "name": "Wayne K. Farrin",
+          "party": "Democrat",
+          "district": "47",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Wayne.Farrin@legislature.maine.gov",
+          "phone": "2075929057",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3115",
+          "committees": [
+            "Marine Resources",
+            "Veterans and Business Affairs"
+          ]
+        },
+        {
+          "id": "me-lower-district-140",
+          "name": "Wayne R. Parry",
+          "party": "Republican",
+          "district": "140",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "wayne.parry@legislature.maine.gov",
+          "phone": "2072295195",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/124",
+          "committees": [
+            "Transportation"
+          ]
+        },
+        {
+          "id": "me-lower-district-60",
+          "name": "William R. Bridgeo",
+          "party": "Democrat",
+          "district": "60",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "william.bridgeo@legislature.maine.gov",
+          "phone": "2074582939",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/1504",
+          "committees": [
+            "Transportation"
+          ]
+        },
+        {
+          "id": "me-lower-district-10",
+          "name": "William R. Tuell",
+          "party": "Republican",
+          "district": "10",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "William.tuell@legislature.maine.gov",
+          "phone": "2072718521",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/49",
+          "committees": [
+            "Labor",
+            "Leaves of Absence",
+            "Marine Resources"
+          ]
+        },
+        {
+          "id": "me-lower-district-118",
+          "name": "Yusuf M. Yusuf",
+          "party": "Democrat",
+          "district": "118",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Yusuf.Yusuf@legislature.maine.gov",
+          "phone": "2074153438",
+          "profile_url": "https://legislature.maine.gov/house/MemberProfiles/Details/3137",
+          "committees": [
+            "Transportation"
+          ]
+        }
+      ]
+    }
+  },
+  "committees": [
+    {
+      "id": "me-joint-judiciary",
+      "name": "Judiciary",
+      "chamber": "joint",
+      "source_url": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133",
+      "chair": "Donna Bailey",
+      "vice_chair": "Amy D. Kuhn",
+      "members": [
+        "Donna Bailey",
+        "Rachel Talbot Ross",
+        "Chad R. Perkins",
+        "Amy D. Kuhn",
+        "David A. Sinclair",
+        "Adam R. Lee",
+        "Dani L. O'Halloran",
+        "Sean M. Mahoney",
+        "April D. Fournier",
+        "Lucy L. Perkins",
+        "Jennifer L. Poirier",
+        "Donald J. Ardell",
+        "David Giles",
+        "Rena D. Newell"
+      ]
+    },
+    {
+      "id": "me-joint-governance-and-elections",
+      "name": "Governance and Elections",
+      "chamber": "joint",
+      "source_url": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133",
+      "chair": "Shanna Cox",
+      "vice_chair": "Suzanne M. Salisbury",
+      "members": [
+        "Shanna Cox",
+        "Glenn \"Chip\" Curry",
+        "Elizabeth M. Caruso",
+        "Suzanne M. Salisbury",
+        "Parnell W. Terry",
+        "Sally J. Cluchey",
+        "Alexandros Orestis",
+        "Mallory A. Cook",
+        "Eric J. Nathanson",
+        "Randall A. Greenwood",
+        "David W. Jr. Boyer",
+        "Adrienne Volpe",
+        "Doug A. Thomas"
+      ]
+    },
+    {
+      "id": "me-joint-housing-and-community-planning",
+      "name": "Housing and Community Planning",
+      "chamber": "joint",
+      "source_url": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133",
+      "chair": "Glenn \"Chip\" Curry",
+      "vice_chair": "Marc G. II Malon",
+      "members": [
+        "Glenn \"Chip\" Curry",
+        "Patric Moore",
+        "Richard G. Mason",
+        "Marc G. II Malon",
+        "Grayson B. Lookner",
+        "Cheryl A. Golek",
+        "Dana N. Staples",
+        "Charlotte Nutt",
+        "Maureen AuCoin",
+        "Kristin T. Davis",
+        "Amanda N. Collamore",
+        "John M. Eder",
+        "Shawn M. Dixon"
+      ]
+    },
+    {
+      "id": "me-joint-joint-select-committee-on-joint-rules",
+      "name": "Joint Select Committee on Joint Rules",
+      "chamber": "joint",
+      "source_url": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133",
+      "chair": "Mattie Daughtry",
+      "vice_chair": "Matt Moonen",
+      "members": [
+        "Mattie Daughtry",
+        "Teresa S. Pierce",
+        "Jill Duson",
+        "Trey L. Stewart",
+        "David G. Haggan",
+        "Matt Moonen",
+        "Holly T. Sargent",
+        "Ryan D. Fecteau",
+        "Alicia Collins",
+        "Randall A. Greenwood"
+      ]
+    },
+    {
+      "id": "me-joint-taxation",
+      "name": "Taxation",
+      "chamber": "joint",
+      "source_url": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133",
+      "chair": "Nicole Grohoski",
+      "vice_chair": "Sean Faircloth",
+      "members": [
+        "Nicole Grohoski",
+        "Mike Tipping",
+        "Billy Bob Faulkingham",
+        "Sean Faircloth",
+        "Gary Friedmann",
+        "Scott Harriman",
+        "Timothy J. Becker",
+        "Mallory A. Cook",
+        "Kiernan I. Majerus-Collins",
+        "Jack Ducharme",
+        "Tracy L. Quint",
+        "Alicia Collins",
+        "Russell P. White"
+      ]
+    },
+    {
+      "id": "me-joint-agriculture-conservation-and-forestry",
+      "name": "Agriculture, Conservation and Forestry",
+      "chamber": "joint",
+      "source_url": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133",
+      "chair": "Amanda Heath",
+      "vice_chair": "Sharon C. Frost",
+      "members": [
+        "Amanda Heath",
+        "Henry L. Ingwersen",
+        "Elizabeth M. Caruso",
+        "Sharon C. Frost",
+        "James F. Dill",
+        "H. S. Jr. Landry",
+        "Rhiannon C. Hampson",
+        "Christopher A. Lewey",
+        "Abigail N. Geer",
+        "Russell J. Black",
+        "Dean A. Cray",
+        "Timothy C. Guerrette",
+        "Nancy J. Theriault"
+      ]
+    },
+    {
+      "id": "me-joint-government-oversight-committee",
+      "name": "Government Oversight Committee",
+      "chamber": "joint",
+      "source_url": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133",
+      "chair": "Craig Hickman",
+      "vice_chair": "Anne P. Graham",
+      "members": [
+        "Craig Hickman",
+        "Nicole Grohoski",
+        "Michele Meyer",
+        "Matthew A. Harrington",
+        "Chad R. Perkins",
+        "Richard G. Mason",
+        "Anne P. Graham",
+        "Parnell W. Terry",
+        "Sean M. Mahoney",
+        "John M. Eder",
+        "Jeffrey L. Timberlake",
+        "Donald J. Ardell"
+      ]
+    },
+    {
+      "id": "me-joint-veterans-and-business-affairs",
+      "name": "Veterans and Business Affairs",
+      "chamber": "joint",
+      "source_url": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133",
+      "chair": "Craig Hickman",
+      "vice_chair": "Laura D. Supica",
+      "members": [
+        "Craig Hickman",
+        "Patric Moore",
+        "Chad R. Perkins",
+        "Laura D. Supica",
+        "Morgan J. Rielly",
+        "Cassie Julia",
+        "Wayne K. Farrin",
+        "Alexandros Orestis",
+        "Marissa L. Tasker",
+        "Benjamin C. Hymes",
+        "James L. White",
+        "Jantzen S. Craine",
+        "James E. Thorne",
+        "Anthony Bouchard"
+      ]
+    },
+    {
+      "id": "me-joint-education-and-cultural-affairs",
+      "name": "Education and Cultural Affairs",
+      "chamber": "joint",
+      "source_url": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133",
+      "chair": "Henry L. Ingwersen",
+      "vice_chair": "Kelly N. Murphy",
+      "members": [
+        "Henry L. Ingwersen",
+        "Elizabeth Bosworth",
+        "David G. Haggan",
+        "Kelly N. Murphy",
+        "Victoria P. Kornfield",
+        "Holly T. Sargent",
+        "Christina R.C. Mitchell",
+        "Christopher A. Easton",
+        "Joseph A. Campbell",
+        "Sheila A. Lyman",
+        "Kimberly M. Haggan",
+        "Michael J. Lance",
+        "Jamie K. Newton"
+      ]
+    },
+    {
+      "id": "me-joint-marine-resources",
+      "name": "Marine Resources",
+      "chamber": "joint",
+      "source_url": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133",
+      "chair": "Ann H. Matlack",
+      "vice_chair": "Morgan J. Rielly",
+      "members": [
+        "Ann H. Matlack",
+        "Denise A. Tepler",
+        "Billy Bob Faulkingham",
+        "Morgan J. Rielly",
+        "Cheryl A. Golek",
+        "Holly R. Eaton",
+        "Wayne K. Farrin",
+        "Trent E. Vellella",
+        "Tiffany Strout",
+        "William R. Tuell",
+        "Irene A. Gifford",
+        "Thomas A. Jr. Hart",
+        "Clinton E. Sr. Collamore",
+        "Anthony Bouchard"
+      ]
+    },
+    {
+      "id": "me-joint-health-and-human-services",
+      "name": "Health and Human Services",
+      "chamber": "joint",
+      "source_url": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133",
+      "chair": "Michele Meyer",
+      "vice_chair": "Michelle N. Boyer",
+      "members": [
+        "Michele Meyer",
+        "Ann H. Matlack",
+        "Joel R. Stetkis",
+        "Michelle N. Boyer",
+        "Anne P. Graham",
+        "Flavia M. DeBrito",
+        "Michael P. Dixon",
+        "Rhiannon C. Hampson",
+        "Pamela B. Hart",
+        "Maura H. Pillsbury",
+        "Michael H. Lemelin",
+        "Karen A. Gerrish",
+        "R. M. Winslow"
+      ]
+    },
+    {
+      "id": "me-joint-transportation",
+      "name": "Transportation",
+      "chamber": "joint",
+      "source_url": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133",
+      "chair": "Timothy Nangle",
+      "vice_chair": "William R. Bridgeo",
+      "members": [
+        "Timothy Nangle",
+        "Jill Duson",
+        "Kimberly J. Pomerleau",
+        "William R. Bridgeo",
+        "Holly R. Eaton",
+        "Karen L. Montell",
+        "Michael Ray",
+        "Yusuf M. Yusuf",
+        "Jason J. Shedlock",
+        "Steven M. Bishop",
+        "Wayne R. Parry",
+        "Roger C. Albert",
+        "Austin L. Theriault"
+      ]
+    },
+    {
+      "id": "me-joint-appropriations-and-financial-affairs",
+      "name": "Appropriations and Financial Affairs",
+      "chamber": "joint",
+      "source_url": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133",
+      "chair": "Cameron Reny",
+      "vice_chair": "Drew Gattine",
+      "members": [
+        "Cameron Reny",
+        "Shanna Cox",
+        "Lucien J.B. Daigle",
+        "Drew Gattine",
+        "Samuel L. Zager",
+        "Traci Gere",
+        "Julia A.G. McCabe",
+        "Adam R. Lee",
+        "Ayn M. Hanselmann",
+        "Jeffrey L. Timberlake",
+        "Jonathan L. Kinney",
+        "Sue Bernard",
+        "Shawn L. Lancaster"
+      ]
+    },
+    {
+      "id": "me-joint-labor",
+      "name": "Labor",
+      "chamber": "joint",
+      "source_url": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133",
+      "chair": "Amy J. Roeder",
+      "vice_chair": "Matthew D. Beck",
+      "members": [
+        "Amy J. Roeder",
+        "Michael Scott",
+        "Joseph E. Martin",
+        "Matthew D. Beck",
+        "Valli D. Geiger",
+        "Lynn H. Copeland",
+        "Marshall F. Archer",
+        "Rafael L. Macias",
+        "Katrina Ray-Saulis",
+        "Rachel A. Henderson",
+        "Tracy L. Quint",
+        "William R. Tuell",
+        "Thomas A. Jr. Hart"
+      ]
+    },
+    {
+      "id": "me-joint-energy-utilities-and-technology",
+      "name": "Energy, Utilities and Technology",
+      "chamber": "joint",
+      "source_url": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133",
+      "chair": "Daniel Sayre",
+      "vice_chair": "Kilton M. Webb",
+      "members": [
+        "Daniel Sayre",
+        "Sophia B. Warren",
+        "Joel R. Stetkis",
+        "Kilton M. Webb",
+        "Walter G. Jr. Runte",
+        "Valli D. Geiger",
+        "Laurie Osher",
+        "Joshua D. Gerritsen",
+        "Seven R. Siegel",
+        "Bradley M. Youngs",
+        "Reagan L. Paul",
+        "Arthur K. Mingo",
+        "Douglas C. Jr. Carlisle"
+      ]
+    },
+    {
+      "id": "me-joint-inland-fisheries-and-wildlife",
+      "name": "Inland Fisheries and Wildlife",
+      "chamber": "joint",
+      "source_url": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133",
+      "chair": "Michael Scott",
+      "vice_chair": "James F. Dill",
+      "members": [
+        "Michael Scott",
+        "Timothy Nangle",
+        "Richard G. Mason",
+        "James F. Dill",
+        "H. S. Jr. Landry",
+        "Christopher A. Easton",
+        "James E. Thorne",
+        "Stephen J. Wood",
+        "Dale J. Crafts",
+        "Andrew R. Torbett",
+        "Ernest M. IV Fitts",
+        "Sharon C. Frost",
+        "Clinton E. Sr. Collamore",
+        "Brian Reynolds"
+      ]
+    },
+    {
+      "id": "me-joint-criminal-justice-and-public-safety",
+      "name": "Criminal Justice and Public Safety",
+      "chamber": "joint",
+      "source_url": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133",
+      "chair": "Rachel Talbot Ross",
+      "vice_chair": "Tavis R. Hasenfus",
+      "members": [
+        "Rachel Talbot Ross",
+        "Daniel Sayre",
+        "Matthew A. Harrington",
+        "Tavis R. Hasenfus",
+        "Grayson B. Lookner",
+        "Nina A. Milliken",
+        "Karin Orenstein",
+        "Andrew J. Zarro",
+        "Trent E. Vellella",
+        "Michael D. Perkins",
+        "James L. White",
+        "Mathew D. McIntyre",
+        "Kerryl L. Clement"
+      ]
+    },
+    {
+      "id": "me-joint-environment-and-natural-resources",
+      "name": "Environment and Natural Resources",
+      "chamber": "joint",
+      "source_url": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133",
+      "chair": "Denise A. Tepler",
+      "vice_chair": "Daniel J. Ankeles",
+      "members": [
+        "Denise A. Tepler",
+        "Sophia B. Warren",
+        "Joseph E. Martin",
+        "Daniel J. Ankeles",
+        "Laurie Osher",
+        "Lisa J. Pratt",
+        "John R. Henkelman",
+        "Charles E. Tilburg",
+        "Madison C. Cook",
+        "Richard H. Campbell",
+        "Stacey K. Guerin",
+        "Michael Soboleski",
+        "Tammy L. Schmersal-Burgess",
+        "Jim Sappier"
+      ]
+    },
+    {
+      "id": "me-joint-health-coverage-insurance-and-financial-services",
+      "name": "Health Coverage, Insurance and Financial Services",
+      "chamber": "joint",
+      "source_url": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133",
+      "chair": "Mike Tipping",
+      "vice_chair": "Kristi M. Mathieson",
+      "members": [
+        "Mike Tipping",
+        "Donna Bailey",
+        "Kimberly J. Pomerleau",
+        "Kristi M. Mathieson",
+        "Poppy Arford",
+        "Sally J. Cluchey",
+        "Jennifer F. Mayher",
+        "Robert J. Kelly",
+        "Paul R. Flynn",
+        "Katrina J. Smith",
+        "Mark Walker",
+        "Marc A. Boisse",
+        "Shawn Saindon"
+      ]
+    }
+  ]
+}

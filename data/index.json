@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-17T13:59:59Z",
+  "states": [
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "upper_count": 35,
+      "lower_count": 151,
+      "committee_count": 19,
+      "last_scraped": "2026-12-17T13:59:59Z",
+      "source_urls": {
+        "upper": "https://legislature.maine.gov/senate/district-listing/9526",
+        "lower": "https://legislature.maine.gov/house/Home/ExportActiveMembers?format=csv",
+        "committees": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133"
+      }
+    }
+  ]
+}

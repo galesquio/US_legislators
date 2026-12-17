@@ -1,0 +1,131 @@
+# State Legislature Rosters
+
+An open-source project that scrapes official U.S. state legislature rosters
+(upper house, lower house, and committees), validates them, stores the data as
+standardized JSON, and displays it in a static web viewer hosted on GitHub
+Pages.
+
+## Strict source rule
+
+- Data comes **only** from official state legislature websites (`.gov` /
+  official state domains).
+- **No** third-party aggregators (no Open States, Ballotpedia, Plural, etc.).
+- Every state file and every record carries `source_url`, and every file
+  carries `last_scraped` (ISO 8601 UTC) for full provenance.
+
+## Repository layout
+
+```
+scrapers/
+  base.py              # HTTP helpers, retries, rate limiting, schema validator
+  run_all.py           # CLI runner (--states me,fl  |  --all)
+  states/
+    me.py              # Maine scraper (working example)
+    _template.py       # copy-and-edit template for new states
+data/
+  index.json           # summary manifest of all scraped states
+  states/me.json       # standardized per-state output
+tests/test_schema.py   # pytest validation for the JSON output
+web/                   # static GitHub Pages site (vanilla HTML/CSS/JS)
+  index.html  app.js  styles.css
+.github/workflows/
+  scrape.yml           # scheduled scraping + validate + commit-on-diff
+  deploy-pages.yml     # deploy web/ + data/ to GitHub Pages
+```
+
+## Quick start (local)
+
+```bash
+# 1. Install dependencies
+pip install -r requirements.txt
+
+# 2. Scrape Maine
+python scrapers/run_all.py --states me
+
+# 3. Validate
+python -m pytest tests/ -q
+
+# 4. View the site locally (serve the repo root)
+python -m http.server 8000
+# open http://localhost:8000/web/
+```
+
+## Adding a new state
+
+Copy `scrapers/states/_template.py` to `scrapers/states/<abbr>.py`, inspect the
+state's official site, and fill in the three scrape functions. The template
+walks through it step by step.
+
+## Data schema
+
+Each `data/states/<abbr>.json` follows this shape:
+
+```jsonc
+{
+  "state": "ME",
+  "state_name": "Maine",
+  "last_scraped": "2026-12-17T13:58:20Z",
+  "session": "133rd Legislature (First Regular Session)",
+  "chambers": {
+    "upper": { "name": "Senate", "source_url": "...", "expected_count": 35,
+               "members": [ /* {id, name, party, district, chamber, role,
+                                email?, phone?, profile_url?, committees[]} */ ] },
+    "lower": { "name": "House of Representatives", "source_url": "...",
+               "expected_count": 151, "members": [] }
+  },
+  "committees": [
+    { "id", "name", "chamber": "joint", "source_url", "chair", "vice_chair",
+      "members": ["..."] }
+  ]
+}
+```
+
+Parties are normalized to `Democrat`, `Republican`, `Independent`, or `Other`.
+
+## Validation and safety
+
+- **Fail loudly, never overwrite good data with broken data.** The runner
+  validates schema and runs sanity checks before writing.
+- A chamber with 0 members fails.
+- A chamber whose member count drops >10% versus `expected_count` or the
+  previous saved file fails.
+- Commits only happen when *real* data changed — a scrape that only refreshes
+  `last_scraped` produces no commit, keeping git history clean.
+
+## Maine data notes
+
+Maine's data comes from three official endpoints on `legislature.maine.gov`:
+
+| Data | Source |
+|------|--------|
+| House (151) | `house/Home/ExportActiveMembers?format=csv` (CSV export) |
+| Senate (35) | `senate/district-listing/9526` (HTML) |
+| Committees (19 joint) | `house/Committees/CommitteeMembersJoint?Legislature=133` (HTML) |
+
+Known nuances:
+
+- House `profile_url` values come from the member directory listing (the CSV
+  export omits them); leadership roles are also supplemented from there.
+- Maine uses **joint standing committees** with a Senate chair and a House
+  chair; we store the Senate chair in `chair` and the House chair in
+  `vice_chair`.
+- The Speaker (Ryan D. Fecteau) is labeled "Ex Officio" in the member
+  directory (the Speaker serves ex officio on committees); the leadership page
+  identifies him as Speaker.
+- Senate email/phone are published separately as an `.xlsx` and are left empty
+  here. House email/phone come from the CSV.
+- Tribal (non-voting) House representatives have no numeric district; they are
+  recorded with party "Other" and a descriptive district when present.
+
+## Automation
+
+`scrape.yml` runs weekly on Sundays (06:00 UTC) and daily during the
+post-election transition months (Nov/Dec/Jan). It validates output and commits
+only on real data changes. You can also run it on demand from the Actions tab.
+
+## Enabling GitHub Pages
+
+1. Push this repo to GitHub.
+2. Go to **Settings → Pages**.
+3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+4. The `deploy-pages.yml` workflow assembles `web/` + `data/` and deploys them.

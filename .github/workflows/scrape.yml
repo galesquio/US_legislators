@@ -1,0 +1,63 @@
+name: Scrape rosters
+
+on:
+  workflow_dispatch:
+    inputs:
+      states:
+        description: 'States to scrape (space/comma separated, or "all")'
+        required: false
+        default: 'all'
+  schedule:
+    # Weekly on Sundays at 06:00 UTC during regular months.
+    - cron: '0 6 * * 0'
+    # Daily at 06:00 UTC during post-election transition months (Nov, Dec, Jan).
+    - cron: '0 6 * 11,12,1 *'
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Scrape and validate
+        env:
+          STATES: ${{ github.event.inputs.states || 'all' }}
+        run: |
+          if [ "$STATES" = "all" ]; then
+            python scrapers/run_all.py --all
+          else
+            python scrapers/run_all.py --states ${STATES//,/ }
+          fi
+
+      # Only commit when real roster/committee data changed. The runner already
+      # skips writes (and thus diffs) when only `last_scraped` changed.
+      - name: Detect changes
+        id: diff
+        run: |
+          if git diff --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit and push
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git commit -m "chore: update legislature roster data"
+          git push
