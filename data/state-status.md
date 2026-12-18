@@ -16,6 +16,8 @@ election (or is at least in transition) **and** publishes committee info.
 | Arizona | ⏳ Not yet updated | 57th Legislature; 58th session not yet seated |
 | Arkansas | ✅ Scraped | In transition (34 members "‑Elect") |
 | Colorado | ⏳ Not yet updated | 2026 session; no "‑Elect" members |
+| Delaware | ⏳ To scrape | GA 154 (2026-2028) — appears updated; scraper not yet written |
+| Florida | ✅ Scraped | 2026-2028 term (2027 session); updated |
 | Maryland | ✅ Scraped | 2027 session |
 | Maine | ✅ Scraped | 133rd Legislature |
 | North Dakota | ✅ Scraped | 70th Assembly |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:26:22Z",
+  "generated_at": "2026-12-18T17:56:28Z",
   "states": [
     {
       "state": "AR",
@@ -13,6 +13,20 @@
         "upper": "https://www.arkleg.state.ar.us/Legislators/List",
         "lower": "https://www.arkleg.state.ar.us/Legislators/List",
         "committees": "https://www.arkleg.state.ar.us/Committees/Detail?code=470&ddBienniumSession=2027%2F2027R"
+      }
+    },
+    {
+      "state": "FL",
+      "state_name": "Florida",
+      "upper_count": 40,
+      "lower_count": 120,
+      "committee_count": 58,
+      "elect_count": 0,
+      "last_scraped": "2026-12-18T17:56:28Z",
+      "source_urls": {
+        "upper": "https://www.flsenate.gov/Senators/",
+        "lower": "https://www.flhouse.gov/representatives",
+        "committees": "https://www.flsenate.gov/Committees/Show/AG/"
       }
     },
     {

@@ -251,6 +251,24 @@ Known nuances:
 - Profile URLs are not exposed by the API and are left empty; email and phone
   are provided.
 
+## Florida data notes
+
+Florida's data lives on two official sites (the 2026-2028 legislature is
+already seated — the House shows "2026 - 2028 (Speaker Garrison)"):
+
+| Data | Source |
+|------|--------|
+| Senate (40) | `flsenate.gov/Senators/` (HTML table) |
+| House (120) | `flhouse.gov/representatives` (JS SPA, Playwright) |
+| Committees | `flsenate.gov/Committees/` + `flhouse.gov` committees (Playwright) |
+
+Known nuances:
+
+- The House is a JS SPA (Playwright renders it); the Senate is plain HTML.
+- House committee links are relative to the committee list page (resolved with
+  `urljoin` against the list URL).
+- Two members have "No Party Affiliation" / "Vacant" (recorded as "Other").
+
 ## Automation
 
 `scrape.yml` runs weekly on Sundays (06:00 UTC) and daily during the
