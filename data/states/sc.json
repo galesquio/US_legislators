@@ -1,0 +1,3405 @@
+{
+  "state": "SC",
+  "state_name": "South Carolina",
+  "last_scraped": "2026-12-18T14:38:24Z",
+  "session": "127th General Assembly (2027 Regular Session)",
+  "chambers": {
+    "upper": {
+      "name": "Senate",
+      "source_url": "https://www.scstatehouse.gov/member.php?chamber=S",
+      "expected_count": 46,
+      "members": [
+        {
+          "id": "sc-upper-district-44",
+          "name": "Brian Adams",
+          "party": "Republican",
+          "district": "44",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6024",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0002272727",
+          "committees": [
+            "Corrections and Penology",
+            "Family and Veterans' Services",
+            "Fish, Game and Forestry",
+            "Judiciary",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sc-upper-district-1",
+          "name": "Thomas C. Alexander",
+          "party": "Republican",
+          "district": "1",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6220",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0013636362",
+          "committees": [
+            "Banking and Insurance",
+            "Ethics",
+            "Finance",
+            "Interstate Cooperation",
+            "Labor, Commerce and Industry",
+            "Legislative Oversight",
+            "Medical Affairs",
+            "Interstate Cooperation Com."
+          ]
+        },
+        {
+          "id": "sc-upper-district-7",
+          "name": "Karl B. Allen",
+          "party": "Democrat",
+          "district": "7",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6040",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0015340908",
+          "committees": [
+            "Banking and Insurance",
+            "Corrections and Penology",
+            "Education",
+            "Finance",
+            "Labor, Commerce and Industry",
+            "Legislative Oversight",
+            "Rules"
+          ]
+        },
+        {
+          "id": "sc-upper-district-38",
+          "name": "Sean M. Bennett",
+          "party": "Republican",
+          "district": "38",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6410",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0141193165",
+          "committees": [
+            "Banking and Insurance",
+            "Corrections and Penology",
+            "Ethics",
+            "Finance",
+            "Labor, Commerce and Industry",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sc-upper-district-27",
+          "name": "Allen Blackmon",
+          "party": "Republican",
+          "district": "27",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6172",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0143749983",
+          "committees": [
+            "Banking and Insurance",
+            "Fish, Game and Forestry",
+            "Judiciary",
+            "Rules",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sc-upper-district-12",
+          "name": "Lee Bright",
+          "party": "Republican",
+          "district": "12",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6000",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0193181795",
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Banking and Insurance",
+            "Family and Veterans' Services",
+            "Fish, Game and Forestry",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sc-upper-district-15",
+          "name": "James Burns",
+          "party": "Republican",
+          "district": "15",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6132",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0230113610",
+          "committees": []
+        },
+        {
+          "id": "sc-upper-district-43",
+          "name": "George E. \"Chip\" Campsen III",
+          "party": "Republican",
+          "district": "43",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6340",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0302272691",
+          "committees": [
+            "Corrections and Penology",
+            "Fish, Game and Forestry",
+            "Judiciary",
+            "Legislative Oversight",
+            "Rules",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sc-upper-district-3",
+          "name": "Richard J. Cash",
+          "party": "Republican",
+          "district": "3",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6124",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0328409052",
+          "committees": [
+            "Education",
+            "Family and Veterans' Services",
+            "Judiciary",
+            "Medical Affairs",
+            "Rules"
+          ]
+        },
+        {
+          "id": "sc-upper-district-29",
+          "name": "JD Chaplin",
+          "party": "Republican",
+          "district": "29",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6148",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0346590868",
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Family and Veterans' Services",
+            "Fish, Game and Forestry",
+            "Judiciary",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sc-upper-district-5",
+          "name": "Thomas D. \"Tom\" Corbin",
+          "party": "Republican",
+          "district": "5",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6100",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0402272679",
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Finance",
+            "Labor, Commerce and Industry",
+            "Medical Affairs",
+            "Rules"
+          ]
+        },
+        {
+          "id": "sc-upper-district-18",
+          "name": "Ronnie W. Cromer",
+          "party": "Republican",
+          "district": "18",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6240",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0438636311",
+          "committees": [
+            "Banking and Insurance",
+            "Finance",
+            "Fish, Game and Forestry",
+            "Rules"
+          ]
+        },
+        {
+          "id": "sc-upper-district-46",
+          "name": "Tom C. \"Tom\" Davis",
+          "party": "Republican",
+          "district": "46",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6080",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0456818127",
+          "committees": [
+            "Banking and Insurance",
+            "Corrections and Penology",
+            "Finance",
+            "Labor, Commerce and Industry",
+            "Legislative Oversight",
+            "Medical Affairs"
+          ]
+        },
+        {
+          "id": "sc-upper-district-19",
+          "name": "Tameika Isaac Devine",
+          "party": "Democrat",
+          "district": "19",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6048",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0477840852",
+          "committees": [
+            "Corrections and Penology",
+            "Family and Veterans' Services",
+            "Judiciary",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sc-upper-district-6",
+          "name": "Jason Elliott",
+          "party": "Republican",
+          "district": "6",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6108",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0529545391",
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Education",
+            "Family and Veterans' Services",
+            "Judiciary",
+            "Rules"
+          ]
+        },
+        {
+          "id": "sc-upper-district-39",
+          "name": "Tom Fernandez",
+          "party": "Republican",
+          "district": "39",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6024",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0574999931",
+          "committees": [
+            "Corrections and Penology",
+            "Education",
+            "Family and Veterans' Services",
+            "Judiciary",
+            "Medical Affairs"
+          ]
+        },
+        {
+          "id": "sc-upper-district-4",
+          "name": "Michael W. Gambrell",
+          "party": "Republican",
+          "district": "4",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6032",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0635227197",
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Banking and Insurance",
+            "Family and Veterans' Services",
+            "Finance",
+            "Medical Affairs"
+          ]
+        },
+        {
+          "id": "sc-upper-district-10",
+          "name": "Billy Garrett",
+          "party": "Republican",
+          "district": "10",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6016",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0638636287",
+          "committees": [
+            "Banking and Insurance",
+            "Finance",
+            "Fish, Game and Forestry",
+            "Labor, Commerce and Industry",
+            "Medical Affairs"
+          ]
+        },
+        {
+          "id": "sc-upper-district-34",
+          "name": "Stephen L. Goldfinch",
+          "party": "Republican",
+          "district": "34",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6008",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0682386282",
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Finance",
+            "Fish, Game and Forestry",
+            "Rules"
+          ]
+        },
+        {
+          "id": "sc-upper-district-35",
+          "name": "Jeffrey R. Graham",
+          "party": "Democrat",
+          "district": "35",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6008",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0703124916",
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Family and Veterans' Services",
+            "Fish, Game and Forestry",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sc-upper-district-37",
+          "name": "Lawrence K. \"Larry\" Grooms",
+          "party": "Republican",
+          "district": "37",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6400",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0729545367",
+          "committees": [
+            "Education",
+            "Ethics",
+            "Finance",
+            "Rules",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sc-upper-district-28",
+          "name": "Greg Hembree",
+          "party": "Republican",
+          "district": "28",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6350",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0819318084",
+          "committees": [
+            "Corrections and Penology",
+            "Education",
+            "Finance",
+            "Rules",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sc-upper-district-40",
+          "name": "Brad Hutto",
+          "party": "Democrat",
+          "district": "40",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6140",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0912499891",
+          "committees": [
+            "Banking and Insurance",
+            "Education",
+            "Ethics",
+            "Finance",
+            "Interstate Cooperation",
+            "Legislative Oversight",
+            "Medical Affairs",
+            "Interstate Cooperation Com."
+          ]
+        },
+        {
+          "id": "sc-upper-district-21",
+          "name": "Darrell Jackson",
+          "party": "Democrat",
+          "district": "21",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6048",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0920454435",
+          "committees": [
+            "Banking and Insurance",
+            "Education",
+            "Ethics",
+            "Finance",
+            "Interstate Cooperation",
+            "Legislative Oversight",
+            "Interstate Cooperation Com."
+          ]
+        },
+        {
+          "id": "sc-upper-district-16",
+          "name": "Michael Johnson",
+          "party": "Republican",
+          "district": "16",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6172",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0949431704",
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Education",
+            "Judiciary",
+            "Labor, Commerce and Industry",
+            "Rules"
+          ]
+        },
+        {
+          "id": "sc-upper-district-23",
+          "name": "Carlisle Kennedy",
+          "party": "Republican",
+          "district": "23",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6116",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0984090791",
+          "committees": [
+            "Banking and Insurance",
+            "Fish, Game and Forestry",
+            "Judiciary",
+            "Labor, Commerce and Industry",
+            "Rules"
+          ]
+        },
+        {
+          "id": "sc-upper-district-11",
+          "name": "Josh Kimbrell",
+          "party": "Republican",
+          "district": "11",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6108",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0993465790",
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Family and Veterans' Services",
+            "Judiciary",
+            "Labor, Commerce and Industry",
+            "Medical Affairs"
+          ]
+        },
+        {
+          "id": "sc-upper-district-41",
+          "name": "Matthew W. \"Matt\" Leber",
+          "party": "Republican",
+          "district": "41",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6032",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1074431690",
+          "committees": [
+            "Banking and Insurance",
+            "Corrections and Penology",
+            "Judiciary",
+            "Labor, Commerce and Industry",
+            "Medical Affairs"
+          ]
+        },
+        {
+          "id": "sc-upper-district-13",
+          "name": "Shane R. Martin",
+          "party": "Republican",
+          "district": "13",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6420",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1179545313",
+          "committees": [
+            "Corrections and Penology",
+            "Finance",
+            "Medical Affairs",
+            "Rules"
+          ]
+        },
+        {
+          "id": "sc-upper-district-25",
+          "name": "A. Shane Massey",
+          "party": "Republican",
+          "district": "25",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6330",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1185227131",
+          "committees": [
+            "Corrections and Penology",
+            "Education",
+            "Judiciary",
+            "Labor, Commerce and Industry",
+            "Legislative Oversight",
+            "Rules"
+          ]
+        },
+        {
+          "id": "sc-upper-district-45",
+          "name": "Margie Bright Matthews",
+          "party": "Democrat",
+          "district": "45",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6132",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0194318159",
+          "committees": [
+            "Ethics",
+            "Finance",
+            "Labor, Commerce and Industry",
+            "Legislative Oversight",
+            "Medical Affairs",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sc-upper-district-26",
+          "name": "Russell L. Ott",
+          "party": "Democrat",
+          "district": "26",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6140",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1433096420",
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Family and Veterans' Services",
+            "Fish, Game and Forestry",
+            "Judiciary",
+            "Rules"
+          ]
+        },
+        {
+          "id": "sc-upper-district-14",
+          "name": "Harvey S. Peeler, Jr.",
+          "party": "Republican",
+          "district": "14",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6430",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1454545280",
+          "committees": [
+            "Education",
+            "Ethics",
+            "Finance",
+            "Interstate Cooperation",
+            "Legislative Oversight",
+            "Medical Affairs",
+            "Transportation",
+            "Interstate Cooperation Com."
+          ]
+        },
+        {
+          "id": "sc-upper-district-33",
+          "name": "Luke A. Rankin",
+          "party": "Republican",
+          "district": "33",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6610",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1511363455",
+          "committees": [
+            "Banking and Insurance",
+            "Education",
+            "Ethics",
+            "Interstate Cooperation",
+            "Judiciary",
+            "Transportation",
+            "Interstate Cooperation Com."
+          ]
+        },
+        {
+          "id": "sc-upper-district-31",
+          "name": "Mike Reichenbach",
+          "party": "Republican",
+          "district": "31",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6016",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1528408908",
+          "committees": [
+            "Banking and Insurance",
+            "Family and Veterans' Services",
+            "Judiciary",
+            "Labor, Commerce and Industry",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sc-upper-district-2",
+          "name": "Rex F. Rice",
+          "party": "Republican",
+          "district": "2",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6116",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1547727087",
+          "committees": [
+            "Corrections and Penology",
+            "Education",
+            "Finance",
+            "Labor, Commerce and Industry",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sc-upper-district-32",
+          "name": "Ronnie A. Sabb",
+          "party": "Democrat",
+          "district": "32",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6056",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1617045261",
+          "committees": [
+            "Education",
+            "Ethics",
+            "Finance",
+            "Legislative Oversight",
+            "Medical Affairs",
+            "Rules"
+          ]
+        },
+        {
+          "id": "sc-upper-district-17",
+          "name": "Everett Stubbs",
+          "party": "Republican",
+          "district": "17",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6124",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1780681605",
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Education",
+            "Family and Veterans' Services",
+            "Fish, Game and Forestry",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sc-upper-district-20",
+          "name": "Ed Sutton",
+          "party": "Democrat",
+          "district": "20",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6056",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1782954332",
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Corrections and Penology",
+            "Fish, Game and Forestry",
+            "Judiciary",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sc-upper-district-42",
+          "name": "Deon T. Tedder",
+          "party": "Democrat",
+          "district": "42",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6132",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1811931601",
+          "committees": [
+            "Family and Veterans' Services",
+            "Judiciary",
+            "Labor, Commerce and Industry",
+            "Medical Affairs"
+          ]
+        },
+        {
+          "id": "sc-upper-district-8",
+          "name": "Ross Turner",
+          "party": "Republican",
+          "district": "8",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6148",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1847727051",
+          "committees": [
+            "Banking and Insurance",
+            "Corrections and Penology",
+            "Education",
+            "Finance",
+            "Fish, Game and Forestry"
+          ]
+        },
+        {
+          "id": "sc-upper-district-9",
+          "name": "Daniel B. \"Danny\" Verdin III",
+          "party": "Republican",
+          "district": "9",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6250",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1874999775",
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Finance",
+            "Medical Affairs",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sc-upper-district-22",
+          "name": "Overture Walker",
+          "party": "Democrat",
+          "district": "22",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6100",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1889772501",
+          "committees": [
+            "Corrections and Penology",
+            "Judiciary",
+            "Rules",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sc-upper-district-30",
+          "name": "Kent M. Williams",
+          "party": "Democrat",
+          "district": "30",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6000",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1938636131",
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Banking and Insurance",
+            "Ethics",
+            "Finance",
+            "Fish, Game and Forestry",
+            "Labor, Commerce and Industry",
+            "Legislative Oversight"
+          ]
+        },
+        {
+          "id": "sc-upper-district-24",
+          "name": "Tom R. Young, Jr.",
+          "party": "Republican",
+          "district": "24",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6320",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1996590730",
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Education",
+            "Family and Veterans' Services",
+            "Finance",
+            "Fish, Game and Forestry",
+            "Legislative Oversight"
+          ]
+        },
+        {
+          "id": "sc-upper-district-36",
+          "name": "Jeff Zell",
+          "party": "Republican",
+          "district": "36",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6040",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1999431789",
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Family and Veterans' Services",
+            "Fish, Game and Forestry",
+            "Judiciary",
+            "Medical Affairs"
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "name": "House of Representatives",
+      "source_url": "https://www.scstatehouse.gov/member.php?chamber=H",
+      "expected_count": 124,
+      "members": [
+        {
+          "id": "sc-lower-district-102",
+          "name": "Sidney M. \"Montez\" Aiken",
+          "party": "Democrat",
+          "district": "102",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0006818182",
+          "committees": [
+            "Agriculture, Natural Resources & Environmental Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-59",
+          "name": "Terry Alexander",
+          "party": "Democrat",
+          "district": "59",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-3004",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0011363635",
+          "committees": [
+            "Education and Public Works",
+            "Reg., Admin. Proc., AI and Cybersecurity"
+          ]
+        },
+        {
+          "id": "sc-lower-district-103",
+          "name": "Carl L. Anderson",
+          "party": "Democrat",
+          "district": "103",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-2933",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0021590907",
+          "committees": [
+            "Labor, Commerce and Industry",
+            "Reg., Admin. Proc., AI and Cybersecurity"
+          ]
+        },
+        {
+          "id": "sc-lower-district-104",
+          "name": "William H. Bailey",
+          "party": "Republican",
+          "district": "104",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6918",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0088636353",
+          "committees": [
+            "Government Efficiency and Legislative Oversight",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sc-lower-district-71",
+          "name": "Nathan Ballentine",
+          "party": "Republican",
+          "district": "71",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-2969",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0102272715",
+          "committees": [
+            "Government Efficiency and Legislative Oversight",
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-90",
+          "name": "Justin T. Bamberg",
+          "party": "Democrat",
+          "district": "90",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6907",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0102840897",
+          "committees": [
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sc-lower-district-24",
+          "name": "Bruce W. Bannister",
+          "party": "Republican",
+          "district": "24",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-3144",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0103409079",
+          "committees": [
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-75",
+          "name": "Heather Bauer",
+          "party": "Democrat",
+          "district": "75",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6943",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0125568167",
+          "committees": [
+            "Agriculture, Natural Resources & Environmental Affairs",
+            "Operations and Management"
+          ]
+        },
+        {
+          "id": "sc-lower-district-10",
+          "name": "Thomas E. Beach",
+          "party": "Republican",
+          "district": "10",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6931",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0129545439",
+          "committees": [
+            "Labor, Commerce and Industry"
+          ]
+        },
+        {
+          "id": "sc-lower-district-78",
+          "name": "Beth E. Bernstein",
+          "party": "Democrat",
+          "district": "78",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6940",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0141477256",
+          "committees": [
+            "Ethics Com.",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sc-lower-district-3",
+          "name": "Phillip Bowers",
+          "party": "Republican",
+          "district": "3",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6908",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0169318162",
+          "committees": [
+            "Education and Public Works",
+            "Reg., Admin. Proc., AI and Cybersecurity"
+          ]
+        },
+        {
+          "id": "sc-lower-district-123",
+          "name": "Jeff Bradley",
+          "party": "Republican",
+          "district": "123",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6815",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0171590889",
+          "committees": [
+            "Education and Public Works",
+            "Reg., Admin. Proc., AI and Cybersecurity"
+          ]
+        },
+        {
+          "id": "sc-lower-district-114",
+          "name": "Gary S. Brewer, Jr.",
+          "party": "Republican",
+          "district": "114",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6948",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0192045432",
+          "committees": [
+            "Government Efficiency and Legislative Oversight",
+            "Labor, Commerce and Industry"
+          ]
+        },
+        {
+          "id": "sc-lower-district-107",
+          "name": "T. Case Brittain, Jr.",
+          "party": "Republican",
+          "district": "107",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6727",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0202272703",
+          "committees": [
+            "Judiciary",
+            "Rules"
+          ]
+        },
+        {
+          "id": "sc-lower-district-99",
+          "name": "Jarrod K. Brooks",
+          "party": "Republican",
+          "district": "99",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0230113609",
+          "committees": [
+            "Interstate Cooperation",
+            "Interstate Cooperation Com.",
+            "Medical, Military, Public and Municipal Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-12",
+          "name": "Jumelle T Brooks",
+          "party": "Democrat",
+          "district": "12",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0244034062",
+          "committees": [
+            "Medical, Military, Public and Municipal Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-17",
+          "name": "James Mikell \"Mike\" Burns",
+          "party": "Republican",
+          "district": "17",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6891",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0257954515",
+          "committees": [
+            "Agriculture, Natural Resources & Environmental Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-112",
+          "name": "Joseph M. \"Joe\" Bustos",
+          "party": "Republican",
+          "district": "112",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6880",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0278409057",
+          "committees": [
+            "Reg., Admin. Proc., AI and Cybersecurity",
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-87",
+          "name": "Paula Rawl Calhoon",
+          "party": "Republican",
+          "district": "87",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6924",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0293181783",
+          "committees": [
+            "Ethics Com.",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sc-lower-district-8",
+          "name": "Donald G. \"Don\" Chapman",
+          "party": "Republican",
+          "district": "8",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6919",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0347727231",
+          "committees": [
+            "Labor, Commerce and Industry",
+            "Operations and Management"
+          ]
+        },
+        {
+          "id": "sc-lower-district-35",
+          "name": "William M. \"Bill\" Chumley",
+          "party": "Republican",
+          "district": "35",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6894",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0351704504",
+          "committees": [
+            "Agriculture, Natural Resources & Environmental Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-82",
+          "name": "William \"Bill\" Clyburn",
+          "party": "Democrat",
+          "district": "82",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-3033",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0363636320",
+          "committees": [
+            "Rules",
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-95",
+          "name": "Gilda Cobb-Hunter",
+          "party": "Democrat",
+          "district": "95",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-2809",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0372727228",
+          "committees": [
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-5",
+          "name": "Neal A. Collins",
+          "party": "Republican",
+          "district": "5",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6913",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0388636317",
+          "committees": [
+            "Ethics Com.",
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-4",
+          "name": "Clay C. Counts",
+          "party": "Republican",
+          "district": "4",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0415056768",
+          "committees": [
+            "Education and Public Works",
+            "Operations and Management"
+          ]
+        },
+        {
+          "id": "sc-lower-district-68",
+          "name": "Heather Ammons Crawford",
+          "party": "Republican",
+          "district": "68",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6933",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0428977222",
+          "committees": [
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-6",
+          "name": "April Cromer",
+          "party": "Republican",
+          "district": "6",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6887",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0434090857",
+          "committees": [
+            "Agriculture, Natural Resources & Environmental Affairs",
+            "Reg., Admin. Proc., AI and Cybersecurity"
+          ]
+        },
+        {
+          "id": "sc-lower-district-100",
+          "name": "Sylleste H. Davis",
+          "party": "Republican",
+          "district": "100",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-3046",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0456249946",
+          "committees": [
+            "Medical, Military, Public and Municipal Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-121",
+          "name": "Shannon N. DeLoach",
+          "party": "Democrat",
+          "district": "121",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0467329489",
+          "committees": [
+            "Agriculture, Natural Resources & Environmental Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-64",
+          "name": "Michele Demery",
+          "party": "Democrat",
+          "district": "64",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0472585170",
+          "committees": [
+            "Interstate Cooperation",
+            "Education and Public Works",
+            "Interstate Cooperation Com."
+          ]
+        },
+        {
+          "id": "sc-lower-district-23",
+          "name": "Chandra E. Dillard",
+          "party": "Democrat",
+          "district": "23",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6791",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0479545397",
+          "committees": [
+            "Government Efficiency and Legislative Oversight",
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-2",
+          "name": "Adam L. Duncan",
+          "party": "Republican",
+          "district": "2",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-4472",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0502272667",
+          "committees": [
+            "Education and Public Works",
+            "Rules"
+          ]
+        },
+        {
+          "id": "sc-lower-district-34",
+          "name": "Sarita L. Edgerton",
+          "party": "Republican",
+          "district": "34",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6792",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0522159029",
+          "committees": [
+            "Medical, Military, Public and Municipal Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-124",
+          "name": "Shannon S. Erickson",
+          "party": "Republican",
+          "district": "124",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-3053",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0539772663",
+          "committees": [
+            "Education and Public Works"
+          ]
+        },
+        {
+          "id": "sc-lower-district-57",
+          "name": "Cynthia O. Ford",
+          "party": "Democrat",
+          "district": "57",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0590340838",
+          "committees": [
+            "Medical, Military, Public and Municipal Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-39",
+          "name": "Cally R. \"Cal\" Forrest, Jr.",
+          "party": "Republican",
+          "district": "39",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6938",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0608238564",
+          "committees": [
+            "Agriculture, Natural Resources & Environmental Affairs",
+            "Rules"
+          ]
+        },
+        {
+          "id": "sc-lower-district-20",
+          "name": "Stephen D. Frank",
+          "party": "Republican",
+          "district": "20",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6795",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0614772654",
+          "committees": [
+            "Agriculture, Natural Resources & Environmental Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-11",
+          "name": "Craig A. Gagnon",
+          "party": "Republican",
+          "district": "11",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6934",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0632954470",
+          "committees": [
+            "Labor, Commerce and Industry",
+            "Rules"
+          ]
+        },
+        {
+          "id": "sc-lower-district-77",
+          "name": "Kambrell H. Garvin",
+          "party": "Democrat",
+          "district": "77",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6875",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0657954467",
+          "committees": [
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sc-lower-district-94",
+          "name": "Gil Gatch",
+          "party": "Republican",
+          "district": "94",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6871",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0658522648",
+          "committees": [
+            "Labor, Commerce and Industry",
+            "Rules"
+          ]
+        },
+        {
+          "id": "sc-lower-district-42",
+          "name": "Leon D. \"Doug\" Gilliam",
+          "party": "Republican",
+          "district": "42",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6968",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0675426055",
+          "committees": [
+            "Government Efficiency and Legislative Oversight",
+            "Medical, Military, Public and Municipal Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-111",
+          "name": "Wendell G. Gilliard",
+          "party": "Democrat",
+          "district": "111",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6793",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0675568101",
+          "committees": [
+            "Medical, Military, Public and Municipal Affairs",
+            "Reg., Admin. Proc., AI and Cybersecurity"
+          ]
+        },
+        {
+          "id": "sc-lower-district-7",
+          "name": "Thomas Lee Gilreath",
+          "party": "Republican",
+          "district": "7",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6954",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0675852192",
+          "committees": [
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sc-lower-district-93",
+          "name": "Jerry N. Govan, Jr.",
+          "party": "Democrat",
+          "district": "93",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6945",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0702272643",
+          "committees": [
+            "Government Efficiency and Legislative Oversight",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sc-lower-district-79",
+          "name": "Hamilton R. Grant",
+          "party": "Democrat",
+          "district": "79",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6794",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0705681734",
+          "committees": [
+            "Education and Public Works",
+            "Operations and Management"
+          ]
+        },
+        {
+          "id": "sc-lower-district-106",
+          "name": "Thomas Duval \"Val\" Guest, Jr.",
+          "party": "Republican",
+          "district": "106",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6781",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0730113549",
+          "committees": [
+            "Ethics Com.",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sc-lower-district-48",
+          "name": "Brandon E. Guffey",
+          "party": "Republican",
+          "district": "48",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6888",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0730681731",
+          "committees": [
+            "Labor, Commerce and Industry"
+          ]
+        },
+        {
+          "id": "sc-lower-district-96",
+          "name": "Hunter N. Hackett",
+          "party": "Republican",
+          "district": "96",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0733735708",
+          "committees": [
+            "Medical, Military, Public and Municipal Affairs",
+            "Reg., Admin. Proc., AI and Cybersecurity"
+          ]
+        },
+        {
+          "id": "sc-lower-district-19",
+          "name": "Patrick B. Haddon",
+          "party": "Republican",
+          "district": "19",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-3141",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0733806731",
+          "committees": [
+            "Agriculture, Natural Resources & Environmental Affairs",
+            "Operations and Management"
+          ]
+        },
+        {
+          "id": "sc-lower-district-105",
+          "name": "Kevin Hardee",
+          "party": "Republican",
+          "district": "105",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6796",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0743749911",
+          "committees": [
+            "Rules",
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-36",
+          "name": "Robert J. \"Rob\" Harris",
+          "party": "Republican",
+          "district": "36",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6788",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0764772636",
+          "committees": [
+            "Medical, Military, Public and Municipal Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-73",
+          "name": "Christopher R. \"Chris\" Hart",
+          "party": "Democrat",
+          "district": "73",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-3061",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0770454453",
+          "committees": [
+            "Judiciary",
+            "Reg., Admin. Proc., AI and Cybersecurity"
+          ]
+        },
+        {
+          "id": "sc-lower-district-66",
+          "name": "Heather Hart",
+          "party": "Democrat",
+          "district": "66",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0772727181",
+          "committees": [
+            "Education and Public Works"
+          ]
+        },
+        {
+          "id": "sc-lower-district-110",
+          "name": "Thomas F. \"Tom\" Hartnett, Jr.",
+          "party": "Republican",
+          "district": "110",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6950",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0774999907",
+          "committees": [
+            "Education and Public Works",
+            "Invitations and Memorial Resolutions Com."
+          ]
+        },
+        {
+          "id": "sc-lower-district-81",
+          "name": "Charles V. Hartz",
+          "party": "Republican",
+          "district": "81",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6884",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0776136271",
+          "committees": [
+            "Agriculture, Natural Resources & Environmental Affairs",
+            "Government Efficiency and Legislative Oversight"
+          ]
+        },
+        {
+          "id": "sc-lower-district-55",
+          "name": "Jackie E. \"Coach\" Hayes",
+          "party": "Democrat",
+          "district": "55",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-3099",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0802272631",
+          "committees": [
+            "Rules",
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-31",
+          "name": "Rosalyn D. Henderson-Myers Ph.D.",
+          "party": "Democrat",
+          "district": "31",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6965",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0824999901",
+          "committees": [
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sc-lower-district-118",
+          "name": "William G. \"Bill\" Herbkersman",
+          "party": "Republican",
+          "district": "118",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-3015",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0832954446",
+          "committees": [
+            "Labor, Commerce and Industry"
+          ]
+        },
+        {
+          "id": "sc-lower-district-108",
+          "name": "Lee Hewitt",
+          "party": "Republican",
+          "district": "108",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6927",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0834658991",
+          "committees": [
+            "Rules",
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-83",
+          "name": "William M. \"Bill\" Hixon",
+          "party": "Republican",
+          "district": "83",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-3022",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0849715808",
+          "committees": [
+            "Agriculture, Natural Resources & Environmental Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-91",
+          "name": "Lonnie Hosey",
+          "party": "Democrat",
+          "district": "91",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-2829",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0874999895",
+          "committees": [
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-76",
+          "name": "Leon Howard",
+          "party": "Democrat",
+          "district": "76",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-3049",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0879545349",
+          "committees": [
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-28",
+          "name": "William C. \"Chris\" Huff",
+          "party": "Republican",
+          "district": "28",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6966",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0893181711",
+          "committees": [
+            "Education and Public Works",
+            "Rules"
+          ]
+        },
+        {
+          "id": "sc-lower-district-58",
+          "name": "Jeffrey E. \"Jeff\" Johnson",
+          "party": "Republican",
+          "district": "58",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6810",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0938636251",
+          "committees": [
+            "Government Efficiency and Legislative Oversight",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sc-lower-district-25",
+          "name": "Wendell K. Jones",
+          "party": "Democrat",
+          "district": "25",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6941",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0953408977",
+          "committees": [
+            "Labor, Commerce and Industry",
+            "Rules"
+          ]
+        },
+        {
+          "id": "sc-lower-district-63",
+          "name": "Wallace H. \"Jay\" Jordan, Jr.",
+          "party": "Republican",
+          "district": "63",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-3114",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0957954431",
+          "committees": [
+            "Ethics Com.",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sc-lower-district-85",
+          "name": "John Gregory \"Jay\" Kilmartin",
+          "party": "Republican",
+          "district": "85",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6963",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0993323745",
+          "committees": [
+            "Interstate Cooperation",
+            "Education and Public Works",
+            "Interstate Cooperation Com."
+          ]
+        },
+        {
+          "id": "sc-lower-district-49",
+          "name": "John C. King",
+          "party": "Democrat",
+          "district": "49",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6873",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1002272607",
+          "committees": [
+            "Ethics Com.",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sc-lower-district-101",
+          "name": "Roger K. Kirby",
+          "party": "Democrat",
+          "district": "101",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6947",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1006818061",
+          "committees": [
+            "Labor, Commerce and Industry"
+          ]
+        },
+        {
+          "id": "sc-lower-district-80",
+          "name": "Kathy D. Landing",
+          "party": "Republican",
+          "district": "80",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6975",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1066477145",
+          "committees": [
+            "Labor, Commerce and Industry"
+          ]
+        },
+        {
+          "id": "sc-lower-district-88",
+          "name": "John T. Lastinger, Jr.",
+          "party": "Republican",
+          "district": "88",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6726",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1066761236",
+          "committees": [
+            "Agriculture, Natural Resources & Environmental Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-30",
+          "name": "M. Brian Lawson",
+          "party": "Republican",
+          "district": "30",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6885",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1067613508",
+          "committees": [
+            "Invitations and Memorial Resolutions Com.",
+            "Labor, Commerce and Industry"
+          ]
+        },
+        {
+          "id": "sc-lower-district-43",
+          "name": "Thomas R. \"Randy\" Ligon",
+          "party": "Republican",
+          "district": "43",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6972",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1087499870",
+          "committees": [
+            "Reg., Admin. Proc., AI and Cybersecurity",
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-37",
+          "name": "Steven Wayne Long",
+          "party": "Republican",
+          "district": "37",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6878",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1120454411",
+          "committees": [
+            "Government Efficiency and Legislative Oversight",
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-60",
+          "name": "Phillip D. Lowe",
+          "party": "Republican",
+          "district": "60",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-2975",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1125568047",
+          "committees": [
+            "Rules",
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-54",
+          "name": "Jason Luck",
+          "party": "Democrat",
+          "district": "54",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6896",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1126420320",
+          "committees": [
+            "Invitations and Memorial Resolutions Com.",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sc-lower-district-89",
+          "name": "Joseph \"Joe\" Madge",
+          "party": "Democrat",
+          "district": "89",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1128693047",
+          "committees": [
+            "Agriculture, Natural Resources & Environmental Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-38",
+          "name": "Josiah Magnuson",
+          "party": "Republican",
+          "district": "38",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6876",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1130965774",
+          "committees": [
+            "Medical, Military, Public and Municipal Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-26",
+          "name": "David Martin",
+          "party": "Republican",
+          "district": "26",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6892",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1157954407",
+          "committees": [
+            "Government Efficiency and Legislative Oversight",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sc-lower-district-13",
+          "name": "John R. McCravy III",
+          "party": "Republican",
+          "district": "13",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6939",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1217045309",
+          "committees": [
+            "Agriculture, Natural Resources & Environmental Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-41",
+          "name": "Annie E. McDaniel",
+          "party": "Democrat",
+          "district": "41",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6789",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1221590763",
+          "committees": [
+            "Government Efficiency and Legislative Oversight",
+            "Labor, Commerce and Industry"
+          ]
+        },
+        {
+          "id": "sc-lower-district-56",
+          "name": "Timothy A. \"Tim\" McGinnis",
+          "party": "Republican",
+          "district": "56",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6935",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1256818031",
+          "committees": [
+            "Education and Public Works"
+          ]
+        },
+        {
+          "id": "sc-lower-district-116",
+          "name": "Clay Middleton",
+          "party": "Democrat",
+          "district": "116",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=0811789675",
+          "committees": [
+            "Medical, Military, Public and Municipal Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-65",
+          "name": "Cody T. Mitchell",
+          "party": "Republican",
+          "district": "65",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6964",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1344033930",
+          "committees": [
+            "Judiciary",
+            "Rules"
+          ]
+        },
+        {
+          "id": "sc-lower-district-21",
+          "name": "Dianne Mitchell",
+          "party": "Republican",
+          "district": "21",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6883",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1344175976",
+          "committees": [
+            "Education and Public Works"
+          ]
+        },
+        {
+          "id": "sc-lower-district-32",
+          "name": "W. Scott Montgomery IV",
+          "party": "Republican",
+          "district": "32",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6790",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1351704384",
+          "committees": [
+            "Government Efficiency and Legislative Oversight",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sc-lower-district-15",
+          "name": "JA Moore",
+          "party": "Democrat",
+          "district": "15",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6890",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1356818019",
+          "committees": [
+            "Labor, Commerce and Industry"
+          ]
+        },
+        {
+          "id": "sc-lower-district-33",
+          "name": "Travis A. Moore",
+          "party": "Republican",
+          "district": "33",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6893",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1365908927",
+          "committees": [
+            "Judiciary",
+            "Rules"
+          ]
+        },
+        {
+          "id": "sc-lower-district-18",
+          "name": "T. Alan Morgan, Jr.",
+          "party": "Republican",
+          "district": "18",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6881",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1374999835",
+          "committees": [
+            "Education and Public Works",
+            "Government Efficiency and Legislative Oversight"
+          ]
+        },
+        {
+          "id": "sc-lower-district-29",
+          "name": "Dennis C. Moss",
+          "party": "Republican",
+          "district": "29",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-3073",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1379545289",
+          "committees": [
+            "Invitations and Memorial Resolutions Com.",
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-44",
+          "name": "Mike M. Neese",
+          "party": "Republican",
+          "district": "44",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6937",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1403977105",
+          "committees": [
+            "Agriculture, Natural Resources & Environmental Affairs",
+            "Reg., Admin. Proc., AI and Cybersecurity"
+          ]
+        },
+        {
+          "id": "sc-lower-district-45",
+          "name": "Brandon Newton",
+          "party": "Republican",
+          "district": "45",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6874",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1418607785",
+          "committees": [
+            "Rules",
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-120",
+          "name": "Wm. J. Newton",
+          "party": "Republican",
+          "district": "120",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-3120",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1418749830",
+          "committees": [
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sc-lower-district-98",
+          "name": "Sonja Ogletree-Satani",
+          "party": "Democrat",
+          "district": "98",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1427272557",
+          "committees": [
+            "Agriculture, Natural Resources & Environmental Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-84",
+          "name": "Melissa Lackey Oremus",
+          "party": "Republican",
+          "district": "84",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6917",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1432386192",
+          "committees": [
+            "Government Efficiency and Legislative Oversight",
+            "Labor, Commerce and Industry"
+          ]
+        },
+        {
+          "id": "sc-lower-district-117",
+          "name": "Jordan S. Pace",
+          "party": "Republican",
+          "district": "117",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6879",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1433984204",
+          "committees": [
+            "Medical, Military, Public and Municipal Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-86",
+          "name": "Tommy Paradise",
+          "party": "Republican",
+          "district": "86",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1443696560",
+          "committees": [
+            "Interstate Cooperation",
+            "Interstate Cooperation Com.",
+            "Medical, Military, Public and Municipal Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-47",
+          "name": "Thomas E. \"Tommy\" Pope",
+          "party": "Republican",
+          "district": "47",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-2701",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1484090731",
+          "committees": [
+            "Operations and Management"
+          ]
+        },
+        {
+          "id": "sc-lower-district-70",
+          "name": "Robert T. Reese",
+          "party": "Democrat",
+          "district": "70",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-4473",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1527840726",
+          "committees": [
+            "Agriculture, Natural Resources & Environmental Affairs",
+            "Operations and Management"
+          ]
+        },
+        {
+          "id": "sc-lower-district-97",
+          "name": "Robby Robbins",
+          "party": "Republican",
+          "district": "97",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6973",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1565340722",
+          "committees": [
+            "Ethics Com.",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sc-lower-district-72",
+          "name": "Seth Rose",
+          "party": "Democrat",
+          "district": "72",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6971",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1584090719",
+          "committees": [
+            "Judiciary",
+            "Reg., Admin. Proc., AI and Cybersecurity"
+          ]
+        },
+        {
+          "id": "sc-lower-district-74",
+          "name": "J. Todd Rutherford",
+          "party": "Democrat",
+          "district": "74",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-9441",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1614772534",
+          "committees": [
+            "Ethics Com.",
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-9",
+          "name": "Richard Blake Sanders",
+          "party": "Republican",
+          "district": "9",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6889",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1624999805",
+          "committees": [
+            "Government Efficiency and Legislative Oversight",
+            "Medical, Military, Public and Municipal Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-61",
+          "name": "Carla M. Schuessler",
+          "party": "Republican",
+          "district": "61",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6926",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1635227077",
+          "committees": [
+            "Government Efficiency and Legislative Oversight",
+            "Labor, Commerce and Industry"
+          ]
+        },
+        {
+          "id": "sc-lower-district-50",
+          "name": "Keishan M. Scott",
+          "party": "Democrat",
+          "district": "50",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6958",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1645738439",
+          "committees": [
+            "Government Efficiency and Legislative Oversight",
+            "Medical, Military, Public and Municipal Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-46",
+          "name": "Heath Sessions",
+          "party": "Republican",
+          "district": "46",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6780",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1649715712",
+          "committees": [
+            "Medical, Military, Public and Municipal Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-14",
+          "name": "Richard L. \"Rick\" Shealy",
+          "party": "Republican",
+          "district": "14",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1680113435",
+          "committees": [
+            "Agriculture, Natural Resources & Environmental Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-67",
+          "name": "G. Murrell Smith, Jr.",
+          "party": "Republican",
+          "district": "67",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-3125",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1703408887",
+          "committees": [
+            "Operations and Management"
+          ]
+        },
+        {
+          "id": "sc-lower-district-109",
+          "name": "Tiffany R. Spann-Wilder",
+          "party": "Democrat",
+          "district": "109",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6721",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1742897519",
+          "committees": [
+            "Judiciary",
+            "Operations and Management"
+          ]
+        },
+        {
+          "id": "sc-lower-district-119",
+          "name": "Leonidas E. \"Leon\" Stavrinakis",
+          "party": "Democrat",
+          "district": "119",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-3039",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1747727063",
+          "committees": [
+            "Ethics Com.",
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-52",
+          "name": "Malcolm Taylor",
+          "party": "Democrat",
+          "district": "52",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1811647510",
+          "committees": [
+            "Education and Public Works"
+          ]
+        },
+        {
+          "id": "sc-lower-district-115",
+          "name": "Nick Uricchio",
+          "party": "Democrat",
+          "district": "115",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1856817960",
+          "committees": [
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sc-lower-district-27",
+          "name": "David Vaughan",
+          "party": "Republican",
+          "district": "27",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6779",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1865908867",
+          "committees": [
+            "Labor, Commerce and Industry",
+            "Reg., Admin. Proc., AI and Cybersecurity"
+          ]
+        },
+        {
+          "id": "sc-lower-district-92",
+          "name": "Byron D. Walters",
+          "party": "Democrat",
+          "district": "92",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1893181592",
+          "committees": [
+            "Medical, Military, Public and Municipal Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-113",
+          "name": "Courtney S. Waters",
+          "party": "Democrat",
+          "district": "113",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6716",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1896590682",
+          "committees": [
+            "Education and Public Works",
+            "Government Efficiency and Legislative Oversight"
+          ]
+        },
+        {
+          "id": "sc-lower-district-51",
+          "name": "J. David Weeks",
+          "party": "Democrat",
+          "district": "51",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-3102",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1898863409",
+          "committees": [
+            "Ethics Com.",
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-40",
+          "name": "Joseph S. \"Joe\" White",
+          "party": "Republican",
+          "district": "40",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6951",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1912499771",
+          "committees": [
+            "Medical, Military, Public and Municipal Affairs"
+          ]
+        },
+        {
+          "id": "sc-lower-district-1",
+          "name": "William R. \"Bill\" Whitmire",
+          "party": "Republican",
+          "district": "1",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-3068",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1914204316",
+          "committees": [
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-22",
+          "name": "Paul B. Wickensimer",
+          "party": "Republican",
+          "district": "22",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6877",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1914630453",
+          "committees": [
+            "Judiciary",
+            "Operations and Management"
+          ]
+        },
+        {
+          "id": "sc-lower-district-122",
+          "name": "Korey L. Williams",
+          "party": "Democrat",
+          "district": "122",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1940340676",
+          "committees": [
+            "Education and Public Works"
+          ]
+        },
+        {
+          "id": "sc-lower-district-62",
+          "name": "Robert Q. Williams",
+          "party": "Democrat",
+          "district": "62",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 734-3142",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1942045222",
+          "committees": [
+            "Government Efficiency and Legislative Oversight",
+            "Labor, Commerce and Industry"
+          ]
+        },
+        {
+          "id": "sc-lower-district-16",
+          "name": "Mark N. Willis",
+          "party": "Republican",
+          "district": "16",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6882",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1942613404",
+          "committees": [
+            "Interstate Cooperation",
+            "Interstate Cooperation Com.",
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-69",
+          "name": "Chris Wooten",
+          "party": "Republican",
+          "district": "69",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6897",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1978408854",
+          "committees": [
+            "Government Efficiency and Legislative Oversight",
+            "Ways and Means"
+          ]
+        },
+        {
+          "id": "sc-lower-district-53",
+          "name": "Richard L. \"Richie\" Yow",
+          "party": "Republican",
+          "district": "53",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": "(803) 212-6949",
+          "profile_url": "https://www.scstatehouse.gov/member.php?code=1998863577",
+          "committees": [
+            "Invitations and Memorial Resolutions Com.",
+            "Ways and Means"
+          ]
+        }
+      ]
+    }
+  },
+  "committees": [
+    {
+      "id": "sc-upper-agriculture-and-natural-resources",
+      "name": "Agriculture and Natural Resources",
+      "chamber": "upper",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/senateagri.php",
+      "chair": "Stephen L. Goldfinch",
+      "vice_chair": null,
+      "members": [
+        "Stephen L. Goldfinch",
+        "Daniel B. \"Danny\" Verdin III",
+        "Kent M. Williams",
+        "Michael Johnson",
+        "Josh Kimbrell",
+        "Thomas D. \"Tom\" Corbin",
+        "Michael W. Gambrell",
+        "Tom R. Young, Jr.",
+        "JD Chaplin",
+        "Jason Elliott",
+        "Jeffrey R. Graham",
+        "Russell L. Ott",
+        "Everett Stubbs",
+        "Ed Sutton",
+        "Jeff Zell",
+        "Lee Bright"
+      ]
+    },
+    {
+      "id": "sc-upper-banking-and-insurance",
+      "name": "Banking and Insurance",
+      "chamber": "upper",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/senatebanking.php",
+      "chair": "Ronnie W. Cromer",
+      "vice_chair": null,
+      "members": [
+        "Ronnie W. Cromer",
+        "Darrell Jackson",
+        "Luke A. Rankin",
+        "Thomas C. Alexander",
+        "Tom C. \"Tom\" Davis",
+        "Sean M. Bennett",
+        "Kent M. Williams",
+        "Brad Hutto",
+        "Ross Turner",
+        "Michael W. Gambrell",
+        "Billy Garrett",
+        "Karl B. Allen",
+        "Mike Reichenbach",
+        "Allen Blackmon",
+        "Carlisle Kennedy",
+        "Matthew W. \"Matt\" Leber",
+        "Lee Bright"
+      ]
+    },
+    {
+      "id": "sc-upper-corrections-and-penology",
+      "name": "Corrections and Penology",
+      "chamber": "upper",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/senatecorrections.php",
+      "chair": "Shane R. Martin",
+      "vice_chair": null,
+      "members": [
+        "Shane R. Martin",
+        "Karl B. Allen",
+        "Ross Turner",
+        "Rex F. Rice",
+        "Greg Hembree",
+        "Brian Adams",
+        "Tameika Isaac Devine",
+        "George E. \"Chip\" Campsen III",
+        "A. Shane Massey",
+        "Tom C. \"Tom\" Davis",
+        "Sean M. Bennett",
+        "Tom Fernandez",
+        "Matthew W. \"Matt\" Leber",
+        "Ed Sutton",
+        "Overture Walker"
+      ]
+    },
+    {
+      "id": "sc-upper-education",
+      "name": "Education",
+      "chamber": "upper",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/senateeducation.php",
+      "chair": "Greg Hembree",
+      "vice_chair": null,
+      "members": [
+        "Greg Hembree",
+        "Luke A. Rankin",
+        "Harvey S. Peeler, Jr.",
+        "Darrell Jackson",
+        "Lawrence K. \"Larry\" Grooms",
+        "Brad Hutto",
+        "Tom R. Young, Jr.",
+        "Ross Turner",
+        "Rex F. Rice",
+        "A. Shane Massey",
+        "Richard J. Cash",
+        "Karl B. Allen",
+        "Ronnie A. Sabb",
+        "Michael Johnson",
+        "Jason Elliott",
+        "Tom Fernandez",
+        "Everett Stubbs"
+      ]
+    },
+    {
+      "id": "sc-upper-ethics",
+      "name": "Ethics",
+      "chamber": "upper",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/senateethics.php",
+      "chair": "Sean M. Bennett",
+      "vice_chair": null,
+      "members": [
+        "Sean M. Bennett",
+        "Harvey S. Peeler, Jr.",
+        "Brad Hutto",
+        "Luke A. Rankin",
+        "Darrell Jackson",
+        "Thomas C. Alexander",
+        "Kent M. Williams",
+        "Lawrence K. \"Larry\" Grooms",
+        "Ronnie A. Sabb",
+        "Margie Bright Matthews"
+      ]
+    },
+    {
+      "id": "sc-upper-family-and-veterans-services",
+      "name": "Family and Veterans' Services",
+      "chamber": "upper",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/senatefvs.php",
+      "chair": "Tom R. Young, Jr.",
+      "vice_chair": null,
+      "members": [
+        "Tom R. Young, Jr.",
+        "Michael W. Gambrell",
+        "Richard J. Cash",
+        "Brian Adams",
+        "Josh Kimbrell",
+        "Mike Reichenbach",
+        "Deon T. Tedder",
+        "Tameika Isaac Devine",
+        "JD Chaplin",
+        "Jason Elliott",
+        "Tom Fernandez",
+        "Jeffrey R. Graham",
+        "Russell L. Ott",
+        "Everett Stubbs",
+        "Jeff Zell",
+        "Lee Bright"
+      ]
+    },
+    {
+      "id": "sc-upper-finance",
+      "name": "Finance",
+      "chamber": "upper",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/senatefinance.php",
+      "chair": "Harvey S. Peeler, Jr.",
+      "vice_chair": null,
+      "members": [
+        "Harvey S. Peeler, Jr.",
+        "Thomas C. Alexander",
+        "Lawrence K. \"Larry\" Grooms",
+        "Daniel B. \"Danny\" Verdin III",
+        "Ronnie W. Cromer",
+        "Darrell Jackson",
+        "Kent M. Williams",
+        "Tom C. \"Tom\" Davis",
+        "Shane R. Martin",
+        "Karl B. Allen",
+        "Sean M. Bennett",
+        "Thomas D. \"Tom\" Corbin",
+        "Greg Hembree",
+        "Ross Turner",
+        "Michael W. Gambrell",
+        "Stephen L. Goldfinch",
+        "Tom R. Young, Jr.",
+        "Margie Bright Matthews",
+        "Brad Hutto",
+        "Ronnie A. Sabb",
+        "Rex F. Rice",
+        "Billy Garrett"
+      ]
+    },
+    {
+      "id": "sc-upper-fish-game-and-forestry",
+      "name": "Fish, Game and Forestry",
+      "chamber": "upper",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/senatefish.php",
+      "chair": "George E. \"Chip\" Campsen III",
+      "vice_chair": null,
+      "members": [
+        "George E. \"Chip\" Campsen III",
+        "Ronnie W. Cromer",
+        "Kent M. Williams",
+        "Tom R. Young, Jr.",
+        "Stephen L. Goldfinch",
+        "Brian Adams",
+        "Ross Turner",
+        "Billy Garrett",
+        "Allen Blackmon",
+        "JD Chaplin",
+        "Jeffrey R. Graham",
+        "Carlisle Kennedy",
+        "Russell L. Ott",
+        "Everett Stubbs",
+        "Ed Sutton",
+        "Jeff Zell",
+        "Lee Bright"
+      ]
+    },
+    {
+      "id": "sc-upper-interstate-cooperation",
+      "name": "Interstate Cooperation",
+      "chamber": "upper",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/interstatecooperation.php",
+      "chair": "Mark N. Willis",
+      "vice_chair": "John Gregory \"Jay\" Kilmartin",
+      "members": [
+        "Mark N. Willis",
+        "John Gregory \"Jay\" Kilmartin",
+        "Tommy Paradise",
+        "Jarrod K. Brooks",
+        "Michele Demery",
+        "Thomas C. Alexander",
+        "Harvey S. Peeler, Jr.",
+        "Darrell Jackson",
+        "Brad Hutto",
+        "Luke A. Rankin"
+      ]
+    },
+    {
+      "id": "sc-upper-judiciary",
+      "name": "Judiciary",
+      "chamber": "upper",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/senatejudiciary.php",
+      "chair": "Luke A. Rankin",
+      "vice_chair": null,
+      "members": [
+        "Luke A. Rankin",
+        "George E. \"Chip\" Campsen III",
+        "A. Shane Massey",
+        "Richard J. Cash",
+        "Brian Adams",
+        "Michael Johnson",
+        "Josh Kimbrell",
+        "Mike Reichenbach",
+        "Deon T. Tedder",
+        "Tameika Isaac Devine",
+        "Allen Blackmon",
+        "JD Chaplin",
+        "Jason Elliott",
+        "Tom Fernandez",
+        "Jeffrey R. Graham",
+        "Carlisle Kennedy",
+        "Matthew W. \"Matt\" Leber",
+        "Russell L. Ott",
+        "Everett Stubbs",
+        "Ed Sutton",
+        "Overture Walker",
+        "Jeff Zell",
+        "Lee Bright"
+      ]
+    },
+    {
+      "id": "sc-upper-labor-commerce-and-industry",
+      "name": "Labor, Commerce and Industry",
+      "chamber": "upper",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/senatelci.php",
+      "chair": "Tom C. \"Tom\" Davis",
+      "vice_chair": null,
+      "members": [
+        "Tom C. \"Tom\" Davis",
+        "Thomas C. Alexander",
+        "Kent M. Williams",
+        "A. Shane Massey",
+        "Sean M. Bennett",
+        "Thomas D. \"Tom\" Corbin",
+        "Karl B. Allen",
+        "Rex F. Rice",
+        "Margie Bright Matthews",
+        "Billy Garrett",
+        "Michael Johnson",
+        "Josh Kimbrell",
+        "Mike Reichenbach",
+        "Deon T. Tedder",
+        "Carlisle Kennedy",
+        "Matthew W. \"Matt\" Leber"
+      ]
+    },
+    {
+      "id": "sc-upper-legislative-oversight",
+      "name": "Legislative Oversight",
+      "chamber": "upper",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/senateloc.php",
+      "chair": "Thomas C. Alexander",
+      "vice_chair": null,
+      "members": [
+        "Thomas C. Alexander",
+        "Darrell Jackson",
+        "Brad Hutto",
+        "George E. \"Chip\" Campsen III",
+        "Kent M. Williams",
+        "A. Shane Massey",
+        "Tom C. \"Tom\" Davis",
+        "Tom R. Young, Jr.",
+        "Karl B. Allen",
+        "Harvey S. Peeler, Jr.",
+        "Ronnie A. Sabb",
+        "Margie Bright Matthews"
+      ]
+    },
+    {
+      "id": "sc-upper-medical-affairs",
+      "name": "Medical Affairs",
+      "chamber": "upper",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/senatemedical.php",
+      "chair": "Daniel B. \"Danny\" Verdin III",
+      "vice_chair": null,
+      "members": [
+        "Daniel B. \"Danny\" Verdin III",
+        "Harvey S. Peeler, Jr.",
+        "Brad Hutto",
+        "Shane R. Martin",
+        "Thomas C. Alexander",
+        "Tom C. \"Tom\" Davis",
+        "Thomas D. \"Tom\" Corbin",
+        "Margie Bright Matthews",
+        "Michael W. Gambrell",
+        "Richard J. Cash",
+        "Billy Garrett",
+        "Ronnie A. Sabb",
+        "Deon T. Tedder",
+        "Josh Kimbrell",
+        "Tom Fernandez",
+        "Matthew W. \"Matt\" Leber",
+        "Jeff Zell"
+      ]
+    },
+    {
+      "id": "sc-upper-rules",
+      "name": "Rules",
+      "chamber": "upper",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/senaterules.php",
+      "chair": "A. Shane Massey",
+      "vice_chair": null,
+      "members": [
+        "A. Shane Massey",
+        "Ronnie W. Cromer",
+        "Shane R. Martin",
+        "George E. \"Chip\" Campsen III",
+        "Thomas D. \"Tom\" Corbin",
+        "Ronnie A. Sabb",
+        "Lawrence K. \"Larry\" Grooms",
+        "Greg Hembree",
+        "Stephen L. Goldfinch",
+        "Michael Johnson",
+        "Karl B. Allen",
+        "Richard J. Cash",
+        "Allen Blackmon",
+        "Jason Elliott",
+        "Carlisle Kennedy",
+        "Russell L. Ott",
+        "Overture Walker"
+      ]
+    },
+    {
+      "id": "sc-upper-transportation",
+      "name": "Transportation",
+      "chamber": "upper",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/senatetransportation.php",
+      "chair": "Lawrence K. \"Larry\" Grooms",
+      "vice_chair": null,
+      "members": [
+        "Lawrence K. \"Larry\" Grooms",
+        "Luke A. Rankin",
+        "Daniel B. \"Danny\" Verdin III",
+        "George E. \"Chip\" Campsen III",
+        "Harvey S. Peeler, Jr.",
+        "Sean M. Bennett",
+        "Greg Hembree",
+        "Margie Bright Matthews",
+        "Rex F. Rice",
+        "Brian Adams",
+        "Mike Reichenbach",
+        "Tameika Isaac Devine",
+        "Allen Blackmon",
+        "JD Chaplin",
+        "Ed Sutton",
+        "Overture Walker"
+      ]
+    },
+    {
+      "id": "sc-lower-agriculture-natural-resources-environmental-affairs",
+      "name": "Agriculture, Natural Resources & Environmental Affairs",
+      "chamber": "lower",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/HouseAgriculture",
+      "chair": "William M. \"Bill\" Hixon",
+      "vice_chair": "Patrick B. Haddon",
+      "members": [
+        "William M. \"Bill\" Hixon",
+        "Patrick B. Haddon",
+        "Cally R. \"Cal\" Forrest, Jr.",
+        "Sidney M. \"Montez\" Aiken",
+        "Heather Bauer",
+        "James Mikell \"Mike\" Burns",
+        "William M. \"Bill\" Chumley",
+        "April Cromer",
+        "Shannon N. DeLoach",
+        "Stephen D. Frank",
+        "Charles V. Hartz",
+        "John T. Lastinger, Jr.",
+        "Joseph \"Joe\" Madge",
+        "John R. McCravy III",
+        "Mike M. Neese",
+        "Sonja Ogletree-Satani",
+        "Robert T. Reese",
+        "Richard L. \"Rick\" Shealy"
+      ]
+    },
+    {
+      "id": "sc-lower-education-and-public-works",
+      "name": "Education and Public Works",
+      "chamber": "lower",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/HouseEducation",
+      "chair": "Shannon S. Erickson",
+      "vice_chair": "Jeff Bradley",
+      "members": [
+        "Shannon S. Erickson",
+        "Jeff Bradley",
+        "Terry Alexander",
+        "Phillip Bowers",
+        "Clay C. Counts",
+        "Michele Demery",
+        "Adam L. Duncan",
+        "Hamilton R. Grant",
+        "Heather Hart",
+        "Thomas F. \"Tom\" Hartnett, Jr.",
+        "William C. \"Chris\" Huff",
+        "John Gregory \"Jay\" Kilmartin",
+        "Timothy A. \"Tim\" McGinnis",
+        "Dianne Mitchell",
+        "T. Alan Morgan, Jr.",
+        "Malcolm Taylor",
+        "Courtney S. Waters",
+        "Korey L. Williams"
+      ]
+    },
+    {
+      "id": "sc-lower-ethics-com",
+      "name": "Ethics Com.",
+      "chamber": "lower",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/HouseEthicsCommittee",
+      "chair": "Wallace H. \"Jay\" Jordan, Jr.",
+      "vice_chair": "J. David Weeks",
+      "members": [
+        "Wallace H. \"Jay\" Jordan, Jr.",
+        "J. David Weeks",
+        "Beth E. Bernstein",
+        "Thomas Duval \"Val\" Guest, Jr.",
+        "Paula Rawl Calhoon",
+        "Robby Robbins",
+        "Neal A. Collins",
+        "John C. King",
+        "J. Todd Rutherford",
+        "Leonidas E. \"Leon\" Stavrinakis"
+      ]
+    },
+    {
+      "id": "sc-lower-government-efficiency-and-legislative-oversight",
+      "name": "Government Efficiency and Legislative Oversight",
+      "chamber": "lower",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/HouseLegislativeOversightCommittee",
+      "chair": "Jeffrey E. \"Jeff\" Johnson",
+      "vice_chair": "Chris Wooten",
+      "members": [
+        "Jeffrey E. \"Jeff\" Johnson",
+        "Chris Wooten",
+        "Gary S. Brewer, Jr.",
+        "Nathan Ballentine",
+        "Leon D. \"Doug\" Gilliam",
+        "Chandra E. Dillard",
+        "Jerry N. Govan, Jr.",
+        "Charles V. Hartz",
+        "Steven Wayne Long",
+        "David Martin",
+        "William H. Bailey",
+        "Annie E. McDaniel",
+        "W. Scott Montgomery IV",
+        "T. Alan Morgan, Jr.",
+        "Richard Blake Sanders",
+        "Melissa Lackey Oremus",
+        "Carla M. Schuessler",
+        "Keishan M. Scott",
+        "Courtney S. Waters",
+        "Robert Q. Williams"
+      ]
+    },
+    {
+      "id": "sc-lower-interstate-cooperation-com",
+      "name": "Interstate Cooperation Com.",
+      "chamber": "lower",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/interstatecooperation.php",
+      "chair": "Mark N. Willis",
+      "vice_chair": "John Gregory \"Jay\" Kilmartin",
+      "members": [
+        "Mark N. Willis",
+        "John Gregory \"Jay\" Kilmartin",
+        "Tommy Paradise",
+        "Jarrod K. Brooks",
+        "Michele Demery",
+        "Thomas C. Alexander",
+        "Harvey S. Peeler, Jr.",
+        "Darrell Jackson",
+        "Brad Hutto",
+        "Luke A. Rankin"
+      ]
+    },
+    {
+      "id": "sc-lower-invitations-and-memorial-resolutions-com",
+      "name": "Invitations and Memorial Resolutions Com.",
+      "chamber": "lower",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/HouseInvitations",
+      "chair": "Dennis C. Moss",
+      "vice_chair": "Richard L. \"Richie\" Yow",
+      "members": [
+        "Dennis C. Moss",
+        "Richard L. \"Richie\" Yow",
+        "M. Brian Lawson",
+        "Jason Luck",
+        "Thomas F. \"Tom\" Hartnett, Jr."
+      ]
+    },
+    {
+      "id": "sc-lower-judiciary",
+      "name": "Judiciary",
+      "chamber": "lower",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/HouseJudiciaryCommittee",
+      "chair": "Wm. J. Newton",
+      "vice_chair": "Wallace H. \"Jay\" Jordan, Jr.",
+      "members": [
+        "Wm. J. Newton",
+        "Wallace H. \"Jay\" Jordan, Jr.",
+        "William H. Bailey",
+        "Justin T. Bamberg",
+        "Beth E. Bernstein",
+        "T. Case Brittain, Jr.",
+        "Paula Rawl Calhoon",
+        "Kambrell H. Garvin",
+        "Thomas Lee Gilreath",
+        "Jerry N. Govan, Jr.",
+        "Thomas Duval \"Val\" Guest, Jr.",
+        "Christopher R. \"Chris\" Hart",
+        "Rosalyn D. Henderson-Myers Ph.D.",
+        "Jeffrey E. \"Jeff\" Johnson",
+        "John C. King",
+        "Jason Luck",
+        "David Martin",
+        "Cody T. Mitchell",
+        "W. Scott Montgomery IV",
+        "Travis A. Moore",
+        "Robby Robbins",
+        "Seth Rose",
+        "Tiffany R. Spann-Wilder",
+        "Nick Uricchio",
+        "Paul B. Wickensimer"
+      ]
+    },
+    {
+      "id": "sc-lower-labor-commerce-and-industry",
+      "name": "Labor, Commerce and Industry",
+      "chamber": "lower",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/HouseLCI",
+      "chair": "William G. \"Bill\" Herbkersman",
+      "vice_chair": "Gil Gatch",
+      "members": [
+        "William G. \"Bill\" Herbkersman",
+        "Gil Gatch",
+        "Carl L. Anderson",
+        "Thomas E. Beach",
+        "Gary S. Brewer, Jr.",
+        "Donald G. \"Don\" Chapman",
+        "Craig A. Gagnon",
+        "Brandon E. Guffey",
+        "Wendell K. Jones",
+        "Roger K. Kirby",
+        "Kathy D. Landing",
+        "M. Brian Lawson",
+        "Annie E. McDaniel",
+        "JA Moore",
+        "Melissa Lackey Oremus",
+        "Carla M. Schuessler",
+        "David Vaughan",
+        "Robert Q. Williams"
+      ]
+    },
+    {
+      "id": "sc-lower-medical-military-public-and-municipal-affairs",
+      "name": "Medical, Military, Public and Municipal Affairs",
+      "chamber": "lower",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/House3MCommittee",
+      "chair": "Sylleste H. Davis",
+      "vice_chair": "Heath Sessions",
+      "members": [
+        "Sylleste H. Davis",
+        "Heath Sessions",
+        "Jarrod K. Brooks",
+        "Jumelle T Brooks",
+        "Sarita L. Edgerton",
+        "Cynthia O. Ford",
+        "Leon D. \"Doug\" Gilliam",
+        "Wendell G. Gilliard",
+        "Hunter N. Hackett",
+        "Robert J. \"Rob\" Harris",
+        "Josiah Magnuson",
+        "Clay Middleton",
+        "Jordan S. Pace",
+        "Tommy Paradise",
+        "Richard Blake Sanders",
+        "Keishan M. Scott",
+        "Byron D. Walters",
+        "Joseph S. \"Joe\" White"
+      ]
+    },
+    {
+      "id": "sc-lower-operations-and-management",
+      "name": "Operations and Management",
+      "chamber": "lower",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/HouseO&MCommittee",
+      "chair": "Patrick B. Haddon",
+      "vice_chair": "Heather Bauer",
+      "members": [
+        "Patrick B. Haddon",
+        "Heather Bauer",
+        "Donald G. \"Don\" Chapman",
+        "Hamilton R. Grant",
+        "Robert T. Reese",
+        "Clay C. Counts",
+        "Tiffany R. Spann-Wilder",
+        "Paul B. Wickensimer",
+        "G. Murrell Smith, Jr.",
+        "Thomas E. \"Tommy\" Pope"
+      ]
+    },
+    {
+      "id": "sc-lower-reg-admin-proc-ai-and-cybersecurity",
+      "name": "Reg., Admin. Proc., AI and Cybersecurity",
+      "chamber": "lower",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/HouseRegulationsAndAdministrativeProceduresCommittee",
+      "chair": "Jeff Bradley",
+      "vice_chair": "Carl L. Anderson",
+      "members": [
+        "Jeff Bradley",
+        "Carl L. Anderson",
+        "Wendell G. Gilliard",
+        "Terry Alexander",
+        "Phillip Bowers",
+        "Joseph M. \"Joe\" Bustos",
+        "April Cromer",
+        "Hunter N. Hackett",
+        "Christopher R. \"Chris\" Hart",
+        "Mike M. Neese",
+        "Thomas R. \"Randy\" Ligon",
+        "Seth Rose",
+        "David Vaughan"
+      ]
+    },
+    {
+      "id": "sc-lower-rules",
+      "name": "Rules",
+      "chamber": "lower",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/HouseRules",
+      "chair": "Phillip D. Lowe",
+      "vice_chair": "T. Case Brittain, Jr.",
+      "members": [
+        "Phillip D. Lowe",
+        "T. Case Brittain, Jr.",
+        "Cody T. Mitchell",
+        "William \"Bill\" Clyburn",
+        "Adam L. Duncan",
+        "Cally R. \"Cal\" Forrest, Jr.",
+        "Craig A. Gagnon",
+        "Gil Gatch",
+        "Kevin Hardee",
+        "Jackie E. \"Coach\" Hayes",
+        "Lee Hewitt",
+        "William C. \"Chris\" Huff",
+        "Wendell K. Jones",
+        "Travis A. Moore",
+        "Brandon Newton"
+      ]
+    },
+    {
+      "id": "sc-lower-ways-and-means",
+      "name": "Ways and Means",
+      "chamber": "lower",
+      "source_url": "https://www.scstatehouse.gov/CommitteeInfo/HouseWaysandMeans",
+      "chair": "Bruce W. Bannister",
+      "vice_chair": "Gilda Cobb-Hunter",
+      "members": [
+        "Bruce W. Bannister",
+        "Gilda Cobb-Hunter",
+        "William R. \"Bill\" Whitmire",
+        "Nathan Ballentine",
+        "Joseph M. \"Joe\" Bustos",
+        "William \"Bill\" Clyburn",
+        "Neal A. Collins",
+        "Heather Ammons Crawford",
+        "Chandra E. Dillard",
+        "Kevin Hardee",
+        "Jackie E. \"Coach\" Hayes",
+        "Lee Hewitt",
+        "Lonnie Hosey",
+        "Leon Howard",
+        "Thomas R. \"Randy\" Ligon",
+        "Steven Wayne Long",
+        "Phillip D. Lowe",
+        "Dennis C. Moss",
+        "Brandon Newton",
+        "J. Todd Rutherford",
+        "Leonidas E. \"Leon\" Stavrinakis",
+        "J. David Weeks",
+        "Mark N. Willis",
+        "Chris Wooten",
+        "Richard L. \"Richie\" Yow"
+      ]
+    }
+  ]
+}

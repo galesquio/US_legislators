@@ -208,6 +208,26 @@ Known nuances:
   leadership HTML page.
 - Member email/phone are not in the API and are left empty.
 
+## South Carolina data notes
+
+South Carolina's data is on `www.scstatehouse.gov` (classic PHP pages).
+
+| Data | Source |
+|------|--------|
+| Members (46 S + 124 H) | `member.php?chamber=S` / `chamber=H` |
+| Committees (15 S + 13 H) | `committee.php?chamber=…` + each `/CommitteeInfo/…` page |
+
+Known nuances:
+
+- Members are matched to committee membership by a stable `code` query param
+  (the member list pads it to 10 digits, committee pages do not — the scraper
+  normalizes it).
+- South Carolina committees have a "Chairman" (and some House committees have
+  "1st V.C." / "2nd V.C."); the first vice chair is recorded as `vice_chair`.
+- Leadership (President, Speaker, etc.) is on a separate "Officers" page and is
+  not captured; roles are left as "Member".
+- Email is not published on the member list (phone and office address are).
+
 ## Automation
 
 `scrape.yml` runs weekly on Sundays (06:00 UTC) and daily during the

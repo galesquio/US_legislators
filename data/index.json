@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:22:31Z",
+  "generated_at": "2026-12-18T14:38:24Z",
   "states": [
     {
       "state": "AR",
@@ -64,6 +64,19 @@
         "upper": "https://oksenate.gov/senators",
         "lower": "https://www.okhouse.gov/representatives",
         "committees": "https://www.okhouse.gov/committees"
+      }
+    },
+    {
+      "state": "SC",
+      "state_name": "South Carolina",
+      "upper_count": 46,
+      "lower_count": 124,
+      "committee_count": 28,
+      "last_scraped": "2026-12-18T14:38:24Z",
+      "source_urls": {
+        "upper": "https://www.scstatehouse.gov/member.php?chamber=S",
+        "lower": "https://www.scstatehouse.gov/member.php?chamber=H",
+        "committees": "https://www.scstatehouse.gov/CommitteeInfo/senateagri.php"
       }
     }
   ]
