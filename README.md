@@ -189,6 +189,25 @@ Known nuances:
 - Member email/phone are not on the list pages and are left empty.
 - A handful of members have no committee assignment (transition period).
 
+## North Dakota data notes
+
+North Dakota publishes a clean, no-auth JSON API (linked from the site footer
+under "API Documentation"). No HTML scraping or Playwright is required.
+
+| Data | Source |
+|------|--------|
+| Members (141) | `api/assembly/70-2027/data/members.json` |
+| Committees (76) | `api/assembly/70-2027/data/committees.json` |
+| Leadership roles | `assembly/70-2027/regular/members/leadership` (HTML) |
+
+Known nuances:
+
+- Only Standing (25) and Procedural (12) committees are collected; the 39
+  "Interim" study committees (between-session) are excluded.
+- Leadership roles are not in the members API, so they are read from the
+  leadership HTML page.
+- Member email/phone are not in the API and are left empty.
+
 ## Automation
 
 `scrape.yml` runs weekly on Sundays (06:00 UTC) and daily during the

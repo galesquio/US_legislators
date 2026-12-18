@@ -1,0 +1,2875 @@
+{
+  "state": "ND",
+  "state_name": "North Dakota",
+  "last_scraped": "2026-12-18T14:22:31Z",
+  "session": "70th Legislative Assembly (2027 Regular Session)",
+  "chambers": {
+    "upper": {
+      "name": "Senate",
+      "source_url": "https://ndlegis.gov/api/assembly/70-2027/data/members.json",
+      "expected_count": 47,
+      "members": [
+        {
+          "id": "nd-upper-district-43",
+          "name": "Mary Adams",
+          "party": "Democrat",
+          "district": "43",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/mary-adams",
+          "committees": [
+            "Agriculture and Veterans Affairs",
+            "Employment",
+            "Industry and Business"
+          ]
+        },
+        {
+          "id": "nd-upper-district-7",
+          "name": "Michelle Axtman",
+          "party": "Republican",
+          "district": "7",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/michelle-axtman",
+          "committees": [
+            "Arrangements for Senate Committee Rooms",
+            "Education",
+            "Employment",
+            "State and Local Government"
+          ]
+        },
+        {
+          "id": "nd-upper-district-23",
+          "name": "Todd Beard",
+          "party": "Republican",
+          "district": "23",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/todd-beard",
+          "committees": [
+            "Correction and Revision of the Journal",
+            "Education",
+            "Energy and Natural Resources"
+          ]
+        },
+        {
+          "id": "nd-upper-district-1",
+          "name": "Brad Bekkedahl",
+          "party": "Republican",
+          "district": "1",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/brad-bekkedahl",
+          "committees": [
+            "Appropriations",
+            "Rules"
+          ]
+        },
+        {
+          "id": "nd-upper-district-33",
+          "name": "Keith Boehm",
+          "party": "Republican",
+          "district": "33",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/keith-boehm",
+          "committees": [
+            "Energy and Natural Resources",
+            "Industry and Business"
+          ]
+        },
+        {
+          "id": "nd-upper-district-10",
+          "name": "Ryan Braunberger",
+          "party": "Democrat",
+          "district": "10",
+          "chamber": "upper",
+          "role": "Assistant Minority Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/ryan-braunberger",
+          "committees": [
+            "Committees",
+            "Judiciary",
+            "State and Local Government"
+          ]
+        },
+        {
+          "id": "nd-upper-district-40",
+          "name": "Jose Castaneda",
+          "party": "Republican",
+          "district": "40",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/jose-castaneda",
+          "committees": [
+            "Appropriations",
+            "Committees"
+          ]
+        },
+        {
+          "id": "nd-upper-district-35",
+          "name": "Sean Cleary",
+          "party": "Republican",
+          "district": "35",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/sean-cleary",
+          "committees": [
+            "Appropriations",
+            "Correction and Revision of the Journal"
+          ]
+        },
+        {
+          "id": "nd-upper-district-16",
+          "name": "David Clemens",
+          "party": "Republican",
+          "district": "16",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/david-a-clemens",
+          "committees": [
+            "Human Services",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "nd-upper-district-12",
+          "name": "Cole Conley",
+          "party": "Republican",
+          "district": "12",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/cole-conley",
+          "committees": [
+            "Appropriations",
+            "Delayed Bills"
+          ]
+        },
+        {
+          "id": "nd-upper-district-42",
+          "name": "Claire Cory",
+          "party": "Republican",
+          "district": "42",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/claire-cory",
+          "committees": [
+            "Judiciary",
+            "Rules",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "nd-upper-district-9",
+          "name": "Jayme Davis",
+          "party": "Democrat",
+          "district": "9",
+          "chamber": "upper",
+          "role": "Minority Caucus Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/jayme-davis",
+          "committees": [
+            "Committees",
+            "Delayed Bills",
+            "Education",
+            "Workforce Development"
+          ]
+        },
+        {
+          "id": "nd-upper-district-41",
+          "name": "Kyle Davison",
+          "party": "Republican",
+          "district": "41",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/kyle-davison",
+          "committees": [
+            "Appropriations",
+            "Rules"
+          ]
+        },
+        {
+          "id": "nd-upper-district-32",
+          "name": "Dick Dever",
+          "party": "Republican",
+          "district": "32",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/dick-dever",
+          "committees": [
+            "Appropriations",
+            "Employment"
+          ]
+        },
+        {
+          "id": "nd-upper-district-47",
+          "name": "Michael Dwyer",
+          "party": "Republican",
+          "district": "47",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/michael-dwyer",
+          "committees": [
+            "Appropriations",
+            "Committees",
+            "Rules"
+          ]
+        },
+        {
+          "id": "nd-upper-district-2",
+          "name": "Mark Enget",
+          "party": "Republican",
+          "district": "2",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/mark-enget",
+          "committees": [
+            "Employment",
+            "Energy and Natural Resources",
+            "Industry and Business"
+          ]
+        },
+        {
+          "id": "nd-upper-district-28",
+          "name": "Robert Erbele",
+          "party": "Republican",
+          "district": "28",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/robert-erbele",
+          "committees": [
+            "Appropriations"
+          ]
+        },
+        {
+          "id": "nd-upper-district-5",
+          "name": "Jay Fisher",
+          "party": "Republican",
+          "district": "5",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/jay-fisher",
+          "committees": [
+            "Appropriations",
+            "Committees"
+          ]
+        },
+        {
+          "id": "nd-upper-district-34",
+          "name": "Justin Gerhardt",
+          "party": "Republican",
+          "district": "34",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/justin-gerhardt",
+          "committees": [
+            "Education",
+            "Employment",
+            "Energy and Natural Resources"
+          ]
+        },
+        {
+          "id": "nd-upper-district-38",
+          "name": "David Hogue",
+          "party": "Republican",
+          "district": "38",
+          "chamber": "upper",
+          "role": "Majority Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/david-hogue",
+          "committees": [
+            "Committees"
+          ]
+        },
+        {
+          "id": "nd-upper-district-15",
+          "name": "Kristin Kenner",
+          "party": "Republican",
+          "district": "15",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/kristin-kenner",
+          "committees": [
+            "Correction and Revision of the Journal",
+            "Human Services",
+            "Workforce Development"
+          ]
+        },
+        {
+          "id": "nd-upper-district-39",
+          "name": "Greg Kessel",
+          "party": "Republican",
+          "district": "39",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/greg-kessel",
+          "committees": [
+            "Energy and Natural Resources",
+            "Industry and Business"
+          ]
+        },
+        {
+          "id": "nd-upper-district-14",
+          "name": "Jerry Klein",
+          "party": "Republican",
+          "district": "14",
+          "chamber": "upper",
+          "role": "Assistant Majority Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/jerry-klein",
+          "committees": [
+            "Industry and Business",
+            "Rules",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "nd-upper-district-30",
+          "name": "Diane Larson",
+          "party": "Republican",
+          "district": "30",
+          "chamber": "upper",
+          "role": "President Pro Tempore",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/diane-larson",
+          "committees": [
+            "Judiciary",
+            "Rules",
+            "Workforce Development"
+          ]
+        },
+        {
+          "id": "nd-upper-district-13",
+          "name": "Judy Lee",
+          "party": "Republican",
+          "district": "13",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/judy-lee",
+          "committees": [
+            "Human Services",
+            "State and Local Government"
+          ]
+        },
+        {
+          "id": "nd-upper-district-20",
+          "name": "Randy Lemm",
+          "party": "Republican",
+          "district": "20",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/randy-d-lemm",
+          "committees": [
+            "Agriculture and Veterans Affairs",
+            "Education"
+          ]
+        },
+        {
+          "id": "nd-upper-district-25",
+          "name": "Larry Luick",
+          "party": "Republican",
+          "district": "25",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/larry-luick",
+          "committees": [
+            "Agriculture and Veterans Affairs",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "nd-upper-district-8",
+          "name": "Jeffery Magrum",
+          "party": "Republican",
+          "district": "8",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/jeffery-j-magrum",
+          "committees": [
+            "Appropriations"
+          ]
+        },
+        {
+          "id": "nd-upper-district-11",
+          "name": "Tim Mathern",
+          "party": "Democrat",
+          "district": "11",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/tim-mathern",
+          "committees": [
+            "Appropriations"
+          ]
+        },
+        {
+          "id": "nd-upper-district-18",
+          "name": "Scott Meyer",
+          "party": "Republican",
+          "district": "18",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/scott-meyer",
+          "committees": [
+            "Appropriations",
+            "Committees"
+          ]
+        },
+        {
+          "id": "nd-upper-district-19",
+          "name": "Janne Myrdal",
+          "party": "Republican",
+          "district": "19",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/janne-myrdal",
+          "committees": [
+            "Agriculture and Veterans Affairs",
+            "Delayed Bills",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "nd-upper-district-26",
+          "name": "Dale Patten",
+          "party": "Republican",
+          "district": "26",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/dale-patten",
+          "committees": [
+            "Energy and Natural Resources",
+            "Finance and Taxation"
+          ]
+        },
+        {
+          "id": "nd-upper-district-3",
+          "name": "Bob Paulson",
+          "party": "Republican",
+          "district": "3",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/bob-paulson",
+          "committees": [
+            "Judiciary",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "nd-upper-district-46",
+          "name": "Michelle Powers",
+          "party": "Republican",
+          "district": "46",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/michelle-powers",
+          "committees": [
+            "Arrangements for Senate Committee Rooms",
+            "Delayed Bills",
+            "Finance and Taxation",
+            "Workforce Development"
+          ]
+        },
+        {
+          "id": "nd-upper-district-27",
+          "name": "Kristin Roers",
+          "party": "Republican",
+          "district": "27",
+          "chamber": "upper",
+          "role": "Majority Caucus Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/kristin-roers",
+          "committees": [
+            "Human Services",
+            "State and Local Government"
+          ]
+        },
+        {
+          "id": "nd-upper-district-37",
+          "name": "Dean Rummel",
+          "party": "Republican",
+          "district": "37",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/dean-rummel",
+          "committees": [
+            "Finance and Taxation",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "nd-upper-district-31",
+          "name": "Donald Schaible",
+          "party": "Republican",
+          "district": "31",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/donald-schaible",
+          "committees": [
+            "Appropriations"
+          ]
+        },
+        {
+          "id": "nd-upper-district-21",
+          "name": "Mary Schneider",
+          "party": "Democrat",
+          "district": "21",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/mary-schneider",
+          "committees": [
+            "Human Services",
+            "Rules",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "nd-upper-district-44",
+          "name": "Jamie Selzler",
+          "party": "Democrat",
+          "district": "44",
+          "chamber": "upper",
+          "role": "Minority Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/jamie-selzler",
+          "committees": [
+            "Committees",
+            "Finance and Taxation",
+            "Rules"
+          ]
+        },
+        {
+          "id": "nd-upper-district-17",
+          "name": "Jonathan Sickler",
+          "party": "Republican",
+          "district": "17",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/jonathan-sickler",
+          "committees": [
+            "Appropriations"
+          ]
+        },
+        {
+          "id": "nd-upper-district-45",
+          "name": "Ronald Sorvaag",
+          "party": "Republican",
+          "district": "45",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/ronald-sorvaag",
+          "committees": [
+            "Appropriations"
+          ]
+        },
+        {
+          "id": "nd-upper-district-6",
+          "name": "Paul Thomas",
+          "party": "Republican",
+          "district": "6",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/paul-j-thomas",
+          "committees": [
+            "Delayed Bills",
+            "Industry and Business",
+            "State and Local Government"
+          ]
+        },
+        {
+          "id": "nd-upper-district-36",
+          "name": "Desiree van Oosting",
+          "party": "Republican",
+          "district": "36",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/desiree-van-oosting",
+          "committees": [
+            "Energy and Natural Resources",
+            "Human Services"
+          ]
+        },
+        {
+          "id": "nd-upper-district-4",
+          "name": "Chuck Walen",
+          "party": "Republican",
+          "district": "4",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/chuck-walen",
+          "committees": [
+            "Arrangements for Senate Committee Rooms",
+            "Finance and Taxation",
+            "State and Local Government"
+          ]
+        },
+        {
+          "id": "nd-upper-district-29",
+          "name": "Terry Wanzek",
+          "party": "Republican",
+          "district": "29",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/terry-wanzek",
+          "committees": [
+            "Appropriations"
+          ]
+        },
+        {
+          "id": "nd-upper-district-22",
+          "name": "Mark Weber",
+          "party": "Republican",
+          "district": "22",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/mark-weber",
+          "committees": [
+            "Agriculture and Veterans Affairs",
+            "Finance and Taxation"
+          ]
+        },
+        {
+          "id": "nd-upper-district-24",
+          "name": "Mike Wobbema",
+          "party": "Republican",
+          "district": "24",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/michael-a-wobbema",
+          "committees": [
+            "Education",
+            "Workforce Development"
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "name": "House of Representatives",
+      "source_url": "https://ndlegis.gov/api/assembly/70-2027/data/members.json",
+      "expected_count": 94,
+      "members": [
+        {
+          "id": "nd-lower-district-2",
+          "name": "Bert Anderson",
+          "party": "Republican",
+          "district": "2",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/bert-anderson",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Human Resources Division"
+          ]
+        },
+        {
+          "id": "nd-lower-district-6",
+          "name": "Dick Anderson",
+          "party": "Republican",
+          "district": "6",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/dick-anderson",
+          "committees": [
+            "Energy and Natural Resources",
+            "Finance and Taxation"
+          ]
+        },
+        {
+          "id": "nd-lower-district-19",
+          "name": "Karen Anderson",
+          "party": "Republican",
+          "district": "19",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/karen-a-anderson",
+          "committees": [
+            "Agriculture",
+            "Human Services"
+          ]
+        },
+        {
+          "id": "nd-lower-district-11",
+          "name": "Anastassiya Andrianova",
+          "party": "Democrat",
+          "district": "11",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/anastassiya-andrianova",
+          "committees": [
+            "Government and Veterans Affairs",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "nd-lower-district-20",
+          "name": "Mike Beltz",
+          "party": "Republican",
+          "district": "20",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/mike-beltz",
+          "committees": [
+            "Agriculture",
+            "Human Services"
+          ]
+        },
+        {
+          "id": "nd-lower-district-8",
+          "name": "Mike Berg",
+          "party": "Republican",
+          "district": "8",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/mike-berg",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Government Operations Division"
+          ]
+        },
+        {
+          "id": "nd-lower-district-40",
+          "name": "Macy Bolinske",
+          "party": "Republican",
+          "district": "40",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/macy-bolinske",
+          "committees": [
+            "Human Services",
+            "Political Subdivisions"
+          ]
+        },
+        {
+          "id": "nd-lower-district-30",
+          "name": "Glenn Bosch",
+          "party": "Republican",
+          "district": "30",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/glenn-bosch",
+          "committees": [
+            "Appropriations"
+          ]
+        },
+        {
+          "id": "nd-lower-district-5",
+          "name": "Roger Brabandt",
+          "party": "Republican",
+          "district": "5",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/roger-brabandt",
+          "committees": [
+            "Agriculture",
+            "Industry, Business and Labor"
+          ]
+        },
+        {
+          "id": "nd-lower-district-28",
+          "name": "Mike Brandenburg",
+          "party": "Republican",
+          "district": "28",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/mike-brandenburg",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Government Operations Division"
+          ]
+        },
+        {
+          "id": "nd-lower-district-9",
+          "name": "Collette Brown",
+          "party": "Democrat",
+          "district": "9",
+          "chamber": "lower",
+          "role": "Assistant Minority Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/collette-brown",
+          "committees": [
+            "Committees",
+            "Correction and Revision of the Journal",
+            "Energy and Natural Resources",
+            "Industry, Business and Labor"
+          ]
+        },
+        {
+          "id": "nd-lower-district-18",
+          "name": "Nels Christianson",
+          "party": "Republican",
+          "district": "18",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/nels-christianson",
+          "committees": [
+            "Judiciary",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "nd-lower-district-42",
+          "name": "Nicole Derenne",
+          "party": "Democrat",
+          "district": "42",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/nicole-derenne",
+          "committees": [
+            "Agriculture",
+            "Correction and Revision of the Journal",
+            "Education"
+          ]
+        },
+        {
+          "id": "nd-lower-district-3",
+          "name": "Blaine DesLauriers",
+          "party": "Republican",
+          "district": "3",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/blaine-deslauriers",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Education and Environment Division"
+          ]
+        },
+        {
+          "id": "nd-lower-district-36",
+          "name": "Ty Dressler",
+          "party": "Republican",
+          "district": "36",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/ty-dressler",
+          "committees": [
+            "Employment",
+            "Finance and Taxation",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "nd-lower-district-21",
+          "name": "Laura Dronen",
+          "party": "Democrat",
+          "district": "21",
+          "chamber": "lower",
+          "role": "Minority Caucus Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/laura-dronen",
+          "committees": [
+            "Agriculture",
+            "Committees",
+            "Employment",
+            "Industry, Business and Labor"
+          ]
+        },
+        {
+          "id": "nd-lower-district-4b",
+          "name": "Clayton Fegley",
+          "party": "Republican",
+          "district": "4B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/clayton-fegley",
+          "committees": [
+            "Human Services",
+            "Political Subdivisions"
+          ]
+        },
+        {
+          "id": "nd-lower-district-4a",
+          "name": "Lisa Finley-DeVille",
+          "party": "Democrat",
+          "district": "4A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/lisa-finley-deville",
+          "committees": [
+            "Human Services",
+            "Political Subdivisions"
+          ]
+        },
+        {
+          "id": "nd-lower-district-44",
+          "name": "Austin Foss",
+          "party": "Democrat",
+          "district": "44",
+          "chamber": "lower",
+          "role": "Minority Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/austin-foss",
+          "committees": [
+            "Delayed Bills",
+            "Rules"
+          ]
+        },
+        {
+          "id": "nd-lower-district-15",
+          "name": "Kathy Frelich",
+          "party": "Republican",
+          "district": "15",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/kathy-frelich",
+          "committees": [
+            "Government and Veterans Affairs",
+            "Human Services"
+          ]
+        },
+        {
+          "id": "nd-lower-district-1",
+          "name": "Laurie Garbel",
+          "party": "Republican",
+          "district": "1",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/laurie-garbel",
+          "committees": [
+            "Education",
+            "Energy and Natural Resources"
+          ]
+        },
+        {
+          "id": "nd-lower-district-25",
+          "name": "Terry Goerger",
+          "party": "Republican",
+          "district": "25",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/terry-goerger",
+          "committees": [
+            "Agriculture",
+            "Industry, Business and Labor"
+          ]
+        },
+        {
+          "id": "nd-lower-district-28",
+          "name": "Jim Grueneich",
+          "party": "Republican",
+          "district": "28",
+          "chamber": "lower",
+          "role": "Majority Caucus Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/jim-grueneich",
+          "committees": [
+            "Delayed Bills",
+            "Finance and Taxation",
+            "Rules",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "nd-lower-district-21",
+          "name": "LaurieBeth Hager",
+          "party": "Democrat",
+          "district": "21",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/lauriebeth-hager",
+          "committees": [
+            "Arrangements for House Committee Rooms",
+            "Education",
+            "Employment",
+            "Political Subdivisions"
+          ]
+        },
+        {
+          "id": "nd-lower-district-44",
+          "name": "Karla Rose Hanson",
+          "party": "Democrat",
+          "district": "44",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/karla-rose-hanson",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Education and Environment Division",
+            "Committees"
+          ]
+        },
+        {
+          "id": "nd-lower-district-36",
+          "name": "Dori Hauck",
+          "party": "Republican",
+          "district": "36",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/dori-hauck",
+          "committees": [
+            "Agriculture",
+            "Education"
+          ]
+        },
+        {
+          "id": "nd-lower-district-29",
+          "name": "Craig Headland",
+          "party": "Republican",
+          "district": "29",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/craig-headland",
+          "committees": [
+            "Energy and Natural Resources",
+            "Finance and Taxation"
+          ]
+        },
+        {
+          "id": "nd-lower-district-33",
+          "name": "Mike Heger",
+          "party": "Republican",
+          "district": "33",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/mike-heger",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Government Operations Division"
+          ]
+        },
+        {
+          "id": "nd-lower-district-41",
+          "name": "Stacy Heidenreich",
+          "party": "Democrat",
+          "district": "41",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/stacy-heidenreich",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Government Operations Division"
+          ]
+        },
+        {
+          "id": "nd-lower-district-32",
+          "name": "Pat Heinert",
+          "party": "Republican",
+          "district": "32",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/pat-d-heinert",
+          "committees": [
+            "Committees",
+            "Energy and Natural Resources",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "nd-lower-district-10",
+          "name": "Jared Hendrix",
+          "party": "Republican",
+          "district": "10",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/jared-hendrix",
+          "committees": [
+            "Human Services",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "nd-lower-district-31",
+          "name": "Dawson Holle",
+          "party": "Republican",
+          "district": "31",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/dawson-holle",
+          "committees": [
+            "Agriculture",
+            "Human Services"
+          ]
+        },
+        {
+          "id": "nd-lower-district-23",
+          "name": "Corey Johnson",
+          "party": "Republican",
+          "district": "23",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/corey-a-johnson",
+          "committees": [
+            "Energy and Natural Resources",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "nd-lower-district-17",
+          "name": "Reed Johnson",
+          "party": "Republican",
+          "district": "17",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/reed-m-johnson",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Education and Environment Division"
+          ]
+        },
+        {
+          "id": "nd-lower-district-24",
+          "name": "Daniel Johnston",
+          "party": "Republican",
+          "district": "24",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/daniel-johnston",
+          "committees": [
+            "Judiciary",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "nd-lower-district-13",
+          "name": "Jim Jonas",
+          "party": "Republican",
+          "district": "13",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/jim-jonas",
+          "committees": [
+            "Education",
+            "Political Subdivisions",
+            "Rules"
+          ]
+        },
+        {
+          "id": "nd-lower-district-35",
+          "name": "Karen Karls",
+          "party": "Republican",
+          "district": "35",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/karen-karls",
+          "committees": [
+            "Government and Veterans Affairs",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "nd-lower-district-46",
+          "name": "Jim Kasper",
+          "party": "Republican",
+          "district": "46",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/jim-kasper",
+          "committees": [
+            "Industry, Business and Labor",
+            "Political Subdivisions"
+          ]
+        },
+        {
+          "id": "nd-lower-district-39",
+          "name": "Keith Kempenich",
+          "party": "Republican",
+          "district": "39",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/keith-kempenich",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Government Operations Division"
+          ]
+        },
+        {
+          "id": "nd-lower-district-15",
+          "name": "Corry Kenner",
+          "party": "Republican",
+          "district": "15",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/corry-g-kenner",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Human Resources Division"
+          ]
+        },
+        {
+          "id": "nd-lower-district-27",
+          "name": "Shawn Kessel",
+          "party": "Republican",
+          "district": "27",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/shawn-kessel",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Government Operations Division"
+          ]
+        },
+        {
+          "id": "nd-lower-district-24",
+          "name": "Dwight Kiefert",
+          "party": "Republican",
+          "district": "24",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/dwight-kiefert",
+          "committees": [
+            "Agriculture",
+            "Human Services"
+          ]
+        },
+        {
+          "id": "nd-lower-district-37",
+          "name": "Kylan Klauzer",
+          "party": "Republican",
+          "district": "37",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/kylan-klauzer",
+          "committees": [
+            "Government and Veterans Affairs",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "nd-lower-district-16",
+          "name": "Ben Koppelman",
+          "party": "Republican",
+          "district": "16",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/ben-koppelman",
+          "committees": [
+            "Industry, Business and Labor",
+            "Rules",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "nd-lower-district-47",
+          "name": "Jon Lee",
+          "party": "Republican",
+          "district": "47",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/jon-lee",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Human Resources Division"
+          ]
+        },
+        {
+          "id": "nd-lower-district-2",
+          "name": "Donald Longmuir",
+          "party": "Republican",
+          "district": "2",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/donald-w-longmuir",
+          "committees": [
+            "Education",
+            "Political Subdivisions"
+          ]
+        },
+        {
+          "id": "nd-lower-district-5",
+          "name": "Scott Louser",
+          "party": "Republican",
+          "district": "5",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/scott-louser",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Education and Environment Division",
+            "Rules"
+          ]
+        },
+        {
+          "id": "nd-lower-district-26",
+          "name": "Roger Maki",
+          "party": "Republican",
+          "district": "26",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/roger-a-maki",
+          "committees": [
+            "Education",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "nd-lower-district-16",
+          "name": "Andrew Marschall",
+          "party": "Republican",
+          "district": "16",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/andrew-marschall",
+          "committees": [
+            "Education",
+            "Energy and Natural Resources"
+          ]
+        },
+        {
+          "id": "nd-lower-district-35",
+          "name": "Bob Martinson",
+          "party": "Republican",
+          "district": "35",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/bob-martinson",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Education and Environment Division"
+          ]
+        },
+        {
+          "id": "nd-lower-district-43",
+          "name": "Lukas Arthur Maughan",
+          "party": "Democrat",
+          "district": "43",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/lukas-arthur-maughan",
+          "committees": [
+            "Judiciary",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "nd-lower-district-45",
+          "name": "Carrie McLeod",
+          "party": "Republican",
+          "district": "45",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/carrie-mcleod",
+          "committees": [
+            "Correction and Revision of the Journal",
+            "Government and Veterans Affairs",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "nd-lower-district-32",
+          "name": "Lisa Meier",
+          "party": "Republican",
+          "district": "32",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/lisa-meier",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Government Operations Division",
+            "Arrangements for House Committee Rooms",
+            "Employment"
+          ]
+        },
+        {
+          "id": "nd-lower-district-3",
+          "name": "Timothy Mihalick",
+          "party": "Republican",
+          "district": "3",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/timothy-mihalick",
+          "committees": [
+            "Education",
+            "Political Subdivisions"
+          ]
+        },
+        {
+          "id": "nd-lower-district-25",
+          "name": "Alisa Mitskog",
+          "party": "Democrat",
+          "district": "25",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/alisa-mitskog",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Human Resources Division",
+            "Committees"
+          ]
+        },
+        {
+          "id": "nd-lower-district-19",
+          "name": "David Monson",
+          "party": "Republican",
+          "district": "19",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/david-monson",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Education and Environment Division"
+          ]
+        },
+        {
+          "id": "nd-lower-district-46",
+          "name": "Desiree Morton",
+          "party": "Republican",
+          "district": "46",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/desiree-morton",
+          "committees": [
+            "Education",
+            "Government and Veterans Affairs"
+          ]
+        },
+        {
+          "id": "nd-lower-district-47",
+          "name": "Michael Motschenbacher",
+          "party": "Republican",
+          "district": "47",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/michael-motschenbacher",
+          "committees": [
+            "Finance and Taxation",
+            "Political Subdivisions",
+            "Rules"
+          ]
+        },
+        {
+          "id": "nd-lower-district-30",
+          "name": "Mike Nathe",
+          "party": "Republican",
+          "district": "30",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/mike-nathe",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Government Operations Division"
+          ]
+        },
+        {
+          "id": "nd-lower-district-23",
+          "name": "Dennis Nehring",
+          "party": "Republican",
+          "district": "23",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/dennis-nehring",
+          "committees": [
+            "Agriculture",
+            "Finance and Taxation"
+          ]
+        },
+        {
+          "id": "nd-lower-district-14",
+          "name": "Jon Nelson",
+          "party": "Republican",
+          "district": "14",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/jon-o-nelson",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Human Resources Division"
+          ]
+        },
+        {
+          "id": "nd-lower-district-33",
+          "name": "Anna Novak",
+          "party": "Republican",
+          "district": "33",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/anna-s-novak",
+          "committees": [
+            "Education",
+            "Energy and Natural Resources"
+          ]
+        },
+        {
+          "id": "nd-lower-district-8",
+          "name": "SuAnn Olson",
+          "party": "Republican",
+          "district": "8",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/suann-olson",
+          "committees": [
+            "Agriculture",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "nd-lower-district-42",
+          "name": "Doug Osowski",
+          "party": "Republican",
+          "district": "42",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/doug-osowski",
+          "committees": [
+            "Industry, Business and Labor",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "nd-lower-district-12",
+          "name": "Mitch Ostlie",
+          "party": "Republican",
+          "district": "12",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/mitch-ostlie",
+          "committees": [
+            "Industry, Business and Labor",
+            "Political Subdivisions"
+          ]
+        },
+        {
+          "id": "nd-lower-district-9",
+          "name": "Duane Poitra",
+          "party": "Democrat",
+          "district": "9",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/duane-poitra",
+          "committees": [
+            "Finance and Taxation",
+            "Government and Veterans Affairs"
+          ]
+        },
+        {
+          "id": "nd-lower-district-34",
+          "name": "Todd Porter",
+          "party": "Republican",
+          "district": "34",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/todd-porter",
+          "committees": [
+            "Committees",
+            "Energy and Natural Resources",
+            "Finance and Taxation"
+          ]
+        },
+        {
+          "id": "nd-lower-district-22",
+          "name": "Brandy Pyle",
+          "party": "Republican",
+          "district": "22",
+          "chamber": "lower",
+          "role": "Speaker",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/brandy-pyle",
+          "committees": [
+            "Delayed Bills"
+          ]
+        },
+        {
+          "id": "nd-lower-district-1",
+          "name": "David Richter",
+          "party": "Republican",
+          "district": "1",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/david-richter",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Education and Environment Division"
+          ]
+        },
+        {
+          "id": "nd-lower-district-31",
+          "name": "Karen Rohr",
+          "party": "Republican",
+          "district": "31",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/karen-m-rohr",
+          "committees": [
+            "Correction and Revision of the Journal",
+            "Government and Veterans Affairs",
+            "Human Services"
+          ]
+        },
+        {
+          "id": "nd-lower-district-38",
+          "name": "Dan Ruby",
+          "party": "Republican",
+          "district": "38",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/dan-ruby",
+          "committees": [
+            "Industry, Business and Labor",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "nd-lower-district-40",
+          "name": "Matt Ruby",
+          "party": "Republican",
+          "district": "40",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/matt-ruby",
+          "committees": [
+            "Committees",
+            "Energy and Natural Resources",
+            "Human Services"
+          ]
+        },
+        {
+          "id": "nd-lower-district-20",
+          "name": "Dave Rustebakke",
+          "party": "Republican",
+          "district": "20",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/dave-rustebakke",
+          "committees": [
+            "Agriculture",
+            "Finance and Taxation"
+          ]
+        },
+        {
+          "id": "nd-lower-district-17",
+          "name": "Mark Sanford",
+          "party": "Republican",
+          "district": "17",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/mark-sanford",
+          "committees": [
+            "Education",
+            "Political Subdivisions"
+          ]
+        },
+        {
+          "id": "nd-lower-district-12",
+          "name": "Bernie Satrom",
+          "party": "Republican",
+          "district": "12",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/bernie-satrom",
+          "committees": [
+            "Correction and Revision of the Journal",
+            "Government and Veterans Affairs",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "nd-lower-district-7",
+          "name": "Steve Sauter",
+          "party": "Republican",
+          "district": "7",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/steve-sauter",
+          "committees": [
+            "Education",
+            "Employment",
+            "Energy and Natural Resources"
+          ]
+        },
+        {
+          "id": "nd-lower-district-39",
+          "name": "Mike Schatz",
+          "party": "Republican",
+          "district": "39",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/mike-schatz",
+          "committees": [
+            "Industry, Business and Labor",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "nd-lower-district-13",
+          "name": "Austen Schauer",
+          "party": "Republican",
+          "district": "13",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/austen-schauer",
+          "committees": [
+            "Committees",
+            "Government and Veterans Affairs",
+            "Industry, Business and Labor"
+          ]
+        },
+        {
+          "id": "nd-lower-district-26",
+          "name": "Brent Schwan",
+          "party": "Republican",
+          "district": "26",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/brent-schwan",
+          "committees": [
+            "Energy and Natural Resources",
+            "Finance and Taxation"
+          ]
+        },
+        {
+          "id": "nd-lower-district-11",
+          "name": "Doug Sharbono",
+          "party": "Republican",
+          "district": "11",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/doug-sharbono",
+          "committees": [
+            "Government and Veterans Affairs",
+            "Human Services"
+          ]
+        },
+        {
+          "id": "nd-lower-district-37",
+          "name": "Vicky Steiner",
+          "party": "Republican",
+          "district": "37",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/vicky-steiner",
+          "committees": [
+            "Arrangements for House Committee Rooms",
+            "Finance and Taxation",
+            "Government and Veterans Affairs"
+          ]
+        },
+        {
+          "id": "nd-lower-district-27",
+          "name": "Gregory Stemen",
+          "party": "Republican",
+          "district": "27",
+          "chamber": "lower",
+          "role": "Assistant Majority Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/gregory-stemen",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Human Resources Division",
+            "Committees",
+            "Delayed Bills",
+            "Rules"
+          ]
+        },
+        {
+          "id": "nd-lower-district-10",
+          "name": "Steve Swiontek",
+          "party": "Republican",
+          "district": "10",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/steve-swiontek",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Education and Environment Division"
+          ]
+        },
+        {
+          "id": "nd-lower-district-41",
+          "name": "Chris Tiongson",
+          "party": "Democrat",
+          "district": "41",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/chris-tiongson",
+          "committees": [
+            "Human Services",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "nd-lower-district-34",
+          "name": "Nathan Toman",
+          "party": "Republican",
+          "district": "34",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/nathan-toman",
+          "committees": [
+            "Finance and Taxation",
+            "Political Subdivisions"
+          ]
+        },
+        {
+          "id": "nd-lower-district-7",
+          "name": "Greg Vetter",
+          "party": "Republican",
+          "district": "7",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/greg-vetter",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Human Resources Division"
+          ]
+        },
+        {
+          "id": "nd-lower-district-18",
+          "name": "Steve Vetter",
+          "party": "Republican",
+          "district": "18",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/steve-vetter",
+          "committees": [
+            "Government and Veterans Affairs",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "nd-lower-district-6",
+          "name": "Dan Vollmer",
+          "party": "Republican",
+          "district": "6",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/daniel-r-vollmer",
+          "committees": [
+            "Agriculture",
+            "Industry, Business and Labor"
+          ]
+        },
+        {
+          "id": "nd-lower-district-45",
+          "name": "Scott Wagner",
+          "party": "Republican",
+          "district": "45",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/scott-wagner",
+          "committees": [
+            "Appropriations",
+            "Appropriations - Human Resources Division"
+          ]
+        },
+        {
+          "id": "nd-lower-district-22",
+          "name": "Jonathan Warrey",
+          "party": "Republican",
+          "district": "22",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/jonathan-warrey",
+          "committees": [
+            "Committees",
+            "Industry, Business and Labor",
+            "Political Subdivisions"
+          ]
+        },
+        {
+          "id": "nd-lower-district-14",
+          "name": "Robin Weisz",
+          "party": "Republican",
+          "district": "14",
+          "chamber": "lower",
+          "role": "Majority Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/robin-weisz",
+          "committees": [
+            "Committees",
+            "Delayed Bills"
+          ]
+        },
+        {
+          "id": "nd-lower-district-38",
+          "name": "Christina Wolff",
+          "party": "Republican",
+          "district": "38",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/christina-wolff",
+          "committees": [
+            "Judiciary",
+            "Political Subdivisions"
+          ]
+        },
+        {
+          "id": "nd-lower-district-29",
+          "name": "Kevin Wolsky",
+          "party": "Republican",
+          "district": "29",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/kevin-wolsky",
+          "committees": [
+            "Education",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "nd-lower-district-43",
+          "name": "Tyler York",
+          "party": "Democrat",
+          "district": "43",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://ndlegis.gov/biography/tyler-york",
+          "committees": [
+            "Energy and Natural Resources",
+            "Finance and Taxation"
+          ]
+        }
+      ]
+    }
+  },
+  "committees": [
+    {
+      "id": "nd-lower-agr",
+      "name": "Agriculture",
+      "chamber": "lower",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/house/agriculture",
+      "chair": "Mike Beltz",
+      "vice_chair": "Terry Goerger",
+      "members": [
+        "Mike Beltz",
+        "Terry Goerger",
+        "Karen Anderson",
+        "Dori Hauck",
+        "Dawson Holle",
+        "Dwight Kiefert",
+        "Dennis Nehring",
+        "SuAnn Olson",
+        "Dan Vollmer",
+        "Dave Rustebakke",
+        "Nicole Derenne",
+        "Laura Dronen",
+        "Roger Brabandt"
+      ]
+    },
+    {
+      "id": "nd-upper-ava",
+      "name": "Agriculture and Veterans Affairs",
+      "chamber": "upper",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/senate/agriculture-and-veterans-affairs",
+      "chair": "Larry Luick",
+      "vice_chair": "Janne Myrdal",
+      "members": [
+        "Larry Luick",
+        "Janne Myrdal",
+        "Randy Lemm",
+        "Mark Weber",
+        "Mary Adams"
+      ]
+    },
+    {
+      "id": "nd-upper-appr",
+      "name": "Appropriations",
+      "chamber": "upper",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/senate/appropriations",
+      "chair": "Brad Bekkedahl",
+      "vice_chair": "Dick Dever",
+      "members": [
+        "Brad Bekkedahl",
+        "Dick Dever",
+        "Sean Cleary",
+        "Cole Conley",
+        "Kyle Davison",
+        "Michael Dwyer",
+        "Robert Erbele",
+        "Jeffery Magrum",
+        "Tim Mathern",
+        "Scott Meyer",
+        "Donald Schaible",
+        "Jonathan Sickler",
+        "Ronald Sorvaag",
+        "Terry Wanzek",
+        "Jay Fisher",
+        "Jose Castaneda"
+      ]
+    },
+    {
+      "id": "nd-lower-appr",
+      "name": "Appropriations",
+      "chamber": "lower",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/house/appropriations",
+      "chair": "Glenn Bosch",
+      "vice_chair": "Mike Berg",
+      "members": [
+        "Glenn Bosch",
+        "Mike Berg",
+        "Bert Anderson",
+        "Mike Brandenburg",
+        "Karla Rose Hanson",
+        "Keith Kempenich",
+        "Scott Louser",
+        "Bob Martinson",
+        "Lisa Meier",
+        "Alisa Mitskog",
+        "David Monson",
+        "Mike Nathe",
+        "Jon Nelson",
+        "David Richter",
+        "Gregory Stemen",
+        "Steve Swiontek",
+        "Scott Wagner",
+        "Stacy Heidenreich",
+        "Reed Johnson",
+        "Shawn Kessel",
+        "Corry Kenner",
+        "Blaine DesLauriers",
+        "Greg Vetter",
+        "Mike Heger",
+        "Jon Lee"
+      ]
+    },
+    {
+      "id": "nd-lower-appedu",
+      "name": "Appropriations - Education and Environment Division",
+      "chamber": "lower",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/house/appropriations-education-and-environment-division",
+      "chair": "Steve Swiontek",
+      "vice_chair": "Blaine DesLauriers",
+      "members": [
+        "Steve Swiontek",
+        "Blaine DesLauriers",
+        "Karla Rose Hanson",
+        "Scott Louser",
+        "Bob Martinson",
+        "David Richter",
+        "David Monson",
+        "Reed Johnson"
+      ]
+    },
+    {
+      "id": "nd-lower-appgov",
+      "name": "Appropriations - Government Operations Division",
+      "chamber": "lower",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/house/appropriations-government-operations-division",
+      "chair": "Mike Berg",
+      "vice_chair": "Mike Heger",
+      "members": [
+        "Mike Berg",
+        "Mike Heger",
+        "Mike Brandenburg",
+        "Keith Kempenich",
+        "Lisa Meier",
+        "Mike Nathe",
+        "Stacy Heidenreich",
+        "Shawn Kessel"
+      ]
+    },
+    {
+      "id": "nd-lower-apphum",
+      "name": "Appropriations - Human Resources Division",
+      "chamber": "lower",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/house/appropriations-human-resources-division",
+      "chair": "Jon Nelson",
+      "vice_chair": "Scott Wagner",
+      "members": [
+        "Jon Nelson",
+        "Scott Wagner",
+        "Bert Anderson",
+        "Alisa Mitskog",
+        "Gregory Stemen",
+        "Corry Kenner",
+        "Greg Vetter",
+        "Jon Lee"
+      ]
+    },
+    {
+      "id": "nd-lower-ch",
+      "name": "Arrangements for House Committee Rooms",
+      "chamber": "lower",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/house/arrangements-for-house-committee-rooms",
+      "chair": "Vicky Steiner",
+      "vice_chair": null,
+      "members": [
+        "Vicky Steiner",
+        "LaurieBeth Hager",
+        "Lisa Meier"
+      ]
+    },
+    {
+      "id": "nd-upper-cs",
+      "name": "Arrangements for Senate Committee Rooms",
+      "chamber": "upper",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/senate/arrangements-for-senate-committee-rooms",
+      "chair": "Michelle Axtman",
+      "vice_chair": null,
+      "members": [
+        "Michelle Axtman",
+        "Michelle Powers",
+        "Chuck Walen"
+      ]
+    },
+    {
+      "id": "nd-lower-cc",
+      "name": "Committees",
+      "chamber": "lower",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/house/committees",
+      "chair": "Gregory Stemen",
+      "vice_chair": "Robin Weisz",
+      "members": [
+        "Gregory Stemen",
+        "Robin Weisz",
+        "Karla Rose Hanson",
+        "Matt Ruby",
+        "Austen Schauer",
+        "Todd Porter",
+        "Pat Heinert",
+        "Collette Brown",
+        "Laura Dronen",
+        "Jonathan Warrey",
+        "Alisa Mitskog"
+      ]
+    },
+    {
+      "id": "nd-upper-cc",
+      "name": "Committees",
+      "chamber": "upper",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/senate/committees",
+      "chair": "David Hogue",
+      "vice_chair": null,
+      "members": [
+        "David Hogue",
+        "Ryan Braunberger",
+        "Michael Dwyer",
+        "Scott Meyer",
+        "Jayme Davis",
+        "Jay Fisher",
+        "Jose Castaneda",
+        "Jamie Selzler"
+      ]
+    },
+    {
+      "id": "nd-upper-cj",
+      "name": "Correction and Revision of the Journal",
+      "chamber": "upper",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/senate/correction-and-revision-of-the-journal",
+      "chair": "Todd Beard",
+      "vice_chair": null,
+      "members": [
+        "Todd Beard",
+        "Sean Cleary",
+        "Kristin Kenner"
+      ]
+    },
+    {
+      "id": "nd-lower-cj",
+      "name": "Correction and Revision of the Journal",
+      "chamber": "lower",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/house/correction-and-revision-of-the-journal",
+      "chair": "Bernie Satrom",
+      "vice_chair": null,
+      "members": [
+        "Bernie Satrom",
+        "Collette Brown",
+        "Karen Rohr",
+        "Carrie McLeod",
+        "Nicole Derenne"
+      ]
+    },
+    {
+      "id": "nd-upper-db",
+      "name": "Delayed Bills",
+      "chamber": "upper",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/senate/delayed-bills",
+      "chair": "Janne Myrdal",
+      "vice_chair": null,
+      "members": [
+        "Janne Myrdal",
+        "Cole Conley",
+        "Paul Thomas",
+        "Jayme Davis",
+        "Michelle Powers"
+      ]
+    },
+    {
+      "id": "nd-lower-db",
+      "name": "Delayed Bills",
+      "chamber": "lower",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/house/delayed-bills",
+      "chair": "Robin Weisz",
+      "vice_chair": null,
+      "members": [
+        "Robin Weisz",
+        "Jim Grueneich",
+        "Austin Foss",
+        "Brandy Pyle",
+        "Gregory Stemen"
+      ]
+    },
+    {
+      "id": "nd-lower-edu",
+      "name": "Education",
+      "chamber": "lower",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/house/education",
+      "chair": "Dori Hauck",
+      "vice_chair": "Jim Jonas",
+      "members": [
+        "Dori Hauck",
+        "Jim Jonas",
+        "LaurieBeth Hager",
+        "Donald Longmuir",
+        "Roger Maki",
+        "Andrew Marschall",
+        "Desiree Morton",
+        "Anna Novak",
+        "Mark Sanford",
+        "Steve Sauter",
+        "Timothy Mihalick",
+        "Nicole Derenne",
+        "Kevin Wolsky",
+        "Laurie Garbel"
+      ]
+    },
+    {
+      "id": "nd-upper-edu",
+      "name": "Education",
+      "chamber": "upper",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/senate/education",
+      "chair": "Todd Beard",
+      "vice_chair": "Randy Lemm",
+      "members": [
+        "Todd Beard",
+        "Randy Lemm",
+        "Michelle Axtman",
+        "Justin Gerhardt",
+        "Mike Wobbema",
+        "Jayme Davis"
+      ]
+    },
+    {
+      "id": "nd-lower-ep",
+      "name": "Employment",
+      "chamber": "lower",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/house/employment",
+      "chair": "Ty Dressler",
+      "vice_chair": null,
+      "members": [
+        "Ty Dressler",
+        "LaurieBeth Hager",
+        "Lisa Meier",
+        "Steve Sauter",
+        "Laura Dronen"
+      ]
+    },
+    {
+      "id": "nd-upper-ep",
+      "name": "Employment",
+      "chamber": "upper",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/senate/employment",
+      "chair": "Dick Dever",
+      "vice_chair": null,
+      "members": [
+        "Dick Dever",
+        "Michelle Axtman",
+        "Justin Gerhardt",
+        "Mark Enget",
+        "Mary Adams"
+      ]
+    },
+    {
+      "id": "nd-upper-natres",
+      "name": "Energy and Natural Resources",
+      "chamber": "upper",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/senate/energy-and-natural-resources",
+      "chair": "Dale Patten",
+      "vice_chair": "Greg Kessel",
+      "members": [
+        "Dale Patten",
+        "Greg Kessel",
+        "Todd Beard",
+        "Keith Boehm",
+        "Mark Enget",
+        "Justin Gerhardt",
+        "Desiree van Oosting"
+      ]
+    },
+    {
+      "id": "nd-lower-natres",
+      "name": "Energy and Natural Resources",
+      "chamber": "lower",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/house/energy-and-natural-resources",
+      "chair": "Todd Porter",
+      "vice_chair": "Brent Schwan",
+      "members": [
+        "Todd Porter",
+        "Anna Novak",
+        "Brent Schwan",
+        "Dick Anderson",
+        "Craig Headland",
+        "Pat Heinert",
+        "Andrew Marschall",
+        "Matt Ruby",
+        "Collette Brown",
+        "Steve Sauter",
+        "Corey Johnson",
+        "Laurie Garbel",
+        "Tyler York"
+      ]
+    },
+    {
+      "id": "nd-lower-fintax",
+      "name": "Finance and Taxation",
+      "chamber": "lower",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/house/finance-and-taxation",
+      "chair": "Craig Headland",
+      "vice_chair": "Ty Dressler",
+      "members": [
+        "Craig Headland",
+        "Ty Dressler",
+        "Dick Anderson",
+        "Jim Grueneich",
+        "Michael Motschenbacher",
+        "Dennis Nehring",
+        "Todd Porter",
+        "Vicky Steiner",
+        "Nathan Toman",
+        "Duane Poitra",
+        "Dave Rustebakke",
+        "Brent Schwan",
+        "Tyler York"
+      ]
+    },
+    {
+      "id": "nd-upper-fintax",
+      "name": "Finance and Taxation",
+      "chamber": "upper",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/senate/finance-and-taxation",
+      "chair": "Dean Rummel",
+      "vice_chair": "Chuck Walen",
+      "members": [
+        "Dean Rummel",
+        "Chuck Walen",
+        "Dale Patten",
+        "Michelle Powers",
+        "Mark Weber",
+        "Jamie Selzler"
+      ]
+    },
+    {
+      "id": "nd-lower-gva",
+      "name": "Government and Veterans Affairs",
+      "chamber": "lower",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/house/government-and-veterans-affairs",
+      "chair": "Austen Schauer",
+      "vice_chair": "Bernie Satrom",
+      "members": [
+        "Austen Schauer",
+        "Bernie Satrom",
+        "Karen Karls",
+        "Carrie McLeod",
+        "Karen Rohr",
+        "Vicky Steiner",
+        "Steve Vetter",
+        "Duane Poitra",
+        "Anastassiya Andrianova",
+        "Kathy Frelich",
+        "Desiree Morton",
+        "Doug Sharbono",
+        "Kylan Klauzer"
+      ]
+    },
+    {
+      "id": "nd-lower-humser",
+      "name": "Human Services",
+      "chamber": "lower",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/house/human-services",
+      "chair": "Matt Ruby",
+      "vice_chair": "Kathy Frelich",
+      "members": [
+        "Matt Ruby",
+        "Kathy Frelich",
+        "Karen Anderson",
+        "Mike Beltz",
+        "Macy Bolinske",
+        "Clayton Fegley",
+        "Jared Hendrix",
+        "Dawson Holle",
+        "Dwight Kiefert",
+        "Karen Rohr",
+        "Chris Tiongson",
+        "Doug Sharbono",
+        "Lisa Finley-DeVille"
+      ]
+    },
+    {
+      "id": "nd-upper-humser",
+      "name": "Human Services",
+      "chamber": "upper",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/senate/human-services",
+      "chair": "Desiree van Oosting",
+      "vice_chair": "Judy Lee",
+      "members": [
+        "Desiree van Oosting",
+        "Judy Lee",
+        "David Clemens",
+        "Kristin Roers",
+        "Mary Schneider",
+        "Kristin Kenner"
+      ]
+    },
+    {
+      "id": "nd-upper-inbus",
+      "name": "Industry and Business",
+      "chamber": "upper",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/senate/industry-and-business",
+      "chair": "Paul Thomas",
+      "vice_chair": "Keith Boehm",
+      "members": [
+        "Paul Thomas",
+        "Keith Boehm",
+        "Mark Enget",
+        "Greg Kessel",
+        "Jerry Klein",
+        "Mary Adams"
+      ]
+    },
+    {
+      "id": "nd-lower-ibl",
+      "name": "Industry, Business and Labor",
+      "chamber": "lower",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/house/industry-business-and-labor",
+      "chair": "Jonathan Warrey",
+      "vice_chair": "Dan Vollmer",
+      "members": [
+        "Jonathan Warrey",
+        "Dan Vollmer",
+        "Collette Brown",
+        "Jim Kasper",
+        "Ben Koppelman",
+        "Mitch Ostlie",
+        "Dan Ruby",
+        "Mike Schatz",
+        "Austen Schauer",
+        "Laura Dronen",
+        "Terry Goerger",
+        "Roger Brabandt",
+        "Doug Osowski"
+      ]
+    },
+    {
+      "id": "nd-lower-jud",
+      "name": "Judiciary",
+      "chamber": "lower",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/house/judiciary",
+      "chair": "Pat Heinert",
+      "vice_chair": "Steve Vetter",
+      "members": [
+        "Pat Heinert",
+        "Karen Karls",
+        "Steve Vetter",
+        "Nels Christianson",
+        "Daniel Johnston",
+        "Carrie McLeod",
+        "SuAnn Olson",
+        "Bernie Satrom",
+        "Christina Wolff",
+        "Anastassiya Andrianova",
+        "Lukas Arthur Maughan",
+        "Corey Johnson",
+        "Kylan Klauzer"
+      ]
+    },
+    {
+      "id": "nd-upper-jud",
+      "name": "Judiciary",
+      "chamber": "upper",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/senate/judiciary",
+      "chair": "Diane Larson",
+      "vice_chair": "Bob Paulson",
+      "members": [
+        "Diane Larson",
+        "Bob Paulson",
+        "Ryan Braunberger",
+        "Claire Cory",
+        "Larry Luick",
+        "Janne Myrdal"
+      ]
+    },
+    {
+      "id": "nd-lower-polsub",
+      "name": "Political Subdivisions",
+      "chamber": "lower",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/house/political-subdivisions",
+      "chair": "Donald Longmuir",
+      "vice_chair": "Michael Motschenbacher",
+      "members": [
+        "Donald Longmuir",
+        "Michael Motschenbacher",
+        "Macy Bolinske",
+        "Clayton Fegley",
+        "LaurieBeth Hager",
+        "Jim Jonas",
+        "Mitch Ostlie",
+        "Nathan Toman",
+        "Jonathan Warrey",
+        "Mark Sanford",
+        "Jim Kasper",
+        "Christina Wolff",
+        "Timothy Mihalick",
+        "Lisa Finley-DeVille"
+      ]
+    },
+    {
+      "id": "nd-upper-ru",
+      "name": "Rules",
+      "chamber": "upper",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/senate/rules",
+      "chair": "Jerry Klein",
+      "vice_chair": null,
+      "members": [
+        "Jerry Klein",
+        "Brad Bekkedahl",
+        "Claire Cory",
+        "Kyle Davison",
+        "Michael Dwyer",
+        "Diane Larson",
+        "Jamie Selzler",
+        "Mary Schneider"
+      ]
+    },
+    {
+      "id": "nd-lower-ru",
+      "name": "Rules",
+      "chamber": "lower",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/house/rules",
+      "chair": "Jim Grueneich",
+      "vice_chair": null,
+      "members": [
+        "Jim Grueneich",
+        "Jim Jonas",
+        "Ben Koppelman",
+        "Austin Foss",
+        "Scott Louser",
+        "Michael Motschenbacher",
+        "Gregory Stemen"
+      ]
+    },
+    {
+      "id": "nd-upper-slg",
+      "name": "State and Local Government",
+      "chamber": "upper",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/senate/state-and-local-government",
+      "chair": "Kristin Roers",
+      "vice_chair": "Michelle Axtman",
+      "members": [
+        "Kristin Roers",
+        "Michelle Axtman",
+        "Ryan Braunberger",
+        "Judy Lee",
+        "Chuck Walen",
+        "Paul Thomas"
+      ]
+    },
+    {
+      "id": "nd-lower-tran",
+      "name": "Transportation",
+      "chamber": "lower",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/house/transportation",
+      "chair": "Dan Ruby",
+      "vice_chair": "Nels Christianson",
+      "members": [
+        "Dan Ruby",
+        "Nels Christianson",
+        "Ty Dressler",
+        "Jim Grueneich",
+        "Jared Hendrix",
+        "Daniel Johnston",
+        "Ben Koppelman",
+        "Roger Maki",
+        "Doug Osowski",
+        "Mike Schatz",
+        "Lukas Arthur Maughan",
+        "Chris Tiongson",
+        "Kevin Wolsky"
+      ]
+    },
+    {
+      "id": "nd-upper-tran",
+      "name": "Transportation",
+      "chamber": "upper",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/senate/transportation",
+      "chair": "David Clemens",
+      "vice_chair": "Claire Cory",
+      "members": [
+        "David Clemens",
+        "Claire Cory",
+        "Jerry Klein",
+        "Bob Paulson",
+        "Dean Rummel",
+        "Mary Schneider"
+      ]
+    },
+    {
+      "id": "nd-upper-wkf",
+      "name": "Workforce Development",
+      "chamber": "upper",
+      "source_url": "https://ndlegis.gov/assembly/70-2027/committees/senate/workforce-development",
+      "chair": "Mike Wobbema",
+      "vice_chair": "Michelle Powers",
+      "members": [
+        "Mike Wobbema",
+        "Michelle Powers",
+        "Diane Larson",
+        "Jayme Davis",
+        "Kristin Kenner"
+      ]
+    }
+  ]
+}

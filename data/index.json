@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:11:32Z",
+  "generated_at": "2026-12-18T14:22:31Z",
   "states": [
     {
       "state": "AR",
@@ -38,6 +38,19 @@
         "upper": "https://legislature.maine.gov/senate/district-listing/9526",
         "lower": "https://legislature.maine.gov/house/Home/ExportActiveMembers?format=csv",
         "committees": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133"
+      }
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "upper_count": 47,
+      "lower_count": 94,
+      "committee_count": 37,
+      "last_scraped": "2026-12-18T14:22:31Z",
+      "source_urls": {
+        "upper": "https://ndlegis.gov/api/assembly/70-2027/data/members.json",
+        "lower": "https://ndlegis.gov/api/assembly/70-2027/data/members.json",
+        "committees": "https://ndlegis.gov/assembly/70-2027/committees/house/agriculture"
       }
     },
     {
