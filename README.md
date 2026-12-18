@@ -39,13 +39,16 @@ web/                   # static GitHub Pages site (vanilla HTML/CSS/JS)
 # 1. Install dependencies
 pip install -r requirements.txt
 
-# 2. Scrape Maine
-python scrapers/run_all.py --states me
+# 2. Install the headless browser (needed for Sucuri/JS-protected states)
+python -m playwright install chromium
 
-# 3. Validate
+# 3. Scrape a state
+python scrapers/run_all.py --states ok
+
+# 4. Validate
 python -m pytest tests/ -q
 
-# 4. View the site locally (serve the repo root)
+# 5. View the site locally (serve the repo root)
 python -m http.server 8000
 # open http://localhost:8000/web/
 ```
@@ -160,6 +163,31 @@ Known nuances:
   assigned).
 - Only top-level (standing) committees are collected; subcommittees are
   excluded. Some committees have no members yet (assignments pending).
+
+## Oklahoma data notes
+
+Oklahoma's data lives on two separate official `.gov` domains:
+
+| Data | Source |
+|------|--------|
+| House (101) | `www.okhouse.gov/representatives` (Next.js, data in `__NEXT_DATA__` JSON) |
+| House committees | `www.okhouse.gov/committees` (same JSON approach) |
+| Senate (48) | `oksenate.gov/senators` (Drupal, **Sucuri CloudProxy-protected**) |
+| Senate committees | `oksenate.gov/committees-list` + per-committee pages |
+
+Known nuances:
+
+- The Senate site is protected by Sucuri CloudProxy, which challenges plain
+  HTTP clients. The Senate pages are fetched with a **headless browser
+  (Playwright)**, which executes the challenge automatically. This is the
+  project's optional Playwright path (see `scrapers/base.py`).
+- The House is a Next.js app whose data is embedded as JSON in the page's
+  `__NEXT_DATA__` script tag, so it needs no JavaScript execution.
+- Subcommittees are included (prefixed with their parent committee name).
+- Senate leadership roles are not published on the senators list page (left as
+  "Member"); the House does publish leadership roles.
+- Member email/phone are not on the list pages and are left empty.
+- A handful of members have no committee assignment (transition period).
 
 ## Automation
 

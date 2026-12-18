@@ -1,7 +1,8 @@
 requests>=2.31
 beautifulsoup4>=4.12
 lxml>=4.9
-# Optional: only needed for JavaScript-rendered state sites.
-# playwright>=1.40
+# Needed for sites that challenge plain HTTP clients (e.g. Sucuri) or render
+# client-side. Install the browser with: playwright install chromium
+playwright>=1.40
 # pytest is only needed for the test suite.
 pytest>=7.4

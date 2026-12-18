@@ -116,6 +116,56 @@ def utcnow_iso() -> str:
     return _dt.datetime.now(_dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
 
 
+#: A realistic browser User-Agent used for headless fetching. WAFs such as
+#: Sucuri behave differently for custom (non-browser) user agents.
+BROWSER_USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/120.0 Safari/537.36"
+)
+
+
+def fetch_with_browser(
+    urls: List[str],
+    user_agent: str = BROWSER_USER_AGENT,
+    settle_ms: int = 5000,
+) -> List[str]:
+    """Fetch one or more URLs with a headless browser and return their HTML.
+
+    Used only for sites that challenge plain HTTP clients (e.g. Sucuri
+    CloudProxy) or render content client-side. Requires ``playwright`` and a
+    browser::
+
+        pip install playwright && playwright install chromium
+
+    A single browser context is reused across URLs so that a JavaScript
+    challenge cookie set on the first request carries over to the rest.
+    """
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError as exc:  # pragma: no cover
+        raise RuntimeError(
+            "Playwright is required for this site. Install it with "
+            "`pip install playwright && playwright install chromium`."
+        ) from exc
+
+    results: List[str] = []
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        context = browser.new_context(user_agent=user_agent)
+        page = context.new_page()
+        for url in urls:
+            page.goto(url, wait_until="domcontentloaded", timeout=30000)
+            # Give a JavaScript challenge (e.g. Sucuri) time to run and reload.
+            page.wait_for_timeout(settle_ms)
+            try:
+                page.wait_for_load_state("networkidle", timeout=15000)
+            except Exception:  # noqa: BLE001 - best effort; content may already be ready
+                pass
+            results.append(page.content())
+        browser.close()
+    return results
+
+
 # ---------------------------------------------------------------------------
 # Schema validation
 # ---------------------------------------------------------------------------

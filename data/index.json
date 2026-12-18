@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:53:12Z",
+  "generated_at": "2026-12-18T14:11:32Z",
   "states": [
     {
       "state": "AR",
@@ -38,6 +38,19 @@
         "upper": "https://legislature.maine.gov/senate/district-listing/9526",
         "lower": "https://legislature.maine.gov/house/Home/ExportActiveMembers?format=csv",
         "committees": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint?Legislature=133"
+      }
+    },
+    {
+      "state": "OK",
+      "state_name": "Oklahoma",
+      "upper_count": 48,
+      "lower_count": 101,
+      "committee_count": 76,
+      "last_scraped": "2026-12-18T14:09:05Z",
+      "source_urls": {
+        "upper": "https://oksenate.gov/senators",
+        "lower": "https://www.okhouse.gov/representatives",
+        "committees": "https://www.okhouse.gov/committees"
       }
     }
   ]

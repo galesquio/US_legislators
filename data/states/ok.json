@@ -1,0 +1,3535 @@
+{
+  "state": "OK",
+  "state_name": "Oklahoma",
+  "last_scraped": "2026-12-18T14:09:05Z",
+  "session": "2027 Regular Session",
+  "chambers": {
+    "upper": {
+      "name": "Senate",
+      "source_url": "https://oksenate.gov/senators",
+      "expected_count": 48,
+      "members": [
+        {
+          "id": "ok-upper-district-14",
+          "name": "Jerry Alvord",
+          "party": "Republican",
+          "district": "14",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/jerry-alvord",
+          "committees": [
+            "Aeronautics and Transportation",
+            "Business and Insurance",
+            "Local and County Government"
+          ]
+        },
+        {
+          "id": "ok-upper-district-1",
+          "name": "Micheal Bergstrom",
+          "party": "Republican",
+          "district": "1",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/micheal-bergstrom",
+          "committees": [
+            "Administrative Rules",
+            "Aeronautics and Transportation",
+            "Retirement and Government Resources",
+            "Rules"
+          ]
+        },
+        {
+          "id": "ok-upper-district-16",
+          "name": "Mary B. Boren",
+          "party": "Democrat",
+          "district": "16",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/mary-b-boren",
+          "committees": [
+            "Energy",
+            "Judiciary",
+            "Retirement and Government Resources",
+            "Rules",
+            "Technology and Telecommunications"
+          ]
+        },
+        {
+          "id": "ok-upper-district-44",
+          "name": "Michael Brooks",
+          "party": "Democrat",
+          "district": "44",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/michael-brooks",
+          "committees": [
+            "Administrative Rules",
+            "Appropriations",
+            "Business and Insurance",
+            "Judiciary",
+            "Public Safety"
+          ]
+        },
+        {
+          "id": "ok-upper-district-6",
+          "name": "David Bullard",
+          "party": "Republican",
+          "district": "6",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/david-bullard",
+          "committees": [
+            "Agriculture and Wildlife",
+            "Retirement and Government Resources",
+            "Rules",
+            "Technology and Telecommunications"
+          ]
+        },
+        {
+          "id": "ok-upper-district-5",
+          "name": "George Burns",
+          "party": "Republican",
+          "district": "5",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/george-burns",
+          "committees": [
+            "Administrative Rules",
+            "Agriculture and Wildlife",
+            "Local and County Government",
+            "Retirement and Government Resources"
+          ]
+        },
+        {
+          "id": "ok-upper-district-10",
+          "name": "Bill Coleman",
+          "party": "Republican",
+          "district": "10",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/bill-coleman",
+          "committees": [
+            "Business and Insurance",
+            "Economic Development, Workforce and Tourism",
+            "Health and Human Services",
+            "Rules"
+          ]
+        },
+        {
+          "id": "ok-upper-district-29",
+          "name": "Julie Daniels",
+          "party": "Republican",
+          "district": "29",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/julie-daniels",
+          "committees": [
+            "Rules"
+          ]
+        },
+        {
+          "id": "ok-upper-district-35",
+          "name": "Jo Anna Dossett",
+          "party": "Democrat",
+          "district": "35",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/jo-anna-dossett",
+          "committees": [
+            "Aeronautics and Transportation",
+            "Appropriations",
+            "Education",
+            "Energy",
+            "Health and Human Services"
+          ]
+        },
+        {
+          "id": "ok-upper-district-32",
+          "name": "Curtis Erwin",
+          "party": "Republican",
+          "district": "32",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/curtis-erwin",
+          "committees": []
+        },
+        {
+          "id": "ok-upper-district-34",
+          "name": "Aaron Forst",
+          "party": "Republican",
+          "district": "34",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/aaron-forst",
+          "committees": []
+        },
+        {
+          "id": "ok-upper-district-9",
+          "name": "Avery Frix",
+          "party": "Republican",
+          "district": "9",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/avery-frix",
+          "committees": [
+            "Aeronautics and Transportation",
+            "Economic Development, Workforce and Tourism",
+            "Energy"
+          ]
+        },
+        {
+          "id": "ok-upper-district-33",
+          "name": "Christi Gillespie",
+          "party": "Republican",
+          "district": "33",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/christi-gillespie",
+          "committees": [
+            "Economic Development, Workforce and Tourism",
+            "Revenue and Taxation",
+            "Technology and Telecommunications"
+          ]
+        },
+        {
+          "id": "ok-upper-district-12",
+          "name": "Todd Gollihare",
+          "party": "Republican",
+          "district": "12",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/todd-gollihare",
+          "committees": [
+            "Select Committee",
+            "Appropriations",
+            "Judiciary",
+            "Revenue and Taxation",
+            "Technology and Telecommunications"
+          ]
+        },
+        {
+          "id": "ok-upper-district-11",
+          "name": "Regina Goodwin",
+          "party": "Democrat",
+          "district": "11",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/regina-goodwin",
+          "committees": [
+            "Aeronautics and Transportation",
+            "Appropriations",
+            "Economic Development, Workforce and Tourism",
+            "Local and County Government",
+            "Public Safety"
+          ]
+        },
+        {
+          "id": "ok-upper-district-28",
+          "name": "Grant Green",
+          "party": "Republican",
+          "district": "28",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/grant-green",
+          "committees": [
+            "Agriculture and Wildlife",
+            "Appropriations",
+            "Economic Development, Workforce and Tourism",
+            "Energy",
+            "Rules"
+          ]
+        },
+        {
+          "id": "ok-upper-district-21",
+          "name": "Randy Grellner",
+          "party": "Republican",
+          "district": "21",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/randy-grellner",
+          "committees": [
+            "Agriculture and Wildlife",
+            "Business and Insurance",
+            "Retirement and Government Resources"
+          ]
+        },
+        {
+          "id": "ok-upper-district-25",
+          "name": "Brian Guthrie",
+          "party": "Republican",
+          "district": "25",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/brian-guthrie",
+          "committees": [
+            "Aeronautics and Transportation",
+            "Business and Insurance",
+            "Economic Development, Workforce and Tourism"
+          ]
+        },
+        {
+          "id": "ok-upper-district-20",
+          "name": "Chuck Hall",
+          "party": "Republican",
+          "district": "20",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/chuck-hall",
+          "committees": [
+            "Select Committee",
+            "Appropriations",
+            "Revenue and Taxation",
+            "Rules"
+          ]
+        },
+        {
+          "id": "ok-upper-district-7",
+          "name": "Warren Hamilton",
+          "party": "Republican",
+          "district": "7",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/warren-hamilton",
+          "committees": [
+            "Local and County Government",
+            "Public Safety",
+            "Revenue and Taxation",
+            "Rules",
+            "Veterans and Military Affairs"
+          ]
+        },
+        {
+          "id": "ok-upper-district-36",
+          "name": "John Haste",
+          "party": "Republican",
+          "district": "36",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/john-haste",
+          "committees": [
+            "Select Committee",
+            "Appropriations",
+            "Health and Human Services"
+          ]
+        },
+        {
+          "id": "ok-upper-district-18",
+          "name": "Tyler Herring",
+          "party": "Republican",
+          "district": "18",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/tyler-herring",
+          "committees": []
+        },
+        {
+          "id": "ok-upper-district-40",
+          "name": "Carri Hicks",
+          "party": "Democrat",
+          "district": "40",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/carri-hicks",
+          "committees": [
+            "Agriculture and Wildlife",
+            "Appropriations",
+            "Education",
+            "Health and Human Services",
+            "Rules",
+            "Technology and Telecommunications"
+          ]
+        },
+        {
+          "id": "ok-upper-district-47",
+          "name": "Kelly Hines",
+          "party": "Republican",
+          "district": "47",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/kelly-hines",
+          "committees": [
+            "Aeronautics and Transportation",
+            "Education",
+            "Veterans and Military Affairs"
+          ]
+        },
+        {
+          "id": "ok-upper-district-31",
+          "name": "Spencer Kern",
+          "party": "Republican",
+          "district": "31",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/spencer-kern",
+          "committees": [
+            "Agriculture and Wildlife",
+            "Energy",
+            "Public Safety"
+          ]
+        },
+        {
+          "id": "ok-upper-district-30",
+          "name": "Julia Kirt",
+          "party": "Democrat",
+          "district": "30",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/julia-kirt",
+          "committees": [
+            "Select Committee",
+            "Appropriations",
+            "Economic Development, Workforce and Tourism",
+            "Retirement and Government Resources",
+            "Revenue and Taxation",
+            "Veterans and Military Affairs"
+          ]
+        },
+        {
+          "id": "ok-upper-district-8",
+          "name": "Bryan Logan",
+          "party": "Republican",
+          "district": "8",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/bryan-logan",
+          "committees": [
+            "Agriculture and Wildlife",
+            "Local and County Government",
+            "Technology and Telecommunications"
+          ]
+        },
+        {
+          "id": "ok-upper-district-46",
+          "name": "Mark Mann",
+          "party": "Democrat",
+          "district": "46",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/mark-mann",
+          "committees": [
+            "Business and Insurance",
+            "Education",
+            "Revenue and Taxation",
+            "Veterans and Military Affairs"
+          ]
+        },
+        {
+          "id": "ok-upper-district-3",
+          "name": "Julie McIntosh",
+          "party": "Republican",
+          "district": "3",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/julie-mcintosh",
+          "committees": [
+            "Energy",
+            "Health and Human Services",
+            "Retirement and Government Resources"
+          ]
+        },
+        {
+          "id": "ok-upper-district-27",
+          "name": "Casey Murdock",
+          "party": "Republican",
+          "district": "27",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/casey-murdock",
+          "committees": [
+            "Agriculture and Wildlife",
+            "Appropriations",
+            "Energy",
+            "Public Safety",
+            "Rules"
+          ]
+        },
+        {
+          "id": "ok-upper-district-48",
+          "name": "Nikki Nice",
+          "party": "Democrat",
+          "district": "48",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/nikki-nice",
+          "committees": [
+            "Administrative Rules",
+            "Agriculture and Wildlife",
+            "Health and Human Services",
+            "Local and County Government"
+          ]
+        },
+        {
+          "id": "ok-upper-district-24",
+          "name": "Jon Painter",
+          "party": "Republican",
+          "district": "24",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/jon-painter",
+          "committees": []
+        },
+        {
+          "id": "ok-upper-district-23",
+          "name": "Lonnie Paxton",
+          "party": "Republican",
+          "district": "23",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/lonnie-paxton",
+          "committees": []
+        },
+        {
+          "id": "ok-upper-district-19",
+          "name": "Roland Pederson",
+          "party": "Republican",
+          "district": "19",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/roland-pederson",
+          "committees": [
+            "Agriculture and Wildlife",
+            "Appropriations",
+            "Education",
+            "Veterans and Military Affairs"
+          ]
+        },
+        {
+          "id": "ok-upper-district-41",
+          "name": "Adam Pugh",
+          "party": "Republican",
+          "district": "41",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/adam-pugh",
+          "committees": [
+            "Aeronautics and Transportation",
+            "Appropriations",
+            "Business and Insurance",
+            "Education",
+            "Health and Human Services"
+          ]
+        },
+        {
+          "id": "ok-upper-district-39",
+          "name": "Dave Rader",
+          "party": "Republican",
+          "district": "39",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/dave-rader",
+          "committees": [
+            "Appropriations",
+            "Education",
+            "Energy",
+            "Revenue and Taxation",
+            "Rules"
+          ]
+        },
+        {
+          "id": "ok-upper-district-37",
+          "name": "Aaron Reinhardt",
+          "party": "Republican",
+          "district": "37",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/aaron-reinhardt",
+          "committees": [
+            "Appropriations",
+            "Business and Insurance",
+            "Education",
+            "Health and Human Services"
+          ]
+        },
+        {
+          "id": "ok-upper-district-45",
+          "name": "Paul Rosino",
+          "party": "Republican",
+          "district": "45",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/paul-rosino",
+          "committees": [
+            "Select Committee",
+            "Appropriations",
+            "Health and Human Services",
+            "Judiciary",
+            "Rules",
+            "Technology and Telecommunications"
+          ]
+        },
+        {
+          "id": "ok-upper-district-43",
+          "name": "Kendal Sacchieri",
+          "party": "Republican",
+          "district": "43",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/kendal-sacchieri",
+          "committees": [
+            "Administrative Rules",
+            "Appropriations",
+            "Education",
+            "Local and County Government",
+            "Revenue and Taxation"
+          ]
+        },
+        {
+          "id": "ok-upper-district-2",
+          "name": "Ally Seifried",
+          "party": "Republican",
+          "district": "2",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/ally-seifried",
+          "committees": [
+            "Aeronautics and Transportation",
+            "Appropriations",
+            "Education",
+            "Rules",
+            "Technology and Telecommunications"
+          ]
+        },
+        {
+          "id": "ok-upper-district-15",
+          "name": "Lisa Standridge",
+          "party": "Republican",
+          "district": "15",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/lisa-standridge",
+          "committees": [
+            "Business and Insurance",
+            "Health and Human Services",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "ok-upper-district-42",
+          "name": "Brenda Stanley",
+          "party": "Republican",
+          "district": "42",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/brenda-stanley",
+          "committees": [
+            "Select Committee",
+            "Appropriations",
+            "Health and Human Services",
+            "Local and County Government",
+            "Rules",
+            "Veterans and Military Affairs"
+          ]
+        },
+        {
+          "id": "ok-upper-district-22",
+          "name": "Kristen Thompson",
+          "party": "Republican",
+          "district": "22",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/kristen-thompson",
+          "committees": [
+            "Appropriations",
+            "Economic Development, Workforce and Tourism",
+            "Energy",
+            "Health and Human Services",
+            "Rules"
+          ]
+        },
+        {
+          "id": "ok-upper-district-38",
+          "name": "Rick Vernon",
+          "party": "Republican",
+          "district": "38",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/rick-vernon",
+          "committees": []
+        },
+        {
+          "id": "ok-upper-district-26",
+          "name": "Jessica Winegeart",
+          "party": "Republican",
+          "district": "26",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/jessica-winegeart",
+          "committees": []
+        },
+        {
+          "id": "ok-upper-district-13",
+          "name": "Jonathan Wingard",
+          "party": "Republican",
+          "district": "13",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/jonathan-wingard",
+          "committees": [
+            "Agriculture and Wildlife",
+            "Public Safety",
+            "Veterans and Military Affairs"
+          ]
+        },
+        {
+          "id": "ok-upper-district-17",
+          "name": "Justin Wood",
+          "party": "Republican",
+          "district": "17",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/justin-wood",
+          "committees": []
+        },
+        {
+          "id": "ok-upper-district-4",
+          "name": "Tom Woods",
+          "party": "Republican",
+          "district": "4",
+          "chamber": "upper",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://oksenate.gov/senators/tom-woods",
+          "committees": [
+            "Agriculture and Wildlife",
+            "Appropriations",
+            "Economic Development, Workforce and Tourism",
+            "Energy",
+            "Veterans and Military Affairs"
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "name": "House of Representatives",
+      "source_url": "https://www.okhouse.gov/representatives",
+      "expected_count": 101,
+      "members": [
+        {
+          "id": "ok-lower-district-50",
+          "name": "Stacy Jo Adams",
+          "party": "Republican",
+          "district": "50",
+          "chamber": "lower",
+          "role": "Assistant Majority Whip",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/stacy-adams",
+          "committees": [
+            "Commerce & Economic Development Oversight",
+            "Conference Committee on Commerce and Economic Development Oversight",
+            "Conference Committee on Health and Human Services Oversight",
+            "Government Oversight — General Government",
+            "Health and Human Services Oversight",
+            "Commerce & Economic Development Oversight — Insurance"
+          ]
+        },
+        {
+          "id": "ok-lower-district-89",
+          "name": "Arturo Alonso Sandoval",
+          "party": "Democrat",
+          "district": "89",
+          "chamber": "lower",
+          "role": "Minority Caucus Secretary",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/arturo-alonsosandoval",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-55",
+          "name": "Nick Archer",
+          "party": "Republican",
+          "district": "55",
+          "chamber": "lower",
+          "role": "Oversight Committee Chair",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/nick-archer",
+          "committees": [
+            "Conference Committee on Energy and Natural Resources Oversight",
+            "Energy and Natural Resources Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-24",
+          "name": "Chris Banning",
+          "party": "Republican",
+          "district": "24",
+          "chamber": "lower",
+          "role": "Oversight Committee Chair",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/chris-banning",
+          "committees": [
+            "Commerce & Economic Development Oversight",
+            "Conference Committee on Commerce and Economic Development Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-7",
+          "name": "Steve Bashore",
+          "party": "Republican",
+          "district": "7",
+          "chamber": "lower",
+          "role": "Majority Deputy Floor Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/steve-bashore",
+          "committees": [
+            "Conference Committee on Education Oversight",
+            "Education Oversight",
+            "Joint Committee on State-Tribal Relations",
+            "Legislative Office of Fiscal Transparency (LOFT)",
+            "Education Oversight — Postsecondary Education"
+          ]
+        },
+        {
+          "id": "ok-lower-district-53",
+          "name": "Jason Blair",
+          "party": "Republican",
+          "district": "53",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/jason-blair",
+          "committees": [
+            "Appropriations and Budget — A&B Transportation Subcommittee",
+            "Appropriations and Budget",
+            "GCCA"
+          ]
+        },
+        {
+          "id": "ok-lower-district-78",
+          "name": "Meloyde Blancett",
+          "party": "Democrat",
+          "district": "78",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/meloyde-blancett",
+          "committees": [
+            "Health and Human Services Oversight — Children, Youth and Family Services"
+          ]
+        },
+        {
+          "id": "ok-lower-district-38",
+          "name": "Madison Bolay",
+          "party": "Republican",
+          "district": "38",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/madison-bolay",
+          "committees": [
+            "Appropriations and Budget — A&B Finance Subcommittee",
+            "Appropriations and Budget",
+            "GCCA"
+          ]
+        },
+        {
+          "id": "ok-lower-district-85",
+          "name": "Chelsey Branham",
+          "party": "Democrat",
+          "district": "85",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/chelsey-branham",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-19",
+          "name": "Michael Brittingham",
+          "party": "Republican",
+          "district": "19",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/michael-brittingham",
+          "committees": [
+            "Conference Committee on Government Oversight",
+            "Government Oversight — County and Municipal Government",
+            "Government Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-99",
+          "name": "Herschel Brown",
+          "party": "Democrat",
+          "district": "99",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/herschel-brown",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-63",
+          "name": "Trey Caldwell",
+          "party": "Republican",
+          "district": "63",
+          "chamber": "lower",
+          "role": "Appropriations and Budget Committee Chair",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/trey-caldwell",
+          "committees": [
+            "Appropriations and Budget",
+            "GCCA",
+            "Legislative Evaluation and Development (LEAD)",
+            "Legislative Office of Fiscal Transparency (LOFT)"
+          ]
+        },
+        {
+          "id": "ok-lower-district-49",
+          "name": "Josh Cantrell",
+          "party": "Republican",
+          "district": "49",
+          "chamber": "lower",
+          "role": "Assistant Majority Whip",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/josh-cantrell",
+          "committees": [
+            "Conference Committee on Health and Human Services Oversight",
+            "Health and Human Services Oversight",
+            "Health and Human Services Oversight — Regulated and Controlled Substances"
+          ]
+        },
+        {
+          "id": "ok-lower-district-12",
+          "name": "Mark Chapman",
+          "party": "Republican",
+          "district": "12",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/mark-chapman",
+          "committees": [
+            "Conference Committee on Energy and Natural Resources Oversight",
+            "Energy and Natural Resources Oversight",
+            "Energy and Natural Resources Oversight — Utilities"
+          ]
+        },
+        {
+          "id": "ok-lower-district-71",
+          "name": "Amanda Clinton",
+          "party": "Democrat",
+          "district": "71",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/amanda-clinton",
+          "committees": [
+            "Government Oversight — State Powers"
+          ]
+        },
+        {
+          "id": "ok-lower-district-6",
+          "name": "Rusty Cornwell",
+          "party": "Republican",
+          "district": "6",
+          "chamber": "lower",
+          "role": "Assistant Majority Whip",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/rusty-cornwell",
+          "committees": [
+            "Conference Committee on Energy and Natural Resources Oversight",
+            "Energy and Natural Resources Oversight",
+            "Energy and Natural Resources Oversight — Wildlife"
+          ]
+        },
+        {
+          "id": "ok-lower-district-41",
+          "name": "Denise Crosswhite Hader",
+          "party": "Republican",
+          "district": "41",
+          "chamber": "lower",
+          "role": "Majority Caucus Chair",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/denise-crosswhitehader",
+          "committees": [
+            "Conference Committee on Government Oversight",
+            "Government Oversight — Elections and Ethics",
+            "Government Oversight",
+            "Legislative Office of Fiscal Transparency (LOFT)"
+          ]
+        },
+        {
+          "id": "ok-lower-district-4",
+          "name": "Bob Ed Culver",
+          "party": "Republican",
+          "district": "4",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/bob-culver",
+          "committees": [
+            "Appropriations and Budget — A&B Judiciary Subcommittee",
+            "Appropriations and Budget",
+            "Conference Committee on Judiciary and Public Safety Oversight",
+            "GCCA",
+            "Judiciary and Public Safety Oversight — Judiciary - Civil",
+            "Judiciary and Public Safety Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-44",
+          "name": "Jared Deck",
+          "party": "Democrat",
+          "district": "44",
+          "chamber": "lower",
+          "role": "Minority Caucus Chair",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/jared-deck",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-69",
+          "name": "Sheila Dills",
+          "party": "Republican",
+          "district": "69",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/sheila-dills",
+          "committees": [
+            "Commerce & Economic Development Oversight — Business",
+            "Commerce & Economic Development Oversight",
+            "Conference Committee on Commerce and Economic Development Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-59",
+          "name": "Mike Dobrinski",
+          "party": "Republican",
+          "district": "59",
+          "chamber": "lower",
+          "role": "Majority Whip",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/mike-dobrinski",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-93",
+          "name": "Mickey Dollens",
+          "party": "Democrat",
+          "district": "93",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/mickey-dollens",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-31",
+          "name": "Collin Duel",
+          "party": "Republican",
+          "district": "31",
+          "chamber": "lower",
+          "role": "Majority Deputy Floor Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/collin-duel",
+          "committees": [
+            "Conference Committee on Judiciary and Public Safety Oversight",
+            "Judiciary and Public Safety Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-22",
+          "name": "Ryan Eaves",
+          "party": "Republican",
+          "district": "22",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/ryan-eaves",
+          "committees": [
+            "Appropriations and Budget — A&B Education Subcommittee",
+            "Appropriations and Budget",
+            "Government Oversight — Banking, Financial Services and Pensions",
+            "Conference Committee on Government Oversight",
+            "GCCA",
+            "Government Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-76",
+          "name": "Ross Ford",
+          "party": "Republican",
+          "district": "76",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/ross-ford",
+          "committees": [
+            "Appropriations and Budget — A&B Public Safety Subcommittee",
+            "Appropriations and Budget",
+            "Conference Committee on Judiciary and Public Safety Oversight",
+            "GCCA",
+            "Judiciary and Public Safety Oversight — Judiciary - Criminal",
+            "Judiciary and Public Safety Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-94",
+          "name": "Andy Fugate",
+          "party": "Democrat",
+          "district": "94",
+          "chamber": "lower",
+          "role": "Minority Floor Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/andy-fugate",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-77",
+          "name": "Kristina Gabriel",
+          "party": "Democrat",
+          "district": "77",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/kristina-gabriel",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-8",
+          "name": "Tom Gann",
+          "party": "Republican",
+          "district": "8",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/tom-gann",
+          "committees": [
+            "Government Oversight — State Powers"
+          ]
+        },
+        {
+          "id": "ok-lower-district-83",
+          "name": "Dalton Gau",
+          "party": "Democrat",
+          "district": "83",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/dalton-gau",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-36",
+          "name": "John George",
+          "party": "Republican",
+          "district": "36",
+          "chamber": "lower",
+          "role": "Oversight Committee Chair",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/john-george",
+          "committees": [
+            "Conference Committee on Government Oversight",
+            "Government Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-100",
+          "name": "Chaunté Gilmore",
+          "party": "Democrat",
+          "district": "100",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/chaunte-gilmore",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-90",
+          "name": "Emily Gise",
+          "party": "Republican",
+          "district": "90",
+          "chamber": "lower",
+          "role": "Assistant Majority Whip",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/emily-gise",
+          "committees": [
+            "Appropriations and Budget — A&B Human Services Subcommittee",
+            "Appropriations and Budget",
+            "Health and Human Services Oversight — Children, Youth and Family Services",
+            "Commerce & Economic Development Oversight",
+            "Conference Committee on Commerce and Economic Development Oversight",
+            "GCCA",
+            "Commerce & Economic Development Oversight — Government Modernization and Technology"
+          ]
+        },
+        {
+          "id": "ok-lower-district-37",
+          "name": "Spencer Grace",
+          "party": "Republican",
+          "district": "37",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/spencer-grace",
+          "committees": [
+            "Conference Committee on Energy and Natural Resources Oversight",
+            "Energy and Natural Resources Oversight",
+            "Energy and Natural Resources Oversight — Wildlife"
+          ]
+        },
+        {
+          "id": "ok-lower-district-17",
+          "name": "Jim Grego",
+          "party": "Republican",
+          "district": "17",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/jim-grego",
+          "committees": [
+            "Appropriations and Budget — A&B Natural Resources Subcommittee",
+            "Appropriations and Budget",
+            "GCCA"
+          ]
+        },
+        {
+          "id": "ok-lower-district-67",
+          "name": "Rob Hall",
+          "party": "Republican",
+          "district": "67",
+          "chamber": "lower",
+          "role": "Oversight Committee Chair",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/rob-hall",
+          "committees": [
+            "Conference Committee on Education Oversight",
+            "Education Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-86",
+          "name": "David Hardin",
+          "party": "Republican",
+          "district": "86",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/david-hardin",
+          "committees": [
+            "Conference Committee on Judiciary and Public Safety Oversight",
+            "Joint Committee on State-Tribal Relations",
+            "Judiciary and Public Safety Oversight",
+            "Legislative Office of Fiscal Transparency (LOFT)",
+            "Judiciary and Public Safety Oversight — Public Safety"
+          ]
+        },
+        {
+          "id": "ok-lower-district-39",
+          "name": "Erick Harris",
+          "party": "Republican",
+          "district": "39",
+          "chamber": "lower",
+          "role": "Rules Committee Chair",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/erick-harris",
+          "committees": [
+            "Conference Committee on Judiciary and Public Safety Oversight",
+            "Conference Committee on Rules",
+            "Judiciary and Public Safety Oversight — Judiciary - Civil",
+            "Judiciary and Public Safety Oversight",
+            "Rules"
+          ]
+        },
+        {
+          "id": "ok-lower-district-13",
+          "name": "Neil Hays",
+          "party": "Republican",
+          "district": "13",
+          "chamber": "lower",
+          "role": "Majority Caucus Vice Chair",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/neil-hays",
+          "committees": [
+            "Conference Committee on Government Oversight",
+            "Conference Committee on Health and Human Services Oversight",
+            "Government Oversight",
+            "Health and Human Services Oversight",
+            "Health and Human Services Oversight — Regulated and Controlled Substances"
+          ]
+        },
+        {
+          "id": "ok-lower-district-87",
+          "name": "Ellyn Hefner",
+          "party": "Democrat",
+          "district": "87",
+          "chamber": "lower",
+          "role": "Minority Caucus Vice Chair",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/ellyn-hefner",
+          "committees": [
+            "Select Committee to Review Mental Health Finances",
+            "Task Force on Rethinking Paying Subminimal Wage for Persons with Disabilities"
+          ]
+        },
+        {
+          "id": "ok-lower-district-29",
+          "name": "Kyle Hilbert",
+          "party": "Republican",
+          "district": "29",
+          "chamber": "lower",
+          "role": "Speaker of the House",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/kyle-hilbert",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-23",
+          "name": "Derrick Hildebrant",
+          "party": "Republican",
+          "district": "23",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/derrick-hildebrant",
+          "committees": [
+            "Conference Committee on Education Oversight",
+            "Education Oversight",
+            "Government Oversight — General Government",
+            "Education Oversight — Postsecondary Education",
+            "Health and Human Services Oversight — Veteran and Military Affairs"
+          ]
+        },
+        {
+          "id": "ok-lower-district-33",
+          "name": "Molly Jenkins",
+          "party": "Republican",
+          "district": "33",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/molly-jenkins",
+          "committees": [
+            "Commerce & Economic Development Oversight",
+            "Conference Committee on Commerce and Economic Development Oversight",
+            "Commerce & Economic Development Oversight — Tourism"
+          ]
+        },
+        {
+          "id": "ok-lower-district-25",
+          "name": "Ronny Johns",
+          "party": "Republican",
+          "district": "25",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/ronny-johns",
+          "committees": [
+            "Education Oversight — Common Education",
+            "Conference Committee on Education Oversight",
+            "Education Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-40",
+          "name": "Kinsley Jordan",
+          "party": "Republican",
+          "district": "40",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/kinsley-jordan",
+          "committees": [
+            "Administrative Rules",
+            "Conference Committee on Administrative Rules",
+            "Legislative Evaluation and Development (LEAD)"
+          ]
+        },
+        {
+          "id": "ok-lower-district-11",
+          "name": "John Kane",
+          "party": "Republican",
+          "district": "11",
+          "chamber": "lower",
+          "role": "Appropriations and Budget Committee Vice Chair",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/john-kane",
+          "committees": [
+            "Appropriations and Budget",
+            "GCCA",
+            "Legislative Evaluation and Development (LEAD)",
+            "Legislative Office of Fiscal Transparency (LOFT)"
+          ]
+        },
+        {
+          "id": "ok-lower-district-60",
+          "name": "Mike Kelley",
+          "party": "Republican",
+          "district": "60",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/mike-kelley",
+          "committees": [
+            "Conference Committee on Government Oversight",
+            "Government Oversight — County and Municipal Government",
+            "Government Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-52",
+          "name": "Gerrid Kendrix",
+          "party": "Republican",
+          "district": "52",
+          "chamber": "lower",
+          "role": "Assistant Majority Floor Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/gerrid-kendrix",
+          "committees": [
+            "Administrative Rules",
+            "Conference Committee on Administrative Rules"
+          ]
+        },
+        {
+          "id": "ok-lower-district-54",
+          "name": "Heath Kufahl",
+          "party": "Republican",
+          "district": "54",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/heath-kufahl",
+          "committees": [
+            "Appropriations and Budget — A&B Education Subcommittee",
+            "Appropriations and Budget",
+            "GCCA"
+          ]
+        },
+        {
+          "id": "ok-lower-district-30",
+          "name": "Mark Lawson",
+          "party": "Republican",
+          "district": "30",
+          "chamber": "lower",
+          "role": "Majority Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/mark-lawson",
+          "committees": [
+            "Select Committee to Review Mental Health Finances"
+          ]
+        },
+        {
+          "id": "ok-lower-district-68",
+          "name": "Mike Lay",
+          "party": "Republican",
+          "district": "68",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/mike-lay",
+          "committees": [
+            "Commerce & Economic Development Oversight",
+            "Conference Committee on Commerce and Economic Development Oversight",
+            "Legislative Evaluation and Development (LEAD)",
+            "Commerce & Economic Development Oversight — Transportation"
+          ]
+        },
+        {
+          "id": "ok-lower-district-26",
+          "name": "Leah Longest",
+          "party": "Republican",
+          "district": "26",
+          "chamber": "lower",
+          "role": "Assistant Majority Whip",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/leah-longest",
+          "committees": [
+            "Appropriations and Budget — A&B Select Agencies Subcommittee",
+            "Appropriations and Budget",
+            "Conference Committee on Government Oversight",
+            "GCCA",
+            "Government Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-56",
+          "name": "Dick Lowe",
+          "party": "Republican",
+          "district": "56",
+          "chamber": "lower",
+          "role": "Assistant Majority Whip",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/dick-lowe",
+          "committees": [
+            "Education Oversight — Common Education",
+            "Conference Committee on Energy and Natural Resources Oversight",
+            "Energy and Natural Resources Oversight — Energy",
+            "Energy and Natural Resources Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-95",
+          "name": "Tegan Malone",
+          "party": "Democrat",
+          "district": "95",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/tegan-malone",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-101",
+          "name": "Robert Manger",
+          "party": "Republican",
+          "district": "101",
+          "chamber": "lower",
+          "role": "Oversight Committee Chair",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/robert-manger",
+          "committees": [
+            "Conference Committee on Judiciary and Public Safety Oversight",
+            "Judiciary and Public Safety Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-80",
+          "name": "Stan May",
+          "party": "Republican",
+          "district": "80",
+          "chamber": "lower",
+          "role": "Majority Caucus Chairman Emeritus",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/stan-may",
+          "committees": [
+            "Government Oversight — Banking, Financial Services and Pensions",
+            "Conference Committee on Government Oversight",
+            "Government Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-21",
+          "name": "Cody Maynard",
+          "party": "Republican",
+          "district": "21",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/cody-maynard",
+          "committees": [
+            "Appropriations and Budget — A&B Finance Subcommittee",
+            "Appropriations and Budget",
+            "GCCA"
+          ]
+        },
+        {
+          "id": "ok-lower-district-72",
+          "name": "Michelle McCane",
+          "party": "Democrat",
+          "district": "72",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/michelle-mccane",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-45",
+          "name": "Annie Menz",
+          "party": "Democrat",
+          "district": "45",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/annie-menz",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-82",
+          "name": "Nicole Miller",
+          "party": "Republican",
+          "district": "82",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/nicole-miller",
+          "committees": [
+            "Appropriations and Budget — A&B Transportation Subcommittee",
+            "Appropriations and Budget",
+            "GCCA"
+          ]
+        },
+        {
+          "id": "ok-lower-district-65",
+          "name": "Sam Mitchell",
+          "party": "Republican",
+          "district": "65",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/sam-mitchell",
+          "committees": [
+            "Conference Committee on Energy and Natural Resources Oversight",
+            "Energy and Natural Resources Oversight",
+            "Energy and Natural Resources Oversight — Utilities"
+          ]
+        },
+        {
+          "id": "ok-lower-district-57",
+          "name": "Anthony Moore",
+          "party": "Republican",
+          "district": "57",
+          "chamber": "lower",
+          "role": "Speaker Pro Tempore",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/anthony-moore",
+          "committees": [
+            "Select Committee to Review Mental Health Finances"
+          ]
+        },
+        {
+          "id": "ok-lower-district-16",
+          "name": "David Nelson",
+          "party": "Republican",
+          "district": "16",
+          "chamber": "lower",
+          "role": "Assistant Majority Whip",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/david-nelson",
+          "committees": [
+            "Health and Human Services Oversight — Veteran and Military Affairs"
+          ]
+        },
+        {
+          "id": "ok-lower-district-58",
+          "name": "Carl Newton",
+          "party": "Republican",
+          "district": "58",
+          "chamber": "lower",
+          "role": "Oversight Committee Chair",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/carl-newton",
+          "committees": [
+            "Appropriations and Budget — A&B Natural Resources Subcommittee",
+            "Appropriations and Budget",
+            "Conference Committee on Health and Human Services Oversight",
+            "GCCA",
+            "Health and Human Services Oversight",
+            "Health and Human Services Oversight — Public Health",
+            "Select Committee to Review Mental Health Finances"
+          ]
+        },
+        {
+          "id": "ok-lower-district-74",
+          "name": "Kevin Norwood",
+          "party": "Republican",
+          "district": "74",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/kevin-norwood",
+          "committees": [
+            "Education Oversight — Common Education",
+            "Conference Committee on Education Oversight",
+            "Education Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-2",
+          "name": "Jim Olsen",
+          "party": "Republican",
+          "district": "2",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/jim-olsen",
+          "committees": [
+            "Conference Committee on Government Oversight",
+            "Government Oversight — Elections and Ethics",
+            "Government Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-62",
+          "name": "Daniel Pae",
+          "party": "Republican",
+          "district": "62",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/daniel-pae",
+          "committees": [
+            "Appropriations and Budget — A&B Human Services Subcommittee",
+            "Appropriations and Budget",
+            "Health and Human Services Oversight — Children, Youth and Family Services",
+            "GCCA"
+          ]
+        },
+        {
+          "id": "ok-lower-district-61",
+          "name": "Kenton Patzkowsky",
+          "party": "Republican",
+          "district": "61",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/kenton-patzkowsky",
+          "committees": [
+            "Energy and Natural Resources Oversight — Agriculture",
+            "Conference Committee on Energy and Natural Resources Oversight",
+            "Energy and Natural Resources Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-84",
+          "name": "Jeffrey Perez",
+          "party": "Democrat",
+          "district": "84",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/jeffrey-perez",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-88",
+          "name": "Ellen Pogemiller",
+          "party": "Democrat",
+          "district": "88",
+          "chamber": "lower",
+          "role": "Assistant Minority Floor Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/ellen-pogemiller",
+          "committees": [
+            "Government Oversight — General Government",
+            "Health and Human Services Oversight — Public Health"
+          ]
+        },
+        {
+          "id": "ok-lower-district-79",
+          "name": "Melissa Provenzano",
+          "party": "Democrat",
+          "district": "79",
+          "chamber": "lower",
+          "role": "Minority Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/melissa-provenzano",
+          "committees": [
+            "Select Committee to Review Mental Health Finances"
+          ]
+        },
+        {
+          "id": "ok-lower-district-34",
+          "name": "Trish Ranson",
+          "party": "Democrat",
+          "district": "34",
+          "chamber": "lower",
+          "role": "Assistant Minority Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/trish-ranson",
+          "committees": [
+            "Select Committee to Review Mental Health Finances"
+          ]
+        },
+        {
+          "id": "ok-lower-district-42",
+          "name": "Cynthia Roe",
+          "party": "Republican",
+          "district": "42",
+          "chamber": "lower",
+          "role": "Majority Deputy Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/cynthia-roe",
+          "committees": [
+            "Conference Committee on Health and Human Services Oversight",
+            "Health and Human Services Oversight",
+            "Health and Human Services Oversight — Public Health",
+            "Select Committee to Review Mental Health Finances"
+          ]
+        },
+        {
+          "id": "ok-lower-district-46",
+          "name": "Jacob Rosecrants",
+          "party": "Democrat",
+          "district": "46",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/jacob-rosecrants",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-70",
+          "name": "Suzanne Schreiber",
+          "party": "Democrat",
+          "district": "70",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/suzanne-schreiber",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-91",
+          "name": "Roberto Seda",
+          "party": "Republican",
+          "district": "91",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/roberto-seda",
+          "committees": [
+            "Appropriations and Budget — A&B Health Subcommittee",
+            "Appropriations and Budget",
+            "GCCA"
+          ]
+        },
+        {
+          "id": "ok-lower-district-32",
+          "name": "Jim Shaw",
+          "party": "Republican",
+          "district": "32",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/jim-shaw",
+          "committees": [
+            "Conference Committee on Government Oversight",
+            "Government Oversight",
+            "Government Oversight — State Powers"
+          ]
+        },
+        {
+          "id": "ok-lower-district-18",
+          "name": "David Smith",
+          "party": "Republican",
+          "district": "18",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/david-smith",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-14",
+          "name": "Chris Sneed",
+          "party": "Republican",
+          "district": "14",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/chris-sneed",
+          "committees": [
+            "Commerce & Economic Development Oversight",
+            "Conference Committee on Commerce and Economic Development Oversight",
+            "Commerce & Economic Development Oversight — Insurance"
+          ]
+        },
+        {
+          "id": "ok-lower-district-66",
+          "name": "Clay Staires",
+          "party": "Republican",
+          "district": "66",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/clay-staires",
+          "committees": [
+            "Appropriations and Budget — A&B Select Agencies Subcommittee",
+            "Appropriations and Budget",
+            "Commerce & Economic Development Oversight",
+            "Conference Committee on Commerce and Economic Development Oversight",
+            "GCCA"
+          ]
+        },
+        {
+          "id": "ok-lower-district-43",
+          "name": "Jay Steagall",
+          "party": "Republican",
+          "district": "43",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/jay-steagall",
+          "committees": [
+            "Conference Committee on Government Oversight",
+            "Conference Committee on Judiciary and Public Safety Oversight",
+            "Government Oversight",
+            "Judiciary and Public Safety Oversight",
+            "Judiciary and Public Safety Oversight — Public Safety",
+            "Government Oversight — State Powers"
+          ]
+        },
+        {
+          "id": "ok-lower-district-27",
+          "name": "Danny Sterling",
+          "party": "Republican",
+          "district": "27",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/danny-sterling",
+          "committees": [
+            "Appropriations and Budget — A&B Judiciary Subcommittee",
+            "Appropriations and Budget",
+            "GCCA",
+            "Health and Human Services Oversight — Public Health"
+          ]
+        },
+        {
+          "id": "ok-lower-district-51",
+          "name": "Cole Stevens",
+          "party": "Republican",
+          "district": "51",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/cole-stevens",
+          "committees": [
+            "Commerce & Economic Development Oversight",
+            "Conference Committee on Commerce and Economic Development Oversight",
+            "Commerce & Economic Development Oversight — Transportation"
+          ]
+        },
+        {
+          "id": "ok-lower-district-73",
+          "name": "Ronald Stewart",
+          "party": "Democrat",
+          "district": "73",
+          "chamber": "lower",
+          "role": "Minority Whip",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/ronald-stewart",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-96",
+          "name": "Preston Stinson",
+          "party": "Republican",
+          "district": "96",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/preston-stinson",
+          "committees": [
+            "Appropriations and Budget — A&B Health Subcommittee",
+            "Appropriations and Budget",
+            "GCCA",
+            "Select Committee to Review Mental Health Finances"
+          ]
+        },
+        {
+          "id": "ok-lower-district-9",
+          "name": "Scotty Stokes",
+          "party": "Republican",
+          "district": "9",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/scotty-stokes",
+          "committees": [
+            "Appropriations and Budget — A&B General Government Subcommittee",
+            "Appropriations and Budget",
+            "GCCA"
+          ]
+        },
+        {
+          "id": "ok-lower-district-10",
+          "name": "Judd Strom",
+          "party": "Republican",
+          "district": "10",
+          "chamber": "lower",
+          "role": "Assistant Majority Floor Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/judd-strom",
+          "committees": [
+            "Appropriations and Budget — A&B General Government Subcommittee",
+            "Appropriations and Budget",
+            "GCCA",
+            "Government Oversight — General Government"
+          ]
+        },
+        {
+          "id": "ok-lower-district-64",
+          "name": "Kathy Suttles",
+          "party": "Democrat",
+          "district": "64",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/kathy-suttles",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-81",
+          "name": "Troy Talley",
+          "party": "Republican",
+          "district": "81",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/troy-talley",
+          "committees": [
+            "Commerce & Economic Development Oversight",
+            "Conference Committee on Commerce and Economic Development Oversight",
+            "Commerce & Economic Development Oversight — Government Modernization and Technology"
+          ]
+        },
+        {
+          "id": "ok-lower-district-47",
+          "name": "Toby Thompson",
+          "party": "Republican",
+          "district": "47",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/toby-thompson",
+          "committees": [
+            "Conference Committee on Energy and Natural Resources Oversight",
+            "Energy and Natural Resources Oversight — Energy",
+            "Energy and Natural Resources Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-97",
+          "name": "Aletia Timmons",
+          "party": "Democrat",
+          "district": "97",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/aletia-timmons",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-48",
+          "name": "Tammy Townley",
+          "party": "Republican",
+          "district": "48",
+          "chamber": "lower",
+          "role": "Assistant Majority Whip",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/tammy-townley",
+          "committees": [
+            "Commerce & Economic Development Oversight",
+            "Conference Committee on Commerce and Economic Development Oversight",
+            "Commerce & Economic Development Oversight — Tourism"
+          ]
+        },
+        {
+          "id": "ok-lower-district-35",
+          "name": "Dillon Travis",
+          "party": "Republican",
+          "district": "35",
+          "chamber": "lower",
+          "role": "Assistant Majority Whip",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/dillon-travis",
+          "committees": [
+            "Conference Committee on Energy and Natural Resources Oversight",
+            "Energy and Natural Resources Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-15",
+          "name": "Tim Turner",
+          "party": "Republican",
+          "district": "15",
+          "chamber": "lower",
+          "role": "Tribal and External Affairs",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/tim-turner",
+          "committees": [
+            "Appropriations and Budget — A&B Public Safety Subcommittee",
+            "Appropriations and Budget",
+            "Conference Committee on Judiciary and Public Safety Oversight",
+            "GCCA",
+            "Government Oversight — General Government",
+            "Joint Committee on State-Tribal Relations",
+            "Judiciary and Public Safety Oversight — Judiciary - Criminal",
+            "Judiciary and Public Safety Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-92",
+          "name": "Sam Wargin Grimaldo",
+          "party": "Democrat",
+          "district": "92",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/sam-wargingrimaldo",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-75",
+          "name": "Joe Watkins",
+          "party": "Democrat",
+          "district": "75",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/joe-watkins",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-5",
+          "name": "Josh West",
+          "party": "Republican",
+          "district": "5",
+          "chamber": "lower",
+          "role": "Majority Floor Leader",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/josh-west",
+          "committees": [
+            "Joint Committee on State-Tribal Relations",
+            "Select Committee to Review Mental Health Finances"
+          ]
+        },
+        {
+          "id": "ok-lower-district-3",
+          "name": "Rick West",
+          "party": "Republican",
+          "district": "3",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/rick-west",
+          "committees": [
+            "Energy and Natural Resources Oversight — Agriculture",
+            "Conference Committee on Energy and Natural Resources Oversight",
+            "Energy and Natural Resources Oversight",
+            "Government Oversight — State Powers"
+          ]
+        },
+        {
+          "id": "ok-lower-district-1",
+          "name": "Chris White",
+          "party": "Republican",
+          "district": "1",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/chris-white",
+          "committees": [
+            "Commerce & Economic Development Oversight — Business",
+            "Commerce & Economic Development Oversight",
+            "Conference Committee on Commerce and Economic Development Oversight"
+          ]
+        },
+        {
+          "id": "ok-lower-district-20",
+          "name": "Jonathan Wilk",
+          "party": "Republican",
+          "district": "20",
+          "chamber": "lower",
+          "role": "Majority Caucus Secretary/Treasurer",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/jonathan-wilk",
+          "committees": [
+            "Conference Committee on Rules",
+            "Rules"
+          ]
+        },
+        {
+          "id": "ok-lower-district-28",
+          "name": "Danny Williams",
+          "party": "Republican",
+          "district": "28",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/danny-williams",
+          "committees": []
+        },
+        {
+          "id": "ok-lower-district-98",
+          "name": "Gabe Woolley",
+          "party": "Republican",
+          "district": "98",
+          "chamber": "lower",
+          "role": "Member",
+          "email": null,
+          "phone": null,
+          "profile_url": "https://www.okhouse.gov/representatives/gabe-woolley",
+          "committees": [
+            "Health and Human Services Oversight — Children, Youth and Family Services",
+            "Conference Committee on Government Oversight",
+            "Government Oversight — General Government",
+            "Government Oversight"
+          ]
+        }
+      ]
+    }
+  },
+  "committees": [
+    {
+      "id": "ok-lower-ap-edu",
+      "name": "Appropriations and Budget — A&B Education Subcommittee",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Ryan Eaves",
+      "vice_chair": "Heath Kufahl",
+      "members": [
+        "Ryan Eaves",
+        "Heath Kufahl"
+      ]
+    },
+    {
+      "id": "ok-lower-ap-fin",
+      "name": "Appropriations and Budget — A&B Finance Subcommittee",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Cody Maynard",
+      "vice_chair": "Madison Bolay",
+      "members": [
+        "Cody Maynard",
+        "Madison Bolay"
+      ]
+    },
+    {
+      "id": "ok-lower-ap-gov",
+      "name": "Appropriations and Budget — A&B General Government Subcommittee",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Judd Strom",
+      "vice_chair": "Scotty Stokes",
+      "members": [
+        "Judd Strom",
+        "Scotty Stokes"
+      ]
+    },
+    {
+      "id": "ok-lower-ap-hlth",
+      "name": "Appropriations and Budget — A&B Health Subcommittee",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Preston Stinson",
+      "vice_chair": "Roberto Seda",
+      "members": [
+        "Preston Stinson",
+        "Roberto Seda"
+      ]
+    },
+    {
+      "id": "ok-lower-ap-human",
+      "name": "Appropriations and Budget — A&B Human Services Subcommittee",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Daniel Pae",
+      "vice_chair": "Emily Gise",
+      "members": [
+        "Daniel Pae",
+        "Emily Gise"
+      ]
+    },
+    {
+      "id": "ok-lower-ap-judic",
+      "name": "Appropriations and Budget — A&B Judiciary Subcommittee",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Danny Sterling",
+      "vice_chair": "Bob Ed Culver",
+      "members": [
+        "Danny Sterling",
+        "Bob Ed Culver"
+      ]
+    },
+    {
+      "id": "ok-lower-ap-natur",
+      "name": "Appropriations and Budget — A&B Natural Resources Subcommittee",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Jim Grego",
+      "vice_chair": "Carl Newton",
+      "members": [
+        "Jim Grego",
+        "Carl Newton"
+      ]
+    },
+    {
+      "id": "ok-lower-ap-psfty",
+      "name": "Appropriations and Budget — A&B Public Safety Subcommittee",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Ross Ford",
+      "vice_chair": "Tim Turner",
+      "members": [
+        "Ross Ford",
+        "Tim Turner"
+      ]
+    },
+    {
+      "id": "ok-lower-ap-select",
+      "name": "Appropriations and Budget — A&B Select Agencies Subcommittee",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Clay Staires",
+      "vice_chair": "Leah Longest",
+      "members": [
+        "Clay Staires",
+        "Leah Longest"
+      ]
+    },
+    {
+      "id": "ok-lower-ap-trans",
+      "name": "Appropriations and Budget — A&B Transportation Subcommittee",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Nicole Miller",
+      "vice_chair": "Jason Blair",
+      "members": [
+        "Nicole Miller",
+        "Jason Blair"
+      ]
+    },
+    {
+      "id": "ok-lower-admnrul",
+      "name": "Administrative Rules",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Gerrid Kendrix",
+      "vice_chair": "Kinsley Jordan",
+      "members": [
+        "Gerrid Kendrix",
+        "Kinsley Jordan"
+      ]
+    },
+    {
+      "id": "ok-lower-agri",
+      "name": "Energy and Natural Resources Oversight — Agriculture",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Kenton Patzkowsky",
+      "vice_chair": "Rick West",
+      "members": [
+        "Kenton Patzkowsky",
+        "Rick West"
+      ]
+    },
+    {
+      "id": "ok-lower-approp",
+      "name": "Appropriations and Budget",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Trey Caldwell",
+      "vice_chair": "John Kane",
+      "members": [
+        "Trey Caldwell",
+        "John Kane",
+        "Ryan Eaves",
+        "Heath Kufahl",
+        "Cody Maynard",
+        "Madison Bolay",
+        "Judd Strom",
+        "Scotty Stokes",
+        "Preston Stinson",
+        "Roberto Seda",
+        "Daniel Pae",
+        "Emily Gise",
+        "Danny Sterling",
+        "Bob Ed Culver",
+        "Jim Grego",
+        "Carl Newton",
+        "Ross Ford",
+        "Tim Turner",
+        "Clay Staires",
+        "Leah Longest",
+        "Nicole Miller",
+        "Jason Blair"
+      ]
+    },
+    {
+      "id": "ok-lower-bank",
+      "name": "Government Oversight — Banking, Financial Services and Pensions",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Stan May",
+      "vice_chair": null,
+      "members": [
+        "Stan May",
+        "Ryan Eaves"
+      ]
+    },
+    {
+      "id": "ok-lower-bus",
+      "name": "Commerce & Economic Development Oversight — Business",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Sheila Dills",
+      "vice_chair": "Chris White",
+      "members": [
+        "Sheila Dills",
+        "Chris White"
+      ]
+    },
+    {
+      "id": "ok-lower-child",
+      "name": "Health and Human Services Oversight — Children, Youth and Family Services",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Danny Sterling",
+      "vice_chair": "Daniel Pae",
+      "members": [
+        "Daniel Pae",
+        "Emily Gise",
+        "Gabe Woolley",
+        "Meloyde Blancett"
+      ]
+    },
+    {
+      "id": "ok-lower-cedos",
+      "name": "Commerce & Economic Development Oversight",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Chris Banning",
+      "vice_chair": "Clay Staires",
+      "members": [
+        "Chris Banning",
+        "Clay Staires",
+        "Sheila Dills",
+        "Chris White",
+        "Emily Gise",
+        "Troy Talley",
+        "Chris Sneed",
+        "Stacy Jo Adams",
+        "Tammy Townley",
+        "Molly Jenkins",
+        "Mike Lay",
+        "Cole Stevens"
+      ]
+    },
+    {
+      "id": "ok-lower-comed",
+      "name": "Education Oversight — Common Education",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Ronny Johns",
+      "vice_chair": "Kevin Norwood",
+      "members": [
+        "Dick Lowe",
+        "Ronny Johns",
+        "Kevin Norwood"
+      ]
+    },
+    {
+      "id": "ok-joint-cc-admin",
+      "name": "Conference Committee on Administrative Rules",
+      "chamber": "joint",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Gerrid Kendrix",
+      "vice_chair": "Kinsley Jordan",
+      "members": [
+        "Gerrid Kendrix",
+        "Kinsley Jordan"
+      ]
+    },
+    {
+      "id": "ok-joint-cc-ced",
+      "name": "Conference Committee on Commerce and Economic Development Oversight",
+      "chamber": "joint",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Chris Banning",
+      "vice_chair": "Clay Staires",
+      "members": [
+        "Chris Banning",
+        "Clay Staires",
+        "Stacy Jo Adams",
+        "Sheila Dills",
+        "Emily Gise",
+        "Molly Jenkins",
+        "Mike Lay",
+        "Chris Sneed",
+        "Cole Stevens",
+        "Troy Talley",
+        "Tammy Townley",
+        "Chris White"
+      ]
+    },
+    {
+      "id": "ok-joint-cc-edu",
+      "name": "Conference Committee on Education Oversight",
+      "chamber": "joint",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Rob Hall",
+      "vice_chair": "Ronny Johns",
+      "members": [
+        "Rob Hall",
+        "Ronny Johns",
+        "Steve Bashore",
+        "Derrick Hildebrant",
+        "Kevin Norwood"
+      ]
+    },
+    {
+      "id": "ok-joint-cc-enr",
+      "name": "Conference Committee on Energy and Natural Resources Oversight",
+      "chamber": "joint",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Nick Archer",
+      "vice_chair": "Dillon Travis",
+      "members": [
+        "Nick Archer",
+        "Dillon Travis",
+        "Mark Chapman",
+        "Rusty Cornwell",
+        "Spencer Grace",
+        "Dick Lowe",
+        "Sam Mitchell",
+        "Kenton Patzkowsky",
+        "Toby Thompson",
+        "Rick West"
+      ]
+    },
+    {
+      "id": "ok-joint-cc-gov",
+      "name": "Conference Committee on Government Oversight",
+      "chamber": "joint",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "John George",
+      "vice_chair": "Neil Hays",
+      "members": [
+        "Neil Hays",
+        "John George",
+        "Michael Brittingham",
+        "Denise Crosswhite Hader",
+        "Ryan Eaves",
+        "Mike Kelley",
+        "Leah Longest",
+        "Stan May",
+        "Jim Olsen",
+        "Jim Shaw",
+        "Jay Steagall",
+        "Gabe Woolley"
+      ]
+    },
+    {
+      "id": "ok-joint-cc-hhs",
+      "name": "Conference Committee on Health and Human Services Oversight",
+      "chamber": "joint",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Carl Newton",
+      "vice_chair": "Josh Cantrell",
+      "members": [
+        "Carl Newton",
+        "Josh Cantrell",
+        "Stacy Jo Adams",
+        "Neil Hays",
+        "Cynthia Roe"
+      ]
+    },
+    {
+      "id": "ok-joint-cc-jud",
+      "name": "Conference Committee on Judiciary and Public Safety Oversight",
+      "chamber": "joint",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Robert Manger",
+      "vice_chair": "Collin Duel",
+      "members": [
+        "Robert Manger",
+        "Collin Duel",
+        "Bob Ed Culver",
+        "Ross Ford",
+        "David Hardin",
+        "Erick Harris",
+        "Jay Steagall",
+        "Tim Turner"
+      ]
+    },
+    {
+      "id": "ok-joint-cc-rules",
+      "name": "Conference Committee on Rules",
+      "chamber": "joint",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Erick Harris",
+      "vice_chair": "Jonathan Wilk",
+      "members": [
+        "Erick Harris",
+        "Jonathan Wilk"
+      ]
+    },
+    {
+      "id": "ok-lower-county",
+      "name": "Government Oversight — County and Municipal Government",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Mike Kelley",
+      "vice_chair": "Michael Brittingham",
+      "members": [
+        "Mike Kelley",
+        "Michael Brittingham"
+      ]
+    },
+    {
+      "id": "ok-joint-jointectfh",
+      "name": "Early Childhood Task Force",
+      "chamber": "joint",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Trish Ranson",
+      "vice_chair": null,
+      "members": []
+    },
+    {
+      "id": "ok-lower-eduos",
+      "name": "Education Oversight",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Rob Hall",
+      "vice_chair": "Ronny Johns",
+      "members": [
+        "Rob Hall",
+        "Ronny Johns",
+        "Kevin Norwood",
+        "Derrick Hildebrant",
+        "Steve Bashore"
+      ]
+    },
+    {
+      "id": "ok-lower-ethics",
+      "name": "Government Oversight — Elections and Ethics",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Jim Olsen",
+      "vice_chair": "Denise Crosswhite Hader",
+      "members": [
+        "Jim Olsen",
+        "Denise Crosswhite Hader"
+      ]
+    },
+    {
+      "id": "ok-lower-energy",
+      "name": "Energy and Natural Resources Oversight — Energy",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Dick Lowe",
+      "vice_chair": "Toby Thompson",
+      "members": [
+        "Dick Lowe",
+        "Toby Thompson"
+      ]
+    },
+    {
+      "id": "ok-lower-enr",
+      "name": "Energy and Natural Resources Oversight",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Nick Archer",
+      "vice_chair": "Dillon Travis",
+      "members": [
+        "Nick Archer",
+        "Dillon Travis",
+        "Kenton Patzkowsky",
+        "Rick West",
+        "Mark Chapman",
+        "Sam Mitchell",
+        "Rusty Cornwell",
+        "Spencer Grace",
+        "Dick Lowe",
+        "Toby Thompson"
+      ]
+    },
+    {
+      "id": "ok-joint-cc-app",
+      "name": "GCCA",
+      "chamber": "joint",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Trey Caldwell",
+      "vice_chair": "John Kane",
+      "members": [
+        "Trey Caldwell",
+        "John Kane",
+        "Jason Blair",
+        "Madison Bolay",
+        "Bob Ed Culver",
+        "Ryan Eaves",
+        "Ross Ford",
+        "Emily Gise",
+        "Jim Grego",
+        "Heath Kufahl",
+        "Leah Longest",
+        "Cody Maynard",
+        "Nicole Miller",
+        "Carl Newton",
+        "Daniel Pae",
+        "Roberto Seda",
+        "Clay Staires",
+        "Danny Sterling",
+        "Preston Stinson",
+        "Scotty Stokes",
+        "Judd Strom",
+        "Tim Turner"
+      ]
+    },
+    {
+      "id": "ok-lower-gengov",
+      "name": "Government Oversight — General Government",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": null,
+      "vice_chair": "Gabe Woolley",
+      "members": [
+        "Gabe Woolley",
+        "Derrick Hildebrant",
+        "Judd Strom",
+        "Stacy Jo Adams",
+        "Ellen Pogemiller",
+        "Tim Turner"
+      ]
+    },
+    {
+      "id": "ok-lower-govmod",
+      "name": "Commerce & Economic Development Oversight — Government Modernization and Technology",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Emily Gise",
+      "vice_chair": "Troy Talley",
+      "members": [
+        "Emily Gise",
+        "Troy Talley"
+      ]
+    },
+    {
+      "id": "ok-lower-gov",
+      "name": "Government Oversight",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "John George",
+      "vice_chair": "Neil Hays",
+      "members": [
+        "John George",
+        "Neil Hays",
+        "Mike Kelley",
+        "Michael Brittingham",
+        "Jim Olsen",
+        "Denise Crosswhite Hader",
+        "Gabe Woolley",
+        "Leah Longest",
+        "Stan May",
+        "Ryan Eaves",
+        "Jay Steagall",
+        "Jim Shaw"
+      ]
+    },
+    {
+      "id": "ok-lower-hhs",
+      "name": "Health and Human Services Oversight",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Carl Newton",
+      "vice_chair": "Josh Cantrell",
+      "members": [
+        "Carl Newton",
+        "Josh Cantrell",
+        "Neil Hays",
+        "Cynthia Roe",
+        "Stacy Jo Adams"
+      ]
+    },
+    {
+      "id": "ok-lower-insur",
+      "name": "Commerce & Economic Development Oversight — Insurance",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Chris Sneed",
+      "vice_chair": "Stacy Jo Adams",
+      "members": [
+        "Chris Sneed",
+        "Stacy Jo Adams"
+      ]
+    },
+    {
+      "id": "ok-joint-jointstr",
+      "name": "Joint Committee on State-Tribal Relations",
+      "chamber": "joint",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Tim Turner",
+      "vice_chair": null,
+      "members": [
+        "Tim Turner",
+        "Josh West",
+        "Steve Bashore",
+        "David Hardin"
+      ]
+    },
+    {
+      "id": "ok-lower-judciv",
+      "name": "Judiciary and Public Safety Oversight — Judiciary - Civil",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Bob Ed Culver",
+      "vice_chair": "Erick Harris",
+      "members": [
+        "Bob Ed Culver",
+        "Erick Harris"
+      ]
+    },
+    {
+      "id": "ok-lower-judcrim",
+      "name": "Judiciary and Public Safety Oversight — Judiciary - Criminal",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Tim Turner",
+      "vice_chair": "Ross Ford",
+      "members": [
+        "Tim Turner",
+        "Ross Ford"
+      ]
+    },
+    {
+      "id": "ok-lower-judic",
+      "name": "Judiciary and Public Safety Oversight",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Robert Manger",
+      "vice_chair": "Collin Duel",
+      "members": [
+        "Robert Manger",
+        "Collin Duel",
+        "Bob Ed Culver",
+        "Erick Harris",
+        "Tim Turner",
+        "Ross Ford",
+        "David Hardin",
+        "Jay Steagall"
+      ]
+    },
+    {
+      "id": "ok-joint-lead",
+      "name": "Legislative Evaluation and Development (LEAD)",
+      "chamber": "joint",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Mike Lay",
+      "vice_chair": null,
+      "members": [
+        "Mike Lay",
+        "Trey Caldwell",
+        "Kinsley Jordan",
+        "John Kane"
+      ]
+    },
+    {
+      "id": "ok-joint-loft",
+      "name": "Legislative Office of Fiscal Transparency (LOFT)",
+      "chamber": "joint",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Trey Caldwell",
+      "vice_chair": null,
+      "members": [
+        "Trey Caldwell",
+        "Steve Bashore",
+        "Denise Crosswhite Hader",
+        "David Hardin",
+        "John Kane"
+      ]
+    },
+    {
+      "id": "ok-joint-okedc",
+      "name": "Oklahoma Education Commission",
+      "chamber": "joint",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": null,
+      "vice_chair": null,
+      "members": []
+    },
+    {
+      "id": "ok-lower-posted",
+      "name": "Education Oversight — Postsecondary Education",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Derrick Hildebrant",
+      "vice_chair": "Steve Bashore",
+      "members": [
+        "Derrick Hildebrant",
+        "Steve Bashore"
+      ]
+    },
+    {
+      "id": "ok-lower-pubhlth",
+      "name": "Health and Human Services Oversight — Public Health",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Cynthia Roe",
+      "vice_chair": null,
+      "members": [
+        "Cynthia Roe",
+        "Carl Newton",
+        "Danny Sterling",
+        "Ellen Pogemiller"
+      ]
+    },
+    {
+      "id": "ok-lower-pubsfty",
+      "name": "Judiciary and Public Safety Oversight — Public Safety",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "David Hardin",
+      "vice_chair": "Jay Steagall",
+      "members": [
+        "David Hardin",
+        "Jay Steagall"
+      ]
+    },
+    {
+      "id": "ok-lower-substances",
+      "name": "Health and Human Services Oversight — Regulated and Controlled Substances",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Josh Cantrell",
+      "vice_chair": "Neil Hays",
+      "members": [
+        "Josh Cantrell",
+        "Neil Hays"
+      ]
+    },
+    {
+      "id": "ok-lower-rules",
+      "name": "Rules",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Erick Harris",
+      "vice_chair": "Jonathan Wilk",
+      "members": [
+        "Erick Harris",
+        "Jonathan Wilk"
+      ]
+    },
+    {
+      "id": "ok-lower-selectmh",
+      "name": "Select Committee to Review Mental Health Finances",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Mark Lawson",
+      "vice_chair": null,
+      "members": [
+        "Mark Lawson",
+        "Anthony Moore",
+        "Carl Newton",
+        "Cynthia Roe",
+        "Josh West",
+        "Ellyn Hefner",
+        "Melissa Provenzano",
+        "Trish Ranson",
+        "Preston Stinson"
+      ]
+    },
+    {
+      "id": "ok-lower-states",
+      "name": "Government Oversight — State Powers",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Jay Steagall",
+      "vice_chair": "Jim Shaw",
+      "members": [
+        "Jay Steagall",
+        "Jim Shaw",
+        "Tom Gann",
+        "Amanda Clinton",
+        "Rick West"
+      ]
+    },
+    {
+      "id": "ok-joint-jointrethinkh",
+      "name": "Task Force on Rethinking Paying Subminimal Wage for Persons with Disabilities",
+      "chamber": "joint",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": null,
+      "vice_chair": null,
+      "members": [
+        "Ellyn Hefner"
+      ]
+    },
+    {
+      "id": "ok-lower-tour",
+      "name": "Commerce & Economic Development Oversight — Tourism",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Tammy Townley",
+      "vice_chair": "Molly Jenkins",
+      "members": [
+        "Tammy Townley",
+        "Molly Jenkins"
+      ]
+    },
+    {
+      "id": "ok-lower-trans",
+      "name": "Commerce & Economic Development Oversight — Transportation",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Mike Lay",
+      "vice_chair": "Cole Stevens",
+      "members": [
+        "Mike Lay",
+        "Cole Stevens"
+      ]
+    },
+    {
+      "id": "ok-lower-utility",
+      "name": "Energy and Natural Resources Oversight — Utilities",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Mark Chapman",
+      "vice_chair": "Sam Mitchell",
+      "members": [
+        "Mark Chapman",
+        "Sam Mitchell"
+      ]
+    },
+    {
+      "id": "ok-lower-veterans",
+      "name": "Health and Human Services Oversight — Veteran and Military Affairs",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "David Smith",
+      "vice_chair": "David Nelson",
+      "members": [
+        "Derrick Hildebrant",
+        "David Nelson"
+      ]
+    },
+    {
+      "id": "ok-lower-wild",
+      "name": "Energy and Natural Resources Oversight — Wildlife",
+      "chamber": "lower",
+      "source_url": "https://www.okhouse.gov/committees",
+      "chair": "Rusty Cornwell",
+      "vice_chair": "Spencer Grace",
+      "members": [
+        "Rusty Cornwell",
+        "Spencer Grace"
+      ]
+    },
+    {
+      "id": "ok-upper-select-committee-review-mental-health-finances",
+      "name": "Select Committee",
+      "chamber": "upper",
+      "source_url": "https://oksenate.gov/committees/select-committee-review-mental-health-finances",
+      "chair": "Paul Rosino",
+      "vice_chair": null,
+      "members": [
+        "Paul Rosino",
+        "Chuck Hall",
+        "John Haste",
+        "Julia Kirt",
+        "Brenda Stanley",
+        "Todd Gollihare"
+      ]
+    },
+    {
+      "id": "ok-upper-administrative-rules",
+      "name": "Administrative Rules",
+      "chamber": "upper",
+      "source_url": "https://oksenate.gov/committees/administrative-rules",
+      "chair": "Micheal Bergstrom",
+      "vice_chair": null,
+      "members": [
+        "Micheal Bergstrom",
+        "Michael Brooks",
+        "George Burns",
+        "Kendal Sacchieri",
+        "Nikki Nice"
+      ]
+    },
+    {
+      "id": "ok-upper-transportation",
+      "name": "Aeronautics and Transportation",
+      "chamber": "upper",
+      "source_url": "https://oksenate.gov/committees/transportation",
+      "chair": null,
+      "vice_chair": "Avery Frix",
+      "members": [
+        "Avery Frix",
+        "Micheal Bergstrom",
+        "Adam Pugh",
+        "Jo Anna Dossett",
+        "Ally Seifried",
+        "Jerry Alvord",
+        "Regina Goodwin",
+        "Brian Guthrie",
+        "Kelly Hines"
+      ]
+    },
+    {
+      "id": "ok-upper-agriculture-and-wildlife",
+      "name": "Agriculture and Wildlife",
+      "chamber": "upper",
+      "source_url": "https://oksenate.gov/committees/agriculture-and-wildlife",
+      "chair": "Casey Murdock",
+      "vice_chair": "Roland Pederson",
+      "members": [
+        "Casey Murdock",
+        "Roland Pederson",
+        "David Bullard",
+        "Carri Hicks",
+        "George Burns",
+        "Tom Woods",
+        "Grant Green",
+        "Jonathan Wingard",
+        "Randy Grellner",
+        "Spencer Kern",
+        "Nikki Nice",
+        "Bryan Logan"
+      ]
+    },
+    {
+      "id": "ok-upper-appropriations",
+      "name": "Appropriations",
+      "chamber": "upper",
+      "source_url": "https://oksenate.gov/committees/appropriations",
+      "chair": "Chuck Hall",
+      "vice_chair": "John Haste",
+      "members": [
+        "Chuck Hall",
+        "John Haste",
+        "Michael Brooks",
+        "Carri Hicks",
+        "Julia Kirt",
+        "Casey Murdock",
+        "Roland Pederson",
+        "Dave Rader",
+        "Adam Pugh",
+        "Brenda Stanley",
+        "Paul Rosino",
+        "Jo Anna Dossett",
+        "Ally Seifried",
+        "Tom Woods",
+        "Todd Gollihare",
+        "Kristen Thompson",
+        "Grant Green",
+        "Regina Goodwin",
+        "Aaron Reinhardt",
+        "Kendal Sacchieri"
+      ]
+    },
+    {
+      "id": "ok-upper-business-and-commerce",
+      "name": "Business and Insurance",
+      "chamber": "upper",
+      "source_url": "https://oksenate.gov/committees/business-and-commerce",
+      "chair": "Bill Coleman",
+      "vice_chair": "Jerry Alvord",
+      "members": [
+        "Bill Coleman",
+        "Jerry Alvord",
+        "Michael Brooks",
+        "Adam Pugh",
+        "Lisa Standridge",
+        "Randy Grellner",
+        "Brian Guthrie",
+        "Aaron Reinhardt",
+        "Mark Mann"
+      ]
+    },
+    {
+      "id": "ok-upper-economic-development-workforce-and-tourism",
+      "name": "Economic Development, Workforce and Tourism",
+      "chamber": "upper",
+      "source_url": "https://oksenate.gov/committees/economic-development-workforce-and-tourism",
+      "chair": "Kristen Thompson",
+      "vice_chair": "Bill Coleman",
+      "members": [
+        "Kristen Thompson",
+        "Bill Coleman",
+        "Julia Kirt",
+        "Tom Woods",
+        "Grant Green",
+        "Avery Frix",
+        "Regina Goodwin",
+        "Brian Guthrie",
+        "Christi Gillespie"
+      ]
+    },
+    {
+      "id": "ok-upper-education",
+      "name": "Education",
+      "chamber": "upper",
+      "source_url": "https://oksenate.gov/committees/education",
+      "chair": "Adam Pugh",
+      "vice_chair": "Ally Seifried",
+      "members": [
+        "Adam Pugh",
+        "Ally Seifried",
+        "Carri Hicks",
+        "Roland Pederson",
+        "Dave Rader",
+        "Jo Anna Dossett",
+        "Aaron Reinhardt",
+        "Kendal Sacchieri",
+        "Mark Mann",
+        "Kelly Hines"
+      ]
+    },
+    {
+      "id": "ok-upper-energy",
+      "name": "Energy",
+      "chamber": "upper",
+      "source_url": "https://oksenate.gov/committees/energy",
+      "chair": "Grant Green",
+      "vice_chair": "Tom Woods",
+      "members": [
+        "Grant Green",
+        "Tom Woods",
+        "Mary B. Boren",
+        "Casey Murdock",
+        "Dave Rader",
+        "Jo Anna Dossett",
+        "Kristen Thompson",
+        "Julie McIntosh",
+        "Avery Frix",
+        "Spencer Kern"
+      ]
+    },
+    {
+      "id": "ok-upper-health-and-human-services",
+      "name": "Health and Human Services",
+      "chamber": "upper",
+      "source_url": "https://oksenate.gov/committees/health-and-human-services",
+      "chair": "Paul Rosino",
+      "vice_chair": "Brenda Stanley",
+      "members": [
+        "Paul Rosino",
+        "Brenda Stanley",
+        "Bill Coleman",
+        "John Haste",
+        "Carri Hicks",
+        "Adam Pugh",
+        "Jo Anna Dossett",
+        "Kristen Thompson",
+        "Julie McIntosh",
+        "Lisa Standridge",
+        "Aaron Reinhardt",
+        "Nikki Nice"
+      ]
+    },
+    {
+      "id": "ok-upper-judiciary",
+      "name": "Judiciary",
+      "chamber": "upper",
+      "source_url": "https://oksenate.gov/committees/judiciary",
+      "chair": null,
+      "vice_chair": "Todd Gollihare",
+      "members": [
+        "Todd Gollihare",
+        "Mary B. Boren",
+        "Michael Brooks",
+        "Paul Rosino",
+        "Lisa Standridge"
+      ]
+    },
+    {
+      "id": "ok-upper-general-government",
+      "name": "Local and County Government",
+      "chamber": "upper",
+      "source_url": "https://oksenate.gov/committees/general-government",
+      "chair": "Warren Hamilton",
+      "vice_chair": "George Burns",
+      "members": [
+        "Warren Hamilton",
+        "George Burns",
+        "Brenda Stanley",
+        "Jerry Alvord",
+        "Regina Goodwin",
+        "Kendal Sacchieri",
+        "Nikki Nice",
+        "Bryan Logan"
+      ]
+    },
+    {
+      "id": "ok-upper-public-safety",
+      "name": "Public Safety",
+      "chamber": "upper",
+      "source_url": "https://oksenate.gov/committees/public-safety",
+      "chair": "Warren Hamilton",
+      "vice_chair": "Spencer Kern",
+      "members": [
+        "Warren Hamilton",
+        "Spencer Kern",
+        "Michael Brooks",
+        "Casey Murdock",
+        "Regina Goodwin",
+        "Jonathan Wingard"
+      ]
+    },
+    {
+      "id": "ok-upper-retirement-insurance",
+      "name": "Retirement and Government Resources",
+      "chamber": "upper",
+      "source_url": "https://oksenate.gov/committees/retirement-insurance",
+      "chair": "David Bullard",
+      "vice_chair": "Micheal Bergstrom",
+      "members": [
+        "David Bullard",
+        "Micheal Bergstrom",
+        "Mary B. Boren",
+        "Julia Kirt",
+        "George Burns",
+        "Julie McIntosh",
+        "Randy Grellner"
+      ]
+    },
+    {
+      "id": "ok-upper-finance",
+      "name": "Revenue and Taxation",
+      "chamber": "upper",
+      "source_url": "https://oksenate.gov/committees/finance",
+      "chair": "Dave Rader",
+      "vice_chair": null,
+      "members": [
+        "Dave Rader",
+        "Chuck Hall",
+        "Julia Kirt",
+        "Warren Hamilton",
+        "Todd Gollihare",
+        "Christi Gillespie",
+        "Kendal Sacchieri",
+        "Mark Mann"
+      ]
+    },
+    {
+      "id": "ok-upper-rules",
+      "name": "Rules",
+      "chamber": "upper",
+      "source_url": "https://oksenate.gov/committees/rules",
+      "chair": "Julie Daniels",
+      "vice_chair": "Dave Rader",
+      "members": [
+        "Julie Daniels",
+        "Dave Rader",
+        "Micheal Bergstrom",
+        "Mary B. Boren",
+        "David Bullard",
+        "Bill Coleman",
+        "Chuck Hall",
+        "Carri Hicks",
+        "Casey Murdock",
+        "Brenda Stanley",
+        "Paul Rosino",
+        "Warren Hamilton",
+        "Ally Seifried",
+        "Kristen Thompson",
+        "Grant Green"
+      ]
+    },
+    {
+      "id": "ok-upper-technology-and-telecommunications",
+      "name": "Technology and Telecommunications",
+      "chamber": "upper",
+      "source_url": "https://oksenate.gov/committees/technology-and-telecommunications",
+      "chair": "Ally Seifried",
+      "vice_chair": null,
+      "members": [
+        "Ally Seifried",
+        "Mary B. Boren",
+        "David Bullard",
+        "Carri Hicks",
+        "Paul Rosino",
+        "Todd Gollihare",
+        "Christi Gillespie",
+        "Bryan Logan"
+      ]
+    },
+    {
+      "id": "ok-upper-veterans-and-military-affairs",
+      "name": "Veterans and Military Affairs",
+      "chamber": "upper",
+      "source_url": "https://oksenate.gov/committees/veterans-and-military-affairs",
+      "chair": "Brenda Stanley",
+      "vice_chair": "Tom Woods",
+      "members": [
+        "Brenda Stanley",
+        "Tom Woods",
+        "Julia Kirt",
+        "Roland Pederson",
+        "Warren Hamilton",
+        "Jonathan Wingard",
+        "Mark Mann",
+        "Kelly Hines"
+      ]
+    }
+  ]
+}
