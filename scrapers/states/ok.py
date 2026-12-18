@@ -104,6 +104,8 @@ def _parse_house_members() -> List[Dict[str, Any]]:
         role = "Member"
         if leadership:
             role = leadership[0]["attributes"]["labelRole"]["data"]["attributes"]["name"]
+        elif "Elect" in (a.get("title") or ""):
+            role = "Member-Elect"
 
         slug = a.get("slug", "")
         members.append(

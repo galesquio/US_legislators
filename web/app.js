@@ -157,7 +157,12 @@ function renderDashboard() {
 
   for (const s of states) {
     const card = el("div", { class: "state-card" }, [
-      el("h3", { text: s.state_name }),
+      el("h3", {}, [
+        s.state_name,
+        s.elect_count > 0
+          ? el("span", { class: "transition-badge", title: "Members marked '-Elect' — post-election transition in progress" }, "In transition")
+          : null,
+      ]),
       el("div", { class: "counts" }, [
         el("span", {}, ["Upper ", el("b", { text: s.upper_count })]),
         el("span", {}, ["Lower ", el("b", { text: s.lower_count })]),
@@ -257,6 +262,17 @@ function renderDetail() {
   document.getElementById("detail-title").textContent = doc.state_name;
   document.getElementById("detail-meta").textContent =
     `${doc.session} · last scraped ${formatDate(doc.last_scraped)}`;
+
+  // Transition banner (post-election, members marked "-Elect").
+  const banner = document.getElementById("transition-banner");
+  const electCount = [...(doc.chambers.upper?.members || []), ...(doc.chambers.lower?.members || [])]
+    .filter((m) => (m.role || "").toLowerCase().includes("elect")).length;
+  if (electCount > 0) {
+    banner.hidden = false;
+    banner.textContent = `Post-election transition in progress — ${electCount} member${electCount === 1 ? "" : "s"} still marked "-Elect" (not yet seated).`;
+  } else {
+    banner.hidden = true;
+  }
 
   const links = document.getElementById("detail-links");
   links.textContent = "";

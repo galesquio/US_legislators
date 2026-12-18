@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:53:34Z",
+  "generated_at": "2026-12-18T15:26:22Z",
   "states": [
     {
       "state": "AR",
@@ -7,6 +7,7 @@
       "upper_count": 40,
       "lower_count": 124,
       "committee_count": 47,
+      "elect_count": 34,
       "last_scraped": "2026-12-17T15:06:17Z",
       "source_urls": {
         "upper": "https://www.arkleg.state.ar.us/Legislators/List",
@@ -20,6 +21,7 @@
       "upper_count": 47,
       "lower_count": 141,
       "committee_count": 14,
+      "elect_count": 0,
       "last_scraped": "2026-12-17T14:30:01Z",
       "source_urls": {
         "upper": "https://mgaleg.maryland.gov/mgawebsite/Members/Index/senate",
@@ -33,6 +35,7 @@
       "upper_count": 35,
       "lower_count": 151,
       "committee_count": 19,
+      "elect_count": 0,
       "last_scraped": "2026-12-17T13:59:59Z",
       "source_urls": {
         "upper": "https://legislature.maine.gov/senate/district-listing/9526",
@@ -46,6 +49,7 @@
       "upper_count": 47,
       "lower_count": 94,
       "committee_count": 37,
+      "elect_count": 0,
       "last_scraped": "2026-12-18T14:22:31Z",
       "source_urls": {
         "upper": "https://ndlegis.gov/api/assembly/70-2027/data/members.json",
@@ -59,7 +63,8 @@
       "upper_count": 48,
       "lower_count": 101,
       "committee_count": 76,
-      "last_scraped": "2026-12-18T14:09:05Z",
+      "elect_count": 22,
+      "last_scraped": "2026-12-18T15:26:22Z",
       "source_urls": {
         "upper": "https://oksenate.gov/senators",
         "lower": "https://www.okhouse.gov/representatives",
@@ -72,6 +77,7 @@
       "upper_count": 46,
       "lower_count": 124,
       "committee_count": 28,
+      "elect_count": 0,
       "last_scraped": "2026-12-18T14:38:24Z",
       "source_urls": {
         "upper": "https://www.scstatehouse.gov/member.php?chamber=S",
@@ -85,6 +91,7 @@
       "upper_count": 35,
       "lower_count": 70,
       "committee_count": 32,
+      "elect_count": 0,
       "last_scraped": "2026-12-18T14:53:34Z",
       "source_urls": {
         "upper": "https://sdlegislature.gov/api/SessionMembers/Session/174",

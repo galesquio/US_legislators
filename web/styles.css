@@ -113,3 +113,26 @@ a:hover { text-decoration: underline; }
 .card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
 .card-head h4 { margin: 0 0 4px; }
 .card-export { padding: 2px 8px; font-size: 0.7rem; flex-shrink: 0; margin-top: 1px; }
+
+/* Post-election transition indicator */
+.transition-badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 8px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #92400e;
+  background: #fef3c7;
+  border: 1px solid #f59e0b;
+  border-radius: 999px;
+  vertical-align: middle;
+}
+.transition-banner {
+  margin: 12px 0 2px;
+  padding: 10px 14px;
+  font-size: 0.85rem;
+  color: #92400e;
+  background: #fffbeb;
+  border: 1px solid #f59e0b;
+  border-radius: 8px;
+}

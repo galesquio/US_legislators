@@ -93,6 +93,14 @@ def build_index() -> Dict[str, Any]:
         upper = (doc.get("chambers") or {}).get("upper") or {}
         lower = (doc.get("chambers") or {}).get("lower") or {}
 
+        # Count members whose role marks them as not yet seated ("-Elect"),
+        # used to flag a post-election transition in the viewer.
+        elect_count = 0
+        for chamber in (upper, lower):
+            for m in chamber.get("members") or []:
+                if "elect" in (m.get("role") or "").lower():
+                    elect_count += 1
+
         states.append(
             {
                 "state": doc.get("state", abbr.upper()),
@@ -100,6 +108,7 @@ def build_index() -> Dict[str, Any]:
                 "upper_count": len(upper.get("members") or []),
                 "lower_count": len(lower.get("members") or []),
                 "committee_count": len(doc.get("committees") or []),
+                "elect_count": elect_count,
                 "last_scraped": doc.get("last_scraped"),
                 "source_urls": {
                     "upper": upper.get("source_url"),
