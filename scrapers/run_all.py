@@ -118,8 +118,12 @@ def build_index() -> Dict[str, Any]:
     }
 
 
-def run_state(abbr: str, module: Any, write: bool = True) -> bool:
-    """Scrape one state, validate, and write. Returns True on success."""
+def run_state(abbr: str, module: Any, write: bool = True) -> str:
+    """Scrape one state, validate, and write.
+
+    Returns ``"changed"`` (data written), ``"unchanged"`` (no data change), or
+    ``"failed"`` (validation/sanity error).
+    """
     doc = module.scrape()
 
     problems = validate_state(doc)
@@ -127,7 +131,7 @@ def run_state(abbr: str, module: Any, write: bool = True) -> bool:
         print(f"[{abbr}] FAILED schema validation:")
         for p in problems:
             print(f"    - {p}")
-        return False
+        return "failed"
 
     previous = load_previous(abbr)
     sanity = sanity_check(doc, previous)
@@ -135,11 +139,11 @@ def run_state(abbr: str, module: Any, write: bool = True) -> bool:
         print(f"[{abbr}] FAILED sanity checks:")
         for p in sanity:
             print(f"    - {p}")
-        return False
+        return "failed"
 
     if not data_changed(doc, previous):
         print(f"[{abbr}] no change since last scrape; skipping write")
-        return True
+        return "unchanged"
 
     if write:
         path = write_state(abbr, doc)
@@ -150,7 +154,7 @@ def run_state(abbr: str, module: Any, write: bool = True) -> bool:
             f"[{abbr}] wrote {path.relative_to(ROOT)} "
             f"(upper={upper}, lower={lower}, committees={committees})"
         )
-    return True
+    return "changed"
 
 
 def main(argv: Optional[List[str]] = None) -> int:
@@ -180,15 +184,21 @@ def main(argv: Optional[List[str]] = None) -> int:
         return 1
 
     ok = True
+    any_change = False
     for abbr in selected:
         try:
-            if not run_state(abbr, modules[abbr], write=not args.no_write):
+            status = run_state(abbr, modules[abbr], write=not args.no_write)
+            if status == "failed":
                 ok = False
+            elif status == "changed":
+                any_change = True
         except Exception as exc:  # noqa: BLE001 - fail loudly but continue others
             print(f"[{abbr}] raised {type(exc).__name__}: {exc}")
             ok = False
 
-    if not args.no_write and ok:
+    # Regenerate the index manifest only when real data changed; otherwise a
+    # scrape that just refreshes timestamps would produce a spurious diff.
+    if not args.no_write and ok and any_change:
         DATA_DIR.mkdir(parents=True, exist_ok=True)
         index = build_index()
         (DATA_DIR / "index.json").write_text(
