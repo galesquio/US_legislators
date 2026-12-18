@@ -35,3 +35,13 @@ election (or is at least in transition) **and** publishes committee info.
 > re-checked and scraped after their sessions convene.
 
 *Last updated: 2026-12-18*
+
+---
+
+## TODO — next steps
+
+- **Late January 2027** (week of Jan 19–26, after most states' organizational
+  sessions): re-run the screen for all ⏳ "not yet updated" states. Scrape any
+  that have flipped to "updated" or "in transition" (and have committee info).
+- **Re-scrape Arkansas and Oklahoma** once their "‑Elect" members are seated,
+  so their final 2027 rosters are captured.
