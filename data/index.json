@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:38:24Z",
+  "generated_at": "2026-12-18T14:53:34Z",
   "states": [
     {
       "state": "AR",
@@ -77,6 +77,19 @@
         "upper": "https://www.scstatehouse.gov/member.php?chamber=S",
         "lower": "https://www.scstatehouse.gov/member.php?chamber=H",
         "committees": "https://www.scstatehouse.gov/CommitteeInfo/senateagri.php"
+      }
+    },
+    {
+      "state": "SD",
+      "state_name": "South Dakota",
+      "upper_count": 35,
+      "lower_count": 70,
+      "committee_count": 32,
+      "last_scraped": "2026-12-18T14:53:34Z",
+      "source_urls": {
+        "upper": "https://sdlegislature.gov/api/SessionMembers/Session/174",
+        "lower": "https://sdlegislature.gov/api/SessionMembers/Session/174",
+        "committees": "https://sdlegislature.gov/Session/Committee/1329"
       }
     }
   ]

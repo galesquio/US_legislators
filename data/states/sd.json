@@ -1,0 +1,2251 @@
+{
+  "state": "SD",
+  "state_name": "South Dakota",
+  "last_scraped": "2026-12-18T14:53:34Z",
+  "session": "102nd Legislative Session (2027)",
+  "chambers": {
+    "upper": {
+      "name": "Senate",
+      "source_url": "https://sdlegislature.gov/api/SessionMembers/Session/174",
+      "expected_count": 35,
+      "members": [
+        {
+          "id": "sd-upper-district-35",
+          "name": "Greg Blanc",
+          "party": "Republican",
+          "district": "35",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Greg.Blanc@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Military and Veterans Affairs",
+            "Taxation",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sd-upper-district-08",
+          "name": "Casey Crabtree",
+          "party": "Republican",
+          "district": "08",
+          "chamber": "upper",
+          "role": "Majority Leader",
+          "email": "casey.crabtree@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "Legislative Procedure",
+            "State Affairs"
+          ]
+        },
+        {
+          "id": "sd-upper-district-17",
+          "name": "Sydney Davis",
+          "party": "Republican",
+          "district": "17",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Sydney.Davis@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Education",
+            "Health and Human Services",
+            "State Affairs"
+          ]
+        },
+        {
+          "id": "sd-upper-district-31",
+          "name": "Randy Deibert",
+          "party": "Republican",
+          "district": "31",
+          "chamber": "upper",
+          "role": "Majority Whip",
+          "email": "Randy.Deibert@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Government Operations and Audit",
+            "Legislative Procedure",
+            "Retirement Laws",
+            "State Affairs"
+          ]
+        },
+        {
+          "id": "sd-upper-district-32",
+          "name": "Helene Duhamel",
+          "party": "Republican",
+          "district": "32",
+          "chamber": "upper",
+          "role": "Majority Whip",
+          "email": "Helene.Duhamel@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Judiciary",
+            "State Affairs"
+          ]
+        },
+        {
+          "id": "sd-upper-district-09",
+          "name": "Joy A. Hohn",
+          "party": "Republican",
+          "district": "09",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Joy.Hohn@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "Education",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sd-upper-district-34",
+          "name": "Taffy Howard",
+          "party": "Republican",
+          "district": "34",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Taffy.Howard@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Committee on Appropriations",
+            "Government Operations and Audit"
+          ]
+        },
+        {
+          "id": "sd-upper-district-30",
+          "name": "Amber Hulse",
+          "party": "Republican",
+          "district": "30",
+          "chamber": "upper",
+          "role": "Assistant Majority Leader",
+          "email": "Amber.Hulse@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Judiciary",
+            "Legislative Procedure",
+            "State Affairs"
+          ]
+        },
+        {
+          "id": "sd-upper-district-16",
+          "name": "Kevin D. Jensen",
+          "party": "Republican",
+          "district": "16",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Kevin.Jensen@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Health and Human Services",
+            "Judiciary",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "sd-upper-district-33",
+          "name": "David Johnson",
+          "party": "Republican",
+          "district": "33",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "David.Johnson@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "Taxation",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sd-upper-district-11",
+          "name": "Chris Karr",
+          "party": "Republican",
+          "district": "11",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Chris.Karr@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "Government Operations and Audit",
+            "Legislative Procedure",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "sd-upper-district-27",
+          "name": "Anthony G. Kathol",
+          "party": "Republican",
+          "district": "27",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Anthony.Kathol@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Retirement Laws",
+            "Taxation",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sd-upper-district-23",
+          "name": "Mark Lapka",
+          "party": "Republican",
+          "district": "23",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Mark.Lapka@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Committee on Appropriations"
+          ]
+        },
+        {
+          "id": "sd-upper-district-10",
+          "name": "Liz Larson",
+          "party": "Democrat",
+          "district": "10",
+          "chamber": "upper",
+          "role": "Minority Leader",
+          "email": "Liz.Larson@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "Health and Human Services",
+            "Legislative Procedure",
+            "Military and Veterans Affairs",
+            "State Affairs"
+          ]
+        },
+        {
+          "id": "sd-upper-district-28",
+          "name": "Sam Marty",
+          "party": "Republican",
+          "district": "28",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Sam.Marty@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Local Government",
+            "Military and Veterans Affairs"
+          ]
+        },
+        {
+          "id": "sd-upper-district-24",
+          "name": "Jim Mehlhaff",
+          "party": "Republican",
+          "district": "24",
+          "chamber": "upper",
+          "role": "Majority Whip",
+          "email": "Jim.Mehlhaff@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "Judiciary",
+            "State Affairs"
+          ]
+        },
+        {
+          "id": "sd-upper-district-29",
+          "name": "William J. Meirose",
+          "party": "Republican",
+          "district": "29",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "William.Meirose@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Education",
+            "Local Government",
+            "Military and Veterans Affairs"
+          ]
+        },
+        {
+          "id": "sd-upper-district-20",
+          "name": "Paul R. Miskimins",
+          "party": "Republican",
+          "district": "20",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Paul.Miskimins@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Committee on Appropriations"
+          ]
+        },
+        {
+          "id": "sd-upper-district-15",
+          "name": "Erik W. Muckey",
+          "party": "Democrat",
+          "district": "15",
+          "chamber": "upper",
+          "role": "Assistant Minority Leader",
+          "email": "Erik.Muckey@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Committee on Appropriations",
+            "Government Operations and Audit",
+            "Retirement Laws"
+          ]
+        },
+        {
+          "id": "sd-upper-district-18",
+          "name": "Lauren Nelson",
+          "party": "Republican",
+          "district": "18",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Lauren.Nelson@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Education",
+            "Health and Human Services",
+            "Local Government"
+          ]
+        },
+        {
+          "id": "sd-upper-district-06",
+          "name": "Ernie Otten",
+          "party": "Republican",
+          "district": "06",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Ernie.Otten@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Committee on Appropriations"
+          ]
+        },
+        {
+          "id": "sd-upper-district-13",
+          "name": "Sue Peterson",
+          "party": "Republican",
+          "district": "13",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Sue.Peterson@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sd-upper-district-07",
+          "name": "Tim S. Reed",
+          "party": "Republican",
+          "district": "07",
+          "chamber": "upper",
+          "role": "President Pro Tempore",
+          "email": "Tim.Reed@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Health and Human Services",
+            "Legislative Procedure",
+            "State Affairs"
+          ]
+        },
+        {
+          "id": "sd-upper-district-26",
+          "name": "Rebecca Reimer",
+          "party": "Republican",
+          "district": "26",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Rebecca.Reimer@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Judiciary",
+            "Local Government"
+          ]
+        },
+        {
+          "id": "sd-upper-district-01",
+          "name": "Michael H. Rohl",
+          "party": "Republican",
+          "district": "01",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Michael.Rohl@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "Health and Human Services",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sd-upper-district-25",
+          "name": "Bart L. Sample",
+          "party": "Republican",
+          "district": "25",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Bart.Sample@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Local Government",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sd-upper-district-04",
+          "name": "Stephanie Sauder",
+          "party": "Republican",
+          "district": "04",
+          "chamber": "upper",
+          "role": "Majority Whip",
+          "email": "Stephanie.Sauder@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Education",
+            "State Affairs",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sd-upper-district-19",
+          "name": "Kyle Schoenfish",
+          "party": "Republican",
+          "district": "19",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Kyle.Schoenfish@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Education",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "sd-upper-district-12",
+          "name": "Kari Shanard-Koenders",
+          "party": "Republican",
+          "district": "12",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Kari.ShanardKoenders@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Health and Human Services",
+            "Local Government",
+            "Retirement Laws"
+          ]
+        },
+        {
+          "id": "sd-upper-district-02",
+          "name": "John Sjaarda",
+          "party": "Republican",
+          "district": "02",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "John.Sjaarda@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Committee on Appropriations"
+          ]
+        },
+        {
+          "id": "sd-upper-district-05",
+          "name": "Glen Vilhauer",
+          "party": "Republican",
+          "district": "05",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Glen.Vilhauer@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Committee on Appropriations",
+            "Government Operations and Audit",
+            "Retirement Laws"
+          ]
+        },
+        {
+          "id": "sd-upper-district-21",
+          "name": "Mykala Voita",
+          "party": "Republican",
+          "district": "21",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Mykala.Voita@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Committee on Appropriations"
+          ]
+        },
+        {
+          "id": "sd-upper-district-03",
+          "name": "Katie Washnok",
+          "party": "Republican",
+          "district": "03",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Katie.Washnok@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "Education",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "sd-upper-district-22",
+          "name": "Brandon Wipf",
+          "party": "Republican",
+          "district": "22",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Brandon.Wipf@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Legislative Procedure",
+            "Local Government",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sd-upper-district-14",
+          "name": "Larry P. Zikmund",
+          "party": "Republican",
+          "district": "14",
+          "chamber": "upper",
+          "role": "Member",
+          "email": "Larry.Zikmund@sdlegislature.gov",
+          "phone": "605-773-3821",
+          "profile_url": null,
+          "committees": [
+            "Committee on Appropriations",
+            "Military and Veterans Affairs"
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "name": "House of Representatives",
+      "source_url": "https://sdlegislature.gov/api/SessionMembers/Session/174",
+      "expected_count": 70,
+      "members": [
+        {
+          "id": "sd-lower-district-12",
+          "name": "Amber Arlint",
+          "party": "Republican",
+          "district": "12",
+          "chamber": "lower",
+          "role": "Speaker Pro Tempore",
+          "email": "Amber.Arlint@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "Legislative Procedure",
+            "Retirement Laws",
+            "State Affairs"
+          ]
+        },
+        {
+          "id": "sd-lower-district-12",
+          "name": "Stephanie Arne",
+          "party": "Democrat",
+          "district": "12",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Stephanie.Arne@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Education",
+            "Military and Veterans Affairs",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-19",
+          "name": "Jessica Bahmuller",
+          "party": "Republican",
+          "district": "19",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Jessica.Bahmuller@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Committee on Appropriations",
+            "Military and Veterans Affairs"
+          ]
+        },
+        {
+          "id": "sd-lower-district-10",
+          "name": "Adam Bair",
+          "party": "Democrat",
+          "district": "10",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Adam.Bair@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Local Government",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-35",
+          "name": "Dale A. Bartscher",
+          "party": "Republican",
+          "district": "35",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Dale.Bartscher@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Health and Human Services",
+            "Judiciary",
+            "Military and Veterans Affairs"
+          ]
+        },
+        {
+          "id": "sd-lower-district-20",
+          "name": "Jeff Bathke",
+          "party": "Republican",
+          "district": "20",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Jeff.Bathke@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Local Government",
+            "Military and Veterans Affairs",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-16",
+          "name": "Lisa Bogue",
+          "party": "Republican",
+          "district": "16",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Lisa.Bogue@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Education",
+            "Retirement Laws"
+          ]
+        },
+        {
+          "id": "sd-lower-district-10",
+          "name": "Kathleen Brudvig",
+          "party": "Democrat",
+          "district": "10",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Kathleen.Brudvig@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Health and Human Services",
+            "Local Government"
+          ]
+        },
+        {
+          "id": "sd-lower-district-25",
+          "name": "Nick Buchholz",
+          "party": "Republican",
+          "district": "25",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Nick.Buchholz@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Health and Human Services",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-05",
+          "name": "Byron I. Callies",
+          "party": "Republican",
+          "district": "05",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Byron.Callies@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "Health and Human Services",
+            "Military and Veterans Affairs"
+          ]
+        },
+        {
+          "id": "sd-lower-district-29",
+          "name": "Gary L. Cammack",
+          "party": "Republican",
+          "district": "29",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Gary.Cammack@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Health and Human Services",
+            "Legislative Procedure"
+          ]
+        },
+        {
+          "id": "sd-lower-district-15",
+          "name": "June CopperStad",
+          "party": "Democrat",
+          "district": "15",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "June.CopperStad@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Health and Human Services",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sd-lower-district-29",
+          "name": "Gary Deering",
+          "party": "Republican",
+          "district": "29",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Gary.Deering@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Committee on Appropriations"
+          ]
+        },
+        {
+          "id": "sd-lower-district-07",
+          "name": "Roger DeGroot",
+          "party": "Republican",
+          "district": "07",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Roger.DeGroot@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Education",
+            "Retirement Laws",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-34",
+          "name": "Mike Derby",
+          "party": "Republican",
+          "district": "34",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Mike.Derby@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Committee on Appropriations"
+          ]
+        },
+        {
+          "id": "sd-lower-district-04",
+          "name": "Fred Deutsch",
+          "party": "Republican",
+          "district": "04",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Fred.Deutsch@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Education",
+            "Health and Human Services"
+          ]
+        },
+        {
+          "id": "sd-lower-district-34",
+          "name": "Becky J. Drury",
+          "party": "Republican",
+          "district": "34",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Becky.Drury@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "State Affairs"
+          ]
+        },
+        {
+          "id": "sd-lower-district-32",
+          "name": "Steve Duffy",
+          "party": "Republican",
+          "district": "32",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Steve.Duffy@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-26a",
+          "name": "Eric E. Emery",
+          "party": "Democrat",
+          "district": "26A",
+          "chamber": "lower",
+          "role": "Minority Leader",
+          "email": "Eric.Emery@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Legislative Procedure",
+            "State Affairs"
+          ]
+        },
+        {
+          "id": "sd-lower-district-31",
+          "name": "Mary J. Fitzgerald",
+          "party": "Republican",
+          "district": "31",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Mary.Fitzgerald@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Judiciary",
+            "Local Government"
+          ]
+        },
+        {
+          "id": "sd-lower-district-35",
+          "name": "Jason Fleming",
+          "party": "Republican",
+          "district": "35",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Jason.Fleming@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Local Government",
+            "Military and Veterans Affairs"
+          ]
+        },
+        {
+          "id": "sd-lower-district-01",
+          "name": "Nick Fosness",
+          "party": "Republican",
+          "district": "01",
+          "chamber": "lower",
+          "role": "Majority Whip",
+          "email": "Nick.Fosness@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Health and Human Services",
+            "State Affairs"
+          ]
+        },
+        {
+          "id": "sd-lower-district-24",
+          "name": "Laurie R. Gill",
+          "party": "Republican",
+          "district": "24",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Laurie.Gill@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Committee on Appropriations"
+          ]
+        },
+        {
+          "id": "sd-lower-district-30",
+          "name": "Tim Goodwin",
+          "party": "Republican",
+          "district": "30",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Tim.Goodwin@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Judiciary",
+            "Military and Veterans Affairs",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-23",
+          "name": "Spencer Gosch",
+          "party": "Republican",
+          "district": "23",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Spencer.Gosch@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Health and Human Services"
+          ]
+        },
+        {
+          "id": "sd-lower-district-22",
+          "name": "Lana J. Greenfield",
+          "party": "Republican",
+          "district": "22",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Lana.Greenfield@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Education",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-21",
+          "name": "Jim Halverson",
+          "party": "Republican",
+          "district": "21",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Jim.Halverson@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Education",
+            "Health and Human Services"
+          ]
+        },
+        {
+          "id": "sd-lower-district-03",
+          "name": "Tim Hanigan",
+          "party": "Republican",
+          "district": "03",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Tim.Hanigan@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Committee on Appropriations"
+          ]
+        },
+        {
+          "id": "sd-lower-district-26b",
+          "name": "Angi Hanzlik",
+          "party": "Republican",
+          "district": "26B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Angi.Hanzlik@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-07",
+          "name": "Mellissa Heermann",
+          "party": "Republican",
+          "district": "07",
+          "chamber": "lower",
+          "role": "Majority Whip",
+          "email": "Mellissa.Heermann@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Health and Human Services",
+            "State Affairs"
+          ]
+        },
+        {
+          "id": "sd-lower-district-13",
+          "name": "Ali R. Horsted",
+          "party": "Democrat",
+          "district": "13",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Ali.Horsted@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Education",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sd-lower-district-28a",
+          "name": "Jana Hunt",
+          "party": "Republican",
+          "district": "28A",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Jana.Hunt@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Committee on Appropriations"
+          ]
+        },
+        {
+          "id": "sd-lower-district-28b",
+          "name": "Travis Ismay",
+          "party": "Republican",
+          "district": "28B",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Travis.Ismay@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Education"
+          ]
+        },
+        {
+          "id": "sd-lower-district-33",
+          "name": "Phil Jensen",
+          "party": "Republican",
+          "district": "33",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Phil.Jensen@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Local Government",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-06",
+          "name": "Jerry W. Jongeling",
+          "party": "Republican",
+          "district": "06",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Jerry.Jongeling@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "Military and Veterans Affairs",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-17",
+          "name": "Chris Kassin",
+          "party": "Republican",
+          "district": "17",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Chris.Kassin@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Committee on Appropriations",
+            "Government Operations and Audit"
+          ]
+        },
+        {
+          "id": "sd-lower-district-01",
+          "name": "Danny Kjos",
+          "party": "Republican",
+          "district": "01",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Daniel.Kjos@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Local Government",
+            "Military and Veterans Affairs",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-04",
+          "name": "Ryan Kohl",
+          "party": "Republican",
+          "district": "04",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Ryan.Kohl@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Local Government",
+            "Military and Veterans Affairs"
+          ]
+        },
+        {
+          "id": "sd-lower-district-13",
+          "name": "Jack R. Kolbeck",
+          "party": "Republican",
+          "district": "13",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Jack.Kolbeck@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Committee on Appropriations"
+          ]
+        },
+        {
+          "id": "sd-lower-district-30",
+          "name": "Trish Ladner",
+          "party": "Republican",
+          "district": "30",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Trish.Ladner@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Local Government"
+          ]
+        },
+        {
+          "id": "sd-lower-district-02",
+          "name": "Adam Long",
+          "party": "Republican",
+          "district": "02",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Adam.Long@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Education",
+            "Military and Veterans Affairs",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-02",
+          "name": "Manuel Luschas",
+          "party": "Republican",
+          "district": "02",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Manuel.Luschas@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-18",
+          "name": "John R. Marquardt",
+          "party": "Republican",
+          "district": "18",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "John.Marquardt@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Local Government",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-33",
+          "name": "Curt Massie",
+          "party": "Republican",
+          "district": "33",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Curt.Massie@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Government Operations and Audit",
+            "Judiciary",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-27",
+          "name": "Liz M. May",
+          "party": "Republican",
+          "district": "27",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Liz.May@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Legislative Procedure",
+            "Local Government",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-11",
+          "name": "Sonja Mentzer",
+          "party": "Democrat",
+          "district": "11",
+          "chamber": "lower",
+          "role": "Minority Whip",
+          "email": "Sonja.Mentzer@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-11",
+          "name": "Brian Mulder",
+          "party": "Republican",
+          "district": "11",
+          "chamber": "lower",
+          "role": "Majority Whip",
+          "email": "Brian.Mulder@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Health and Human Services",
+            "State Affairs"
+          ]
+        },
+        {
+          "id": "sd-lower-district-06",
+          "name": "Elliott Neff",
+          "party": "Republican",
+          "district": "06",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Elliott.Neff@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-08",
+          "name": "Jon W. Nelson",
+          "party": "Republican",
+          "district": "08",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Jon.Nelson@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Education",
+            "Military and Veterans Affairs"
+          ]
+        },
+        {
+          "id": "sd-lower-district-31",
+          "name": "Scott Odenbach",
+          "party": "Republican",
+          "district": "31",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Scott.Odenbach@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Judiciary",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-21",
+          "name": "Marty Overweg",
+          "party": "Republican",
+          "district": "21",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Marty.Overweg@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Government Operations and Audit",
+            "Local Government"
+          ]
+        },
+        {
+          "id": "sd-lower-district-19",
+          "name": "Drew Peterson",
+          "party": "Republican",
+          "district": "19",
+          "chamber": "lower",
+          "role": "Assistant Majority Leader",
+          "email": "Drew.Peterson@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Legislative Procedure",
+            "State Affairs"
+          ]
+        },
+        {
+          "id": "sd-lower-district-27",
+          "name": "Evangeline Poor Bear",
+          "party": "Independent",
+          "district": "27",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Evangeline.PoorBear@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Local Government",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-17",
+          "name": "Troy Redler",
+          "party": "Republican",
+          "district": "17",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Troy.Redler@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Health and Human Services",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-14",
+          "name": "Taylor Rehfeldt",
+          "party": "Republican",
+          "district": "14",
+          "chamber": "lower",
+          "role": "Majority Leader",
+          "email": "Taylor.Rehfeldt@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Legislative Procedure",
+            "State Affairs"
+          ]
+        },
+        {
+          "id": "sd-lower-district-05",
+          "name": "Matt Roby",
+          "party": "Republican",
+          "district": "05",
+          "chamber": "lower",
+          "role": "Majority Whip",
+          "email": "Matt.Roby@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Judiciary",
+            "Retirement Laws",
+            "State Affairs"
+          ]
+        },
+        {
+          "id": "sd-lower-district-20",
+          "name": "Terry Sabers",
+          "party": "Republican",
+          "district": "20",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Terry.Sabers@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "Education"
+          ]
+        },
+        {
+          "id": "sd-lower-district-25",
+          "name": "Carrie Sanderson",
+          "party": "Republican",
+          "district": "25",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Carrie.Sanderson@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Education",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sd-lower-district-09",
+          "name": "Tesa Schwans",
+          "party": "Republican",
+          "district": "09",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Tesa.Schwans@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Judiciary",
+            "State Affairs"
+          ]
+        },
+        {
+          "id": "sd-lower-district-16",
+          "name": "John Shubeck",
+          "party": "Republican",
+          "district": "16",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "John.Shubeck@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Education",
+            "Military and Veterans Affairs"
+          ]
+        },
+        {
+          "id": "sd-lower-district-03",
+          "name": "Spencer A. Sommers",
+          "party": "Republican",
+          "district": "03",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Spencer.Sommers@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "Education"
+          ]
+        },
+        {
+          "id": "sd-lower-district-18",
+          "name": "Mike Stevens",
+          "party": "Republican",
+          "district": "18",
+          "chamber": "lower",
+          "role": "Speaker of the House",
+          "email": "Mike.Stevens@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Legislative Procedure",
+            "State Affairs"
+          ]
+        },
+        {
+          "id": "sd-lower-district-09",
+          "name": "Megan Tschetter",
+          "party": "Republican",
+          "district": "09",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Megan.Tschetter@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Education",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-32",
+          "name": "Nicole Uhre-Balk",
+          "party": "Democrat",
+          "district": "32",
+          "chamber": "lower",
+          "role": "Minority Whip",
+          "email": "Nicole.Uhre-Balk@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Committee on Appropriations",
+            "Government Operations and Audit"
+          ]
+        },
+        {
+          "id": "sd-lower-district-22",
+          "name": "Kevin Van Diepen",
+          "party": "Republican",
+          "district": "22",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Kevin.VanDiepen@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Government Operations and Audit",
+            "Judiciary",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-24",
+          "name": "Mike Weisgram",
+          "party": "Republican",
+          "district": "24",
+          "chamber": "lower",
+          "role": "Majority Whip",
+          "email": "Mike.Weisgram@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "State Affairs"
+          ]
+        },
+        {
+          "id": "sd-lower-district-23",
+          "name": "Dick Werner",
+          "party": "Republican",
+          "district": "23",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Dick.Werner@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Judiciary",
+            "Transportation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-08",
+          "name": "Todd D. Wilkinson",
+          "party": "Republican",
+          "district": "08",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Todd.Wilkinson@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Agriculture and Natural Resources",
+            "Judiciary"
+          ]
+        },
+        {
+          "id": "sd-lower-district-14",
+          "name": "Erinn Williams",
+          "party": "Democrat",
+          "district": "14",
+          "chamber": "lower",
+          "role": "Member",
+          "email": "Erinn.Williams@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Commerce and Energy",
+            "Retirement Laws",
+            "Taxation"
+          ]
+        },
+        {
+          "id": "sd-lower-district-15",
+          "name": "Kadyn Wittman",
+          "party": "Democrat",
+          "district": "15",
+          "chamber": "lower",
+          "role": "Assistant Minority Leader",
+          "email": "Kadyn.Wittman@sdlegislature.gov",
+          "phone": "605-773-3851",
+          "profile_url": null,
+          "committees": [
+            "Agriculture and Natural Resources",
+            "State Affairs"
+          ]
+        }
+      ]
+    }
+  },
+  "committees": [
+    {
+      "id": "sd-lower-agriculture-and-natural-resources",
+      "name": "Agriculture and Natural Resources",
+      "chamber": "lower",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1329",
+      "chair": "Gary L. Cammack",
+      "vice_chair": "Todd D. Wilkinson",
+      "members": [
+        "Gary L. Cammack",
+        "Todd D. Wilkinson",
+        "Drew Peterson",
+        "Lisa Bogue",
+        "Jon W. Nelson",
+        "Jason Fleming",
+        "Ryan Kohl",
+        "Trish Ladner",
+        "John Shubeck",
+        "Travis Ismay",
+        "Spencer Gosch",
+        "Marty Overweg",
+        "Kadyn Wittman"
+      ]
+    },
+    {
+      "id": "sd-upper-agriculture-and-natural-resources",
+      "name": "Agriculture and Natural Resources",
+      "chamber": "upper",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1346",
+      "chair": "Randy Deibert",
+      "vice_chair": "Brandon Wipf",
+      "members": [
+        "Randy Deibert",
+        "Brandon Wipf",
+        "Bart L. Sample",
+        "Rebecca Reimer",
+        "Sam Marty",
+        "William J. Meirose",
+        "Helene Duhamel"
+      ]
+    },
+    {
+      "id": "sd-lower-commerce-and-energy",
+      "name": "Commerce and Energy",
+      "chamber": "lower",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1330",
+      "chair": "Mike Weisgram",
+      "vice_chair": "Amber Arlint",
+      "members": [
+        "Mike Weisgram",
+        "Amber Arlint",
+        "Terry Sabers",
+        "Steve Duffy",
+        "Byron I. Callies",
+        "Spencer A. Sommers",
+        "Jerry W. Jongeling",
+        "Becky J. Drury",
+        "Angi Hanzlik",
+        "Elliott Neff",
+        "Manuel Luschas",
+        "Sonja Mentzer",
+        "Erinn Williams"
+      ]
+    },
+    {
+      "id": "sd-upper-commerce-and-energy",
+      "name": "Commerce and Energy",
+      "chamber": "upper",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1347",
+      "chair": "Jim Mehlhaff",
+      "vice_chair": "Chris Karr",
+      "members": [
+        "Jim Mehlhaff",
+        "Michael H. Rohl",
+        "Katie Washnok",
+        "Joy A. Hohn",
+        "Liz Larson",
+        "Sue Peterson",
+        "David Johnson",
+        "Chris Karr",
+        "Casey Crabtree"
+      ]
+    },
+    {
+      "id": "sd-lower-committee-on-appropriations",
+      "name": "Committee on Appropriations",
+      "chamber": "lower",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1331",
+      "chair": "Mike Derby",
+      "vice_chair": "Chris Kassin",
+      "members": [
+        "Mike Derby",
+        "Chris Kassin",
+        "Jack R. Kolbeck",
+        "Laurie R. Gill",
+        "Tim Hanigan",
+        "Gary Deering",
+        "Jessica Bahmuller",
+        "Jana Hunt",
+        "Nicole Uhre-Balk"
+      ]
+    },
+    {
+      "id": "sd-lower-committee-on-appropriations",
+      "name": "Committee on Appropriations",
+      "chamber": "lower",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1344",
+      "chair": "Mike Derby",
+      "vice_chair": null,
+      "members": [
+        "Mike Derby",
+        "Chris Kassin",
+        "Jack R. Kolbeck",
+        "Laurie R. Gill",
+        "Tim Hanigan",
+        "Gary Deering",
+        "Jessica Bahmuller",
+        "Jana Hunt",
+        "Nicole Uhre-Balk",
+        "Ernie Otten",
+        "Glen Vilhauer",
+        "John Sjaarda",
+        "Larry P. Zikmund",
+        "Erik W. Muckey",
+        "Paul R. Miskimins",
+        "Mykala Voita",
+        "Mark Lapka",
+        "Taffy Howard"
+      ]
+    },
+    {
+      "id": "sd-upper-committee-on-appropriations",
+      "name": "Committee on Appropriations",
+      "chamber": "upper",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1348",
+      "chair": "Ernie Otten",
+      "vice_chair": "Glen Vilhauer",
+      "members": [
+        "Ernie Otten",
+        "Glen Vilhauer",
+        "John Sjaarda",
+        "Larry P. Zikmund",
+        "Erik W. Muckey",
+        "Paul R. Miskimins",
+        "Mykala Voita",
+        "Mark Lapka",
+        "Taffy Howard"
+      ]
+    },
+    {
+      "id": "sd-lower-education",
+      "name": "Education",
+      "chamber": "lower",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1332",
+      "chair": "Lana J. Greenfield",
+      "vice_chair": "Terry Sabers",
+      "members": [
+        "Lana J. Greenfield",
+        "Terry Sabers",
+        "Roger DeGroot",
+        "Jim Halverson",
+        "Carrie Sanderson",
+        "Lisa Bogue",
+        "Spencer A. Sommers",
+        "Jon W. Nelson",
+        "John Shubeck",
+        "Travis Ismay",
+        "Megan Tschetter",
+        "Fred Deutsch",
+        "Adam Long",
+        "Stephanie Arne",
+        "Ali R. Horsted"
+      ]
+    },
+    {
+      "id": "sd-upper-education",
+      "name": "Education",
+      "chamber": "upper",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1349",
+      "chair": "Kyle Schoenfish",
+      "vice_chair": "Katie Washnok",
+      "members": [
+        "Kyle Schoenfish",
+        "Katie Washnok",
+        "Stephanie Sauder",
+        "Joy A. Hohn",
+        "Sydney Davis",
+        "Lauren Nelson",
+        "William J. Meirose"
+      ]
+    },
+    {
+      "id": "sd-lower-government-operations-and-audit",
+      "name": "Government Operations and Audit",
+      "chamber": "lower",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1333",
+      "chair": "Chris Kassin",
+      "vice_chair": "Kevin Van Diepen",
+      "members": [
+        "Chris Kassin",
+        "Kevin Van Diepen",
+        "Curt Massie",
+        "Marty Overweg",
+        "Nicole Uhre-Balk"
+      ]
+    },
+    {
+      "id": "sd-upper-government-operations-and-audit",
+      "name": "Government Operations and Audit",
+      "chamber": "upper",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1350",
+      "chair": "Chris Karr",
+      "vice_chair": "Glen Vilhauer",
+      "members": [
+        "Chris Karr",
+        "Erik W. Muckey",
+        "Taffy Howard",
+        "Glen Vilhauer",
+        "Randy Deibert"
+      ]
+    },
+    {
+      "id": "sd-lower-health-and-human-services",
+      "name": "Health and Human Services",
+      "chamber": "lower",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1334",
+      "chair": "Brian Mulder",
+      "vice_chair": "Nick Fosness",
+      "members": [
+        "Brian Mulder",
+        "Nick Fosness",
+        "Mellissa Heermann",
+        "Jim Halverson",
+        "Byron I. Callies",
+        "Troy Redler",
+        "Gary L. Cammack",
+        "Nick Buchholz",
+        "Fred Deutsch",
+        "Dale A. Bartscher",
+        "Spencer Gosch",
+        "June CopperStad",
+        "Kathleen Brudvig"
+      ]
+    },
+    {
+      "id": "sd-upper-health-and-human-services",
+      "name": "Health and Human Services",
+      "chamber": "upper",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1351",
+      "chair": "Sydney Davis",
+      "vice_chair": "Kari Shanard-Koenders",
+      "members": [
+        "Sydney Davis",
+        "Kari Shanard-Koenders",
+        "Michael H. Rohl",
+        "Tim S. Reed",
+        "Liz Larson",
+        "Kevin D. Jensen",
+        "Lauren Nelson"
+      ]
+    },
+    {
+      "id": "sd-lower-judiciary",
+      "name": "Judiciary",
+      "chamber": "lower",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1336",
+      "chair": "Scott Odenbach",
+      "vice_chair": "Carrie Sanderson",
+      "members": [
+        "Scott Odenbach",
+        "Carrie Sanderson",
+        "Matt Roby",
+        "Todd D. Wilkinson",
+        "Kevin Van Diepen",
+        "Curt Massie",
+        "Mary J. Fitzgerald",
+        "Tim Goodwin",
+        "Dick Werner",
+        "Tesa Schwans",
+        "Dale A. Bartscher",
+        "Ali R. Horsted",
+        "June CopperStad"
+      ]
+    },
+    {
+      "id": "sd-upper-judiciary",
+      "name": "Judiciary",
+      "chamber": "upper",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1352",
+      "chair": "Michael H. Rohl",
+      "vice_chair": "Amber Hulse",
+      "members": [
+        "Michael H. Rohl",
+        "Amber Hulse",
+        "Sue Peterson",
+        "Kevin D. Jensen",
+        "Jim Mehlhaff",
+        "Rebecca Reimer",
+        "Helene Duhamel"
+      ]
+    },
+    {
+      "id": "sd-lower-legislative-procedure",
+      "name": "Legislative Procedure",
+      "chamber": "lower",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1337",
+      "chair": "Mike Stevens",
+      "vice_chair": "Amber Arlint",
+      "members": [
+        "Mike Stevens",
+        "Amber Arlint",
+        "Taylor Rehfeldt",
+        "Drew Peterson",
+        "Gary L. Cammack",
+        "Liz M. May",
+        "Eric E. Emery"
+      ]
+    },
+    {
+      "id": "sd-lower-legislative-procedure",
+      "name": "Legislative Procedure",
+      "chamber": "lower",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1345",
+      "chair": "Mike Stevens",
+      "vice_chair": "Tim S. Reed",
+      "members": [
+        "Mike Stevens",
+        "Amber Arlint",
+        "Taylor Rehfeldt",
+        "Drew Peterson",
+        "Gary L. Cammack",
+        "Liz M. May",
+        "Eric E. Emery",
+        "Tim S. Reed",
+        "Casey Crabtree",
+        "Liz Larson",
+        "Brandon Wipf",
+        "Chris Karr",
+        "Amber Hulse",
+        "Randy Deibert"
+      ]
+    },
+    {
+      "id": "sd-upper-legislative-procedure",
+      "name": "Legislative Procedure",
+      "chamber": "upper",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1353",
+      "chair": "Tim S. Reed",
+      "vice_chair": "Casey Crabtree",
+      "members": [
+        "Tim S. Reed",
+        "Casey Crabtree",
+        "Liz Larson",
+        "Brandon Wipf",
+        "Chris Karr",
+        "Amber Hulse",
+        "Randy Deibert"
+      ]
+    },
+    {
+      "id": "sd-lower-local-government",
+      "name": "Local Government",
+      "chamber": "lower",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1338",
+      "chair": "Trish Ladner",
+      "vice_chair": "Mary J. Fitzgerald",
+      "members": [
+        "Trish Ladner",
+        "Mary J. Fitzgerald",
+        "Ryan Kohl",
+        "Jeff Bathke",
+        "Danny Kjos",
+        "John R. Marquardt",
+        "Jason Fleming",
+        "Liz M. May",
+        "Phil Jensen",
+        "Marty Overweg",
+        "Evangeline Poor Bear",
+        "Kathleen Brudvig",
+        "Adam Bair"
+      ]
+    },
+    {
+      "id": "sd-upper-local-government",
+      "name": "Local Government",
+      "chamber": "upper",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1354",
+      "chair": "Rebecca Reimer",
+      "vice_chair": "Bart L. Sample",
+      "members": [
+        "Kari Shanard-Koenders",
+        "Lauren Nelson",
+        "Brandon Wipf",
+        "Bart L. Sample",
+        "Rebecca Reimer",
+        "Sam Marty",
+        "William J. Meirose"
+      ]
+    },
+    {
+      "id": "sd-lower-military-and-veterans-affairs",
+      "name": "Military and Veterans Affairs",
+      "chamber": "lower",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1339",
+      "chair": "Tim Goodwin",
+      "vice_chair": "Byron I. Callies",
+      "members": [
+        "Tim Goodwin",
+        "Byron I. Callies",
+        "Danny Kjos",
+        "Jason Fleming",
+        "Jerry W. Jongeling",
+        "Jon W. Nelson",
+        "Jeff Bathke",
+        "Ryan Kohl",
+        "Dale A. Bartscher",
+        "John Shubeck",
+        "Adam Long",
+        "Jessica Bahmuller",
+        "Stephanie Arne"
+      ]
+    },
+    {
+      "id": "sd-upper-military-and-veterans-affairs",
+      "name": "Military and Veterans Affairs",
+      "chamber": "upper",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1355",
+      "chair": "Larry P. Zikmund",
+      "vice_chair": "William J. Meirose",
+      "members": [
+        "Larry P. Zikmund",
+        "William J. Meirose",
+        "Sam Marty",
+        "Liz Larson",
+        "Greg Blanc"
+      ]
+    },
+    {
+      "id": "sd-lower-retirement-laws",
+      "name": "Retirement Laws",
+      "chamber": "lower",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1340",
+      "chair": "Matt Roby",
+      "vice_chair": "Roger DeGroot",
+      "members": [
+        "Matt Roby",
+        "Roger DeGroot",
+        "Lisa Bogue",
+        "Amber Arlint",
+        "Erinn Williams"
+      ]
+    },
+    {
+      "id": "sd-upper-retirement-laws",
+      "name": "Retirement Laws",
+      "chamber": "upper",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1356",
+      "chair": "Glen Vilhauer",
+      "vice_chair": "Randy Deibert",
+      "members": [
+        "Glen Vilhauer",
+        "Anthony G. Kathol",
+        "Erik W. Muckey",
+        "Kari Shanard-Koenders",
+        "Randy Deibert"
+      ]
+    },
+    {
+      "id": "sd-lower-state-affairs",
+      "name": "State Affairs",
+      "chamber": "lower",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1341",
+      "chair": "Taylor Rehfeldt",
+      "vice_chair": "Drew Peterson",
+      "members": [
+        "Taylor Rehfeldt",
+        "Drew Peterson",
+        "Mike Stevens",
+        "Amber Arlint",
+        "Mike Weisgram",
+        "Nick Fosness",
+        "Brian Mulder",
+        "Mellissa Heermann",
+        "Matt Roby",
+        "Becky J. Drury",
+        "Tesa Schwans",
+        "Eric E. Emery",
+        "Kadyn Wittman"
+      ]
+    },
+    {
+      "id": "sd-upper-state-affairs",
+      "name": "State Affairs",
+      "chamber": "upper",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1358",
+      "chair": "Casey Crabtree",
+      "vice_chair": "Amber Hulse",
+      "members": [
+        "Casey Crabtree",
+        "Amber Hulse",
+        "Stephanie Sauder",
+        "Tim S. Reed",
+        "Liz Larson",
+        "Sydney Davis",
+        "Jim Mehlhaff",
+        "Randy Deibert",
+        "Helene Duhamel"
+      ]
+    },
+    {
+      "id": "sd-lower-taxation",
+      "name": "Taxation",
+      "chamber": "lower",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1342",
+      "chair": "Curt Massie",
+      "vice_chair": "Jeff Bathke",
+      "members": [
+        "Curt Massie",
+        "Jeff Bathke",
+        "Troy Redler",
+        "Angi Hanzlik",
+        "John R. Marquardt",
+        "Roger DeGroot",
+        "Lana J. Greenfield",
+        "Adam Long",
+        "Elliott Neff",
+        "Liz M. May",
+        "Scott Odenbach",
+        "Adam Bair",
+        "Erinn Williams"
+      ]
+    },
+    {
+      "id": "sd-upper-taxation",
+      "name": "Taxation",
+      "chamber": "upper",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1359",
+      "chair": "Chris Karr",
+      "vice_chair": "Kevin D. Jensen",
+      "members": [
+        "Katie Washnok",
+        "Chris Karr",
+        "Kevin D. Jensen",
+        "Kyle Schoenfish",
+        "Anthony G. Kathol",
+        "David Johnson",
+        "Greg Blanc"
+      ]
+    },
+    {
+      "id": "sd-lower-transportation",
+      "name": "Transportation",
+      "chamber": "lower",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1343",
+      "chair": "Kevin Van Diepen",
+      "vice_chair": "Steve Duffy",
+      "members": [
+        "Kevin Van Diepen",
+        "Steve Duffy",
+        "Dick Werner",
+        "Danny Kjos",
+        "Jerry W. Jongeling",
+        "Tim Goodwin",
+        "Manuel Luschas",
+        "Nick Buchholz",
+        "Megan Tschetter",
+        "Phil Jensen",
+        "Evangeline Poor Bear",
+        "Sonja Mentzer",
+        "Stephanie Arne"
+      ]
+    },
+    {
+      "id": "sd-upper-transportation",
+      "name": "Transportation",
+      "chamber": "upper",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1360",
+      "chair": "Stephanie Sauder",
+      "vice_chair": "Joy A. Hohn",
+      "members": [
+        "Stephanie Sauder",
+        "Joy A. Hohn",
+        "Brandon Wipf",
+        "Bart L. Sample",
+        "Anthony G. Kathol",
+        "David Johnson",
+        "Greg Blanc"
+      ]
+    },
+    {
+      "id": "sd-lower-continuous-improvement-appropriations-subcommittee",
+      "name": "Continuous Improvement Appropriations Subcommittee",
+      "chamber": "lower",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1327",
+      "chair": null,
+      "vice_chair": null,
+      "members": []
+    },
+    {
+      "id": "sd-lower-revenue-projection-subcommittee",
+      "name": "Revenue Projection Subcommittee",
+      "chamber": "lower",
+      "source_url": "https://sdlegislature.gov/Session/Committee/1328",
+      "chair": null,
+      "vice_chair": null,
+      "members": []
+    }
+  ]
+}

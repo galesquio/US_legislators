@@ -228,6 +228,29 @@ Known nuances:
   not captured; roles are left as "Member".
 - Email is not published on the member list (phone and office address are).
 
+## South Dakota data notes
+
+South Dakota's site is a Vue.js SPA backed by a JSON API (endpoints were
+discovered from the app's network traffic; the members CSV at
+`/api/SessionMembers/<id>.csv` is also available).
+
+| Data | Source |
+|------|--------|
+| Members (35 S + 70 H) | `api/SessionMembers/Session/<sessionId>` |
+| Committees (32) | `api/SessionCommittees/Session/<sessionId>` + `/Detail/<id>` |
+| Sessions | `api/Sessions` (current session id resolved automatically) |
+
+Known nuances:
+
+- Leadership roles come from each member's `Position` field (Speaker, President
+  Pro Tempore, Majority/Minority leaders, whips, assistants).
+- Committee membership is matched by `SessionMemberId` (names can differ by
+  middle initial).
+- "FullBody" pseudo-committees ("House of Representatives", "Senate") are
+  excluded.
+- Profile URLs are not exposed by the API and are left empty; email and phone
+  are provided.
+
 ## Automation
 
 `scrape.yml` runs weekly on Sundays (06:00 UTC) and daily during the
