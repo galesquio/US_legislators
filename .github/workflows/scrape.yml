@@ -8,10 +8,8 @@ on:
         required: false
         default: 'all'
   schedule:
-    # Weekly on Sundays at 06:00 UTC during regular months.
-    - cron: '0 6 * * 0'
-    # Daily at 06:00 UTC during post-election transition months (Nov, Dec, Jan).
-    - cron: '0 6 * 11,12,1 *'
+    # Weekly on Sundays at 00:00 UTC (Sunday midnight UTC; 08:00 Sunday in Manila).
+    - cron: '0 0 * * 0'
 
 permissions:
   contents: write
