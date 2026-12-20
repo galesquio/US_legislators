@@ -1,7 +1,7 @@
 {
   "state": "MD",
   "state_name": "Maryland",
-  "last_scraped": "2026-12-17T14:30:01Z",
+  "last_scraped": "2026-12-20T03:20:36Z",
   "session": "2027 Regular Session",
   "chambers": {
     "upper": {
@@ -407,20 +407,6 @@
           "committees": [
             "Budget and Taxation Committee",
             "Rules Committee"
-          ]
-        },
-        {
-          "id": "md-upper-district-17",
-          "name": "Cheryl C. Kagan",
-          "party": "Democrat",
-          "district": "17",
-          "chamber": "upper",
-          "role": "Member",
-          "email": null,
-          "phone": null,
-          "profile_url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/kagan01",
-          "committees": [
-            "Education, Energy, and the Environment Committee"
           ]
         },
         {
@@ -2688,7 +2674,6 @@
       "vice_chair": "Cheryl C. Kagan",
       "members": [
         "Brian J. Feldman",
-        "Cheryl C. Kagan",
         "Dalya Attar",
         "Benjamin Brooks",
         "Mary Beth Carozza",

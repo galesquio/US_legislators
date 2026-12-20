@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:56:28Z",
+  "generated_at": "2026-12-20T03:25:35Z",
   "states": [
     {
       "state": "AR",
@@ -32,11 +32,11 @@
     {
       "state": "MD",
       "state_name": "Maryland",
-      "upper_count": 47,
+      "upper_count": 46,
       "lower_count": 141,
       "committee_count": 14,
       "elect_count": 0,
-      "last_scraped": "2026-12-17T14:30:01Z",
+      "last_scraped": "2026-12-20T03:20:36Z",
       "source_urls": {
         "upper": "https://mgaleg.maryland.gov/mgawebsite/Members/Index/senate",
         "lower": "https://mgaleg.maryland.gov/mgawebsite/Members/Index/house",
